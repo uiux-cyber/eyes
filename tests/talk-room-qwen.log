@@ -1,0 +1,21 @@
+[   96s] PASS  the guide model named a car and a cat, and his inner voice is ready
+[  107s]   4.5 s  'what do you see' -> "I see a car, which my guide named. I also see a wheel, which is only the guide model's guess. I see nine things I have no name for."
+[  114s]   3.5 s  'what do you know about the car' -> "I know the car is my guide's old car. My guide drives it to the office every day. I have seen it 6 times, the first time today."
+[  121s]   2.4 s  'who am i' -> "My guide's name is Tester. My guide is the person who types to me."
+[  128s]   3.0 s  'what is a giraffe' -> 'I do not know that yet. I have never seen a giraffe, and my guide has not told me about it.'
+[  134s]   2.8 s  'hello' -> "Hello. My guide's name is Tester. I see 8 things I have no name for right now."
+[  141s]   2.8 s  'what are you thinking about' -> 'I asked my guide where Mimi sleeps. My guide has not answered yet.'
+[  148s]   2.8 s  'whose car is it' -> "It is my guide's car. My guide drives it to the office every day."
+[  155s]   2.7 s  'how many things do you know' -> 'I know 34 things by sight and have 5 names for them.'
+[  162s]   3.1 s  'tell me about the cat' -> 'I know the cat is called Mimi. My guide said she sleeps most of the day. I have seen her 12 times today.'
+[  169s]   3.2 s  'is the car fast' -> "I do not know that yet. My guide told me it is my guide's old car and that my guide drives it to the office every day, but did not say if it is fast."
+[  178s] PASS  no outgoing connection was tried
+[  178s] PASS  nothing went wrong in his own output
+[  178s] PASS  he answered 10 of the 10 things said to him
+[  178s] PASS  talking: the middle wait was 3.0 s (line: 10 or less)
+[  178s] PASS  talking: the longest wait was 4.5 s (line: 30 or less)
+looks per second with all three models loaded, over 107 s: lowest 2, middle 6, highest 8; seconds under 4: 18; graphics memory highest 5461 MiB
+[  178s] PASS  speed: the middle second has 6 looks (line: 5 or more)
+[  178s] FAIL  speed: 18 of 107 seconds had under 4 looks (line: fewer than 1 in 10)
+[  178s] FAIL  room: the graphics memory in use peaked at 5461 MiB (line: 5000 or less)
+7 of 9 passed

@@ -1,0 +1,87 @@
+{
+ "file": "pg51548.txt",
+ "keep": [
+  [
+   257,
+   654
+  ],
+  [
+   659,
+   795
+  ],
+  [
+   800,
+   1262
+  ],
+  [
+   1277,
+   1560
+  ],
+  [
+   1565,
+   1688
+  ],
+  [
+   1693,
+   4251
+  ],
+  [
+   4256,
+   4755
+  ]
+ ],
+ "remove_inside": [
+  [
+   662,
+   662
+  ],
+  [
+   803,
+   803
+  ],
+  [
+   1696,
+   1696
+  ],
+  [
+   1703,
+   1703
+  ],
+  [
+   1740,
+   1740
+  ],
+  [
+   1934,
+   1934
+  ],
+  [
+   2492,
+   2494
+  ],
+  [
+   3985,
+   3985
+  ],
+  [
+   3988,
+   3988
+  ],
+  [
+   4259,
+   4259
+  ],
+  [
+   4610,
+   4628
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [],
+ "uncertain": [
+  "Editorial dating/label lines removed: '(Fragment, 1871)' 662 and 803, '(1873)' 1696 and 4259, '(Probably 1874)' 1703, '(Towards the end of 1879)' 1740, 'Notes for a Continuation' 3985 and '(Early Part of 1873)' 3988. The notes after 3988 (his plans for continuing the Tragic Age) are kept.",
+  "'Preface to an Unwritten Book (1871/1872)' subtitles (260, 1280, 1568) are kept as his own designation; the years in them are editorial.",
+  "Lines 2421-2422 '(actuality)' and '(reality)' inside a Schopenhauer quotation may be translator glosses; left in."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, title page, contents, Mugge's translator's preface (87-252), editorial dating labels, translator footnotes that follow each essay or section (1265-1272, 1934, 2492-2494, 4610-4628) and the closing 'THE END'; kept the seven essays with their titles, including both prefaces to the Tragic Age."
+}

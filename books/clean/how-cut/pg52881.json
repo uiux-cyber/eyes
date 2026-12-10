@@ -1,0 +1,73 @@
+{
+ "file": "pg52881.txt",
+ "keep": [
+  [
+   93,
+   96
+  ],
+  [
+   177,
+   407
+  ],
+  [
+   424,
+   1108
+  ],
+  [
+   1132,
+   2683
+  ],
+  [
+   2694,
+   4028
+  ],
+  [
+   4040,
+   5865
+  ],
+  [
+   5876,
+   7452
+  ],
+  [
+   7464,
+   9432
+  ],
+  [
+   9458,
+   9925
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   1575,
+   "(ref. same footnote) (transcriber remark after \"sorrowful unto death\"?; not caught by the regex)"
+  ],
+  [
+   3786,
+   "(_Richard Wagner in Bayreuth_, Vol. I. of this Translation, pp. 199-200). (to 3787; his self-citation, page reference rewritten by the translator)"
+  ]
+ ],
+ "uncertain": [
+  "pg52881.txt and pg52124.txt are the same book (The Joyful Wisdom, Levy vol. 10, Common translation) in two transcriptions; use only one of them to avoid duplicate text.",
+  "Kept the title-page motto (93-96), which is Nietzsche's own verse motto for the second edition.",
+  "Footnote blocks ('-----' then 'Footnote N:') sit at the end of the preface, the prelude and each book; all are translator notes (--TR., P. V. C., 'Translated by Miss M. D. Petre') and fall outside the keep ranges."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title pages, edition notice, contents, the Editorial Note, every footnote block, and the closing empty FOOTNOTES heading and transcriber's note.",
+ "delete_strings": [
+  [
+   1575,
+   "(ref. same footnote)"
+  ],
+  [
+   3786,
+   ", Vol."
+  ],
+  [
+   3787,
+   "I. of this Translation, pp. 199-200"
+  ]
+ ]
+}

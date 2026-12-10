@@ -1,0 +1,14 @@
+{
+ "file": "pg7205.txt",
+ "keep": [
+  [
+   139,
+   13300
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": null,
+ "inline_remarks": [],
+ "uncertain": [],
+ "removed_summary": "Gutenberg header and licence, cover and title lines, table of contents."
+}

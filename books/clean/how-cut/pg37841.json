@@ -1,0 +1,25 @@
+{
+ "file": "pg37841.txt",
+ "keep": [
+  [
+   151,
+   12669
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": "\\(\\d{1,2}\\)",
+ "inline_remarks": [
+  [
+   7026,
+   "[man]"
+  ]
+ ],
+ "uncertain": [],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, Paul V. Cohn's Translator's Introduction (71-145), and the end FOOTNOTES block (12676-12771; 31 notes, all translator's, markers (n) in the text).",
+ "delete_strings": [
+  [
+   7026,
+   " [man]"
+  ]
+ ]
+}

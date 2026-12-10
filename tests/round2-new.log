@@ -1,0 +1,41 @@
+﻿loaded in 0.9s on GPU; graphics memory before 1060 of 6140 MiB, after 2830 of 6140 MiB
+thought-only wording; pages: new, 12; temperature 0.0
+
+=== monitor | told: "second screen for the laptop" | "i keep figma open on it"
+[0.7s, 1024 in, 22 out] THOUGHT: The monitor is a second screen for the laptop. My guide keeps figma open on it.
+
+=== coffee machine | told: "we all use it, it makes too much noise"
+[0.3s, 1023 in, 19 out] THOUGHT: My guide and others all use the coffee machine. It makes too much noise.
+
+=== Hira | told: "she does our social media" | "sits next to me"
+[0.3s, 1029 in, 21 out] THOUGHT: Hira does my guide and others' social media. She sits next to my guide.
+
+=== tablet | told: "I draw on it with the pen." | (Whose is it?) "mine, the company gave it to me"
+[0.3s, 1041 in, 19 out] THOUGHT: The tablet is my guide's. My guide draws on it with the pen.
+
+=== cactus | told: "dont water it more than once a month"
+[0.2s, 1016 in, 15 out] THOUGHT: The cactus should not be watered more than once a month.
+
+=== bag | told: (What is in it?) "my laptop and lunch" | (Who carries it?) "me"
+[0.3s, 1036 in, 18 out] THOUGHT: The bag contains my guide's laptop and lunch. My guide carries it.
+
+=== fan | told: "Turn it off before you leave." | "It is loud on the highest speed."
+[0.3s, 1024 in, 23 out] THOUGHT: My guide told me to turn off the fan before leaving. It is loud on the highest speed.
+
+=== Yusuf | told: "Yusuf is the boss. He is here most days but not on Fridays."
+[0.3s, 1026 in, 19 out] THOUGHT: Yusuf is the boss. He is here most days but not on Fridays.
+
+=== meeting table | told: "Our team sits here for the Monday meeting. Clients sit on the far side."
+[0.3s, 1026 in, 23 out] THOUGHT: My guide and others' team sits here for the Monday meeting. Clients sit on the far side.
+
+=== keys | told: "car keys and the office key" | (Whose are they?) "mine"
+[0.3s, 1028 in, 20 out] THOUGHT: The keys are my guide's. My guide has car keys and the office key.
+
+=== clock | told: "its 10 minutes fast, nobody fixed it"
+[0.2s, 1013 in, 15 out] THOUGHT: The clock is 10 minutes fast. Nobody fixed it.
+
+=== bookshelf | told: "The sample catalogues are there. Dont take any without asking Maryam."
+[0.3s, 1021 in, 18 out] THOUGHT: The sample catalogues are there. Dont take any without asking Maryam.
+
+graphics memory at the end: 2884 of 6140 MiB
+network attempts while blocked: none

@@ -1,0 +1,14 @@
+{
+ "file": "pg7202.txt",
+ "keep": [
+  [
+   48,
+   3492
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": null,
+ "inline_remarks": [],
+ "uncertain": [],
+ "removed_summary": "Gutenberg header and licence, transcriber note, title lines."
+}

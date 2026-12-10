@@ -1,0 +1,52 @@
+{
+ "file": "pg52319.txt",
+ "keep": [
+  [
+   89,
+   386
+  ],
+  [
+   391,
+   2840
+  ],
+  [
+   2857,
+   5058
+  ],
+  [
+   5089,
+   5505
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   869,
+   "stray ']' after Greek words (typo, not a remark)"
+  ],
+  [
+   2821,
+   "(sic) after \"misunderstanded\" (translator/editor remark; not caught by the regex)"
+  ],
+  [
+   3233,
+   "stray ']' in 'ascetic idea],' (typo, not a remark)"
+  ],
+  [
+   5084,
+   "[The following twenty-seven fragments were intended by Nietzsche ...] (5084-5086, editorial note; outside keep)"
+  ]
+ ],
+ "uncertain": [
+  "'Peoples and Countries' (5089-5505) is a set of posthumous fragments by Nietzsche (meant as a supplement to Beyond Good and Evil ch. VIII); kept. Its heading line 5081 also carries 'Translated by J. M. KENNEDY.' and is dropped together with the bracketed editorial note 5084-5086.",
+  "Footnotes [1]-[4] (2843-2852) and [1]-[7] (5062-5076) are the translator's (signed H. B. S. / Tr.); they fall outside the keep ranges."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, Editor's Note, contents, the two translator footnote blocks after the Second and Third Essays, and the heading/translator credit and editorial note before the Peoples and Countries fragments.",
+ "delete_strings": [
+  [
+   2821,
+   " (sic)"
+  ]
+ ]
+}

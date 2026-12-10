@@ -1,0 +1,103 @@
+{
+ "file": "pg19322.txt",
+ "keep": [
+  [
+   642,
+   3407
+  ]
+ ],
+ "remove_inside": [
+  [
+   705,
+   707
+  ],
+  [
+   1024,
+   1024
+  ],
+  [
+   1384,
+   1384
+  ],
+  [
+   1401,
+   1401
+  ],
+  [
+   1648,
+   1649
+  ],
+  [
+   1830,
+   1842
+  ],
+  [
+   1867,
+   1867
+  ],
+  [
+   1914,
+   1916
+  ],
+  [
+   2094,
+   2095
+  ],
+  [
+   2374,
+   2374
+  ],
+  [
+   2380,
+   2382
+  ],
+  [
+   2393,
+   2393
+  ],
+  [
+   2401,
+   2401
+  ],
+  [
+   2424,
+   2424
+  ],
+  [
+   2449,
+   2449
+  ],
+  [
+   2583,
+   2584
+  ],
+  [
+   2732,
+   2734
+  ],
+  [
+   2788,
+   2794
+  ],
+  [
+   2849,
+   2850
+  ],
+  [
+   2971,
+   2976
+  ],
+  [
+   3018,
+   3018
+  ],
+  [
+   3142,
+   3142
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [],
+ "uncertain": [],
+ "removed_summary": "Removed the Gutenberg header/licence, Borzoi title and copyright pages, contents, H. L. Mencken's introduction (95-637), the closing 'THE END', and Mencken's 30 translator footnotes (numbered [n], placed after paragraphs)."
+}

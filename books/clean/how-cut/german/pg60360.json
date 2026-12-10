@@ -1,0 +1,14 @@
+{
+ "file": "pg60360.txt",
+ "keep": [
+  [
+   497,
+   15308
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": null,
+ "inline_remarks": [],
+ "uncertain": [],
+ "removed_summary": "Gutenberg header and licence, transcription notes, title page, the 1917 preface (Vorwort) by the editor Max Brahn, table of contents, and the list of transcription corrections at the end."
+}

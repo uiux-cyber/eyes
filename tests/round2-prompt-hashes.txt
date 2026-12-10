@@ -1,0 +1,28 @@
+﻿be6543737d5a7508  Dana
+fb9b0d0e8d10c6ee  mug
+f1329dcd61eb2b4e  plant
+943dcf8797b811d2  window
+55c0b57884e4016e  laptop
+2d7d67f1a9f9b373  charger
+824806a5aaa3406e  Bilal
+f93948a7e0fa888e  notebook
+9673d531f4364daf  headphones
+cfdcc2c5636a039f  door
+d515851a0bb3f3f3  Sara
+321678b180a86977  bottle
+a105ac9e8ac98094  phone
+ce1c63415688772b  whiteboard
+2a2791295a1deeba  printer
+52b357b0202b4b11  sofa
+49a18e4065aa4fc0  monitor
+d1befc083bf078fb  coffee machine
+d35f5f711b261732  Hira
+edf6be1aef7cc0ee  tablet
+9974cf719151b08e  cactus
+013438c487a6c4b5  bag
+63b3803a66762994  fan
+7b217f4e41dfb377  Yusuf
+1daac556ff548bae  meeting table
+f5f964ac6073e8f5  keys
+b13c122ebfc7a220  clock
+ed8cde401d5bbc2f  bookshelf

@@ -1,0 +1,158 @@
+His library is open: 403,159 pages.
+library: ready, 403,159 pages in ['simple']
+
+================ list A3 ================
+
+'the door' -> simple: 'Door' (26 ms, 150 letters)
+    A door is a hard, flat object a person can open and close so that person can go into a room or other place. It is found in houses and other buildings.
+    words met: ['room', 'house', 'building']
+
+'a chair' -> simple: 'Chair' (13 ms, 135 letters)
+    A Chair is a piece of furniture that is usually made out of wood or plastic. It can also be made out of fabric, metal, wool, and stone.
+    words met: ['furniture']
+
+'my laptop' -> simple: 'Laptop' (18 ms, 230 letters)
+    A laptop is a computer which is easy to carry around. A modern laptop is self-contained, with a screen, keyboard, and pointing device (like a touchpad or pointing stick), plus usually, speakers, a microphone and a camera (webcam).
+    words met: ['computer', 'microphone', 'camera', 'keyboard']
+
+"sam's bottle" -> simple: 'Bottle' (51 ms, 85 letters)
+    A bottle is a container used to carry liquids. Bottles can have many different sizes.
+    words met: ['container', 'liquid']
+
+'pen' -> simple: 'Pen' (30 ms, 130 letters)
+    A pen (Latin: pinna, feather) is a tool used for writing or drawing. The ink of the pen is pressed onto paper and dries very fast.
+    words met: ['Latin', 'writing', 'drawing']
+
+'table' -> nothing kept: many (56 ms)
+
+'sofa' -> simple: 'Couch' (34 ms, 147 letters)
+    A couch, sofa or settee is a kind of furniture that is designed to seat more than one person. It usually has a place to rest your arm on each side.
+    words met: ['furniture']
+
+'pillow' -> simple: 'Pillow' (47 ms, 95 letters)
+    A pillow is a soft cushion that a person puts under their head when they are sleeping in a bed.
+    words met: ['cushion']
+
+'blanket' -> simple: 'Blanket' (15 ms, 255 letters)
+    A blanket is a large, usually rectangular piece of cloth, generally used on a bed over a sheet to keep the sleeping person warm. Some blankets are knitted or crocheted while others are made of two layers of cloth sewn together with stuffing in the middle.
+    words met: ['cloth', 'bed', 'sleep', 'warm', 'knitting', 'crochet']
+
+'mirror' -> simple: 'Mirror' (26 ms, 202 letters)
+    A mirror or looking-glass is something that reflects light. One common plane mirror is a piece of special flat glass that a person can look into to see a reflection of themselves or what is behind them.
+    words met: ['light', 'glass', 'reflection']
+
+'television' -> simple: 'Television' (28 ms, 162 letters)
+    A television set (also known as a television receiver or televisor or simply a television, TV set, TV receiver or TV) is a machine with a screen or set of lenses.
+    words met: ['machine', 'screen', 'Lens (optics)']
+
+'remote control' -> simple: 'Remote control' (16 ms, 134 letters)
+    A remote control is a device used to issue commands (controlling it) from a distance to televisions, DVD players, doorbells and so on.
+    words met: ['A', 'electronic component', 'control', 'television', 'DVD player', 'doorbell']
+
+'fan' -> nothing kept: many (7 ms)
+
+'heater' -> simple: 'Heater' (12 ms, 98 letters)
+    A heater is a device that is made to heat an area. It can do this through different forms of heat.
+    words met: []
+
+'kettle' -> simple: 'Kettle' (8 ms, 124 letters)
+    In the past, kettles were made of metal bins like copper. Kettles were put on a rack or a hook above the fire to become hot.
+    words met: ['metal bins', 'copper', 'hook', 'fire']
+
+'spoon' -> simple: 'Spoon' (16 ms, 149 letters)
+    A spoon is a tool for eating. It is usually used for eating foods that are like liquids (like soup and yogurt), and it can also be used for stirring.
+    words met: ['liquid', 'soup', 'yogurt']
+
+'fork' -> simple: 'Fork' (16 ms, 96 letters)
+    A fork is a tool for eating solid food. It has a handle, and at the end has points called tines.
+    words met: ['eating', 'food']
+
+'plate' -> simple: 'Plate' (35 ms, 115 letters)
+    A plate is a type of dish where food can be placed after being cooked for eating. Sometimes they are called dishes.
+    words met: ['dish', 'food', 'cook', 'eat']
+
+'bowl' -> simple: 'Bowl' (19 ms, 93 letters)
+    A bowl is a container for food. It can hold liquids, such as soups, and solids, like popcorn.
+    words met: ['container', 'food', 'liquid', 'soup', 'solid', 'popcorn']
+
+'glass' -> simple: 'Glass' (50 ms, 120 letters)
+    Glass is a hard material that can be made in many shapes. It is usually transparent, but it can also be made in colours.
+    words met: ['material', 'shape', 'transparency', 'colour']
+
+'cup' -> nothing kept: many (49 ms)
+
+'jug' -> nothing kept: none (2 ms)
+
+'towel' -> simple: 'Towel' (14 ms, 181 letters)
+    A towel is a form of cloth or paper used for drying things. There are many types of towels, such as a beach towel and a washcloth, a small towel used for cleaning dishes and bodies.
+    words met: ['cloth', 'paper', 'washcloth']
+
+'soap' -> simple: 'Soap' (60 ms, 184 letters)
+    Soap is a chemical compound resulting from the reaction of an alkali (commonly sodium or potassium hydroxide) with a fatty acid. Soaps are the metallic salts of long chain fatty acids.
+    words met: ['chemical compound', 'Sodium hydroxide', 'potassium hydroxide', 'fatty acid', 'fat']
+
+'toothbrush' -> simple: 'Toothbrush' (16 ms, 97 letters)
+    The toothbrush is a tool to clean teeth. The toothbrush has a small brush at the end of a handle.
+    words met: ['hygiene', 'tooth', 'brush']
+
+'comb' -> simple: 'Comb' (15 ms, 131 letters)
+    A comb is a tool used to care for hair or other fibers. It has small pieces sticking out of a main frame; these are called "teeth."
+    words met: ['tool', 'hair', 'fiber']
+
+'shoe' -> simple: 'Shoe' (33 ms, 56 letters)
+    A shoe is a type of footwear. It is an item of clothing.
+    words met: ['footwear', 'clothing']
+
+'sock' -> simple: 'Sock' (36 ms, 89 letters)
+    Socks are often worn on a person's feet. They absorb sweat and help to keep the foot dry.
+    words met: ['foot', 'sweat']
+
+'jacket' -> simple: 'Coat' (65 ms, 119 letters)
+    A coat is a piece of clothing that is worn over a person's upper body. It can be used to keep warm or dry (a raincoat).
+    words met: ['clothing', 'body', 'warm']
+
+'hat' -> simple: 'Hat' (18 ms, 75 letters)
+    A hat is a type of covering for the head, and there are many types of hats.
+    words met: ['head']
+
+'glasses' -> simple: 'Eyeglasses' (44 ms, 199 letters)
+    Eyeglasses (U.S), glasses or spectacles (also more rarely cheaters) are pieces of glass or clear plastic, called lenses, that are held in front of a person's eyes by a frame made of metal or plastic.
+    words met: ['glass', 'plastic', 'Lens (optics)', 'eye', 'metal']
+
+'ring' -> simple: 'Ring' (23 ms, 64 letters)
+    A ring is a piece of jewelry that is usually worn on the finger.
+    words met: ['jewelry', 'finger']
+
+'key' -> simple: 'Key' (16 ms, 92 letters)
+    A key is an object used to open and close locks. Many things have locks, for example, doors.
+    words met: ['lock', 'door']
+
+'lock' -> simple: 'Lock' (17 ms, 92 letters)
+    A lock keeps things closed. It keeps people from opening something, such as a door or a box.
+    words met: ['door', 'box']
+
+'candle' -> simple: 'Candle' (32 ms, 191 letters)
+    A candle is a stick or circular shape Imade of wax with a string (a thin piece of rope) straight in the middle. If someone puts the string on fire, the flame burns slowly but for a long time.
+    words met: ['wax', 'string', 'rope', 'fire']
+
+'vase' -> simple: 'Vase' (15 ms, 121 letters)
+    A vase is a container, often used for flowers. They can be made from a number of materials, including glass and ceramics.
+    words met: ['flower', 'glass', 'ceramic']
+
+'painting' -> simple: 'Painting' (11 ms, 91 letters)
+    Painting is using colors to make visual art. It is also the word for a painted work of art.
+    words met: ['visual arts', 'paint', 'art']
+
+'poster' -> simple: 'Poster' (36 ms, 170 letters)
+    A poster is a large piece of printed paper that has a message, usually with picture of something. Posters are made to be shown in public on a wall or other flat surfaces.
+    words met: ['paper', 'picture', 'wall']
+
+'calendar' -> simple: 'Calendar' (45 ms, 146 letters)
+    A calendar is a tool for organizing days. People use calendars to say when something happened, and for planning things that have not happened yet.
+    words met: ['day']
+
+'newspaper' -> simple: 'Newspaper' (49 ms, 167 letters)
+    A newspaper is a publication printed on paper and issued regularly, usually once a day or once a week. It gives information and opinions about current events and news.
+    words met: ['paper', 'event', 'news']
+
+text kept for 36 name(s); slowest lookup: 65 ms

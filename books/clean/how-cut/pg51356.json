@@ -1,0 +1,88 @@
+{
+ "file": "pg51356.txt",
+ "keep": [
+  [
+   641,
+   1026
+  ],
+  [
+   1045,
+   5288
+  ],
+  [
+   5304,
+   5449
+  ]
+ ],
+ "remove_inside": [
+  [
+   1256,
+   1272
+  ],
+  [
+   1828,
+   1829
+  ],
+  [
+   2360,
+   2369
+  ],
+  [
+   2583,
+   2608
+  ],
+  [
+   2729,
+   2733
+  ],
+  [
+   3253,
+   3260
+  ],
+  [
+   3416,
+   3422
+  ],
+  [
+   3802,
+   3805
+  ],
+  [
+   4153,
+   4153
+  ],
+  [
+   4430,
+   4432
+  ],
+  [
+   4925,
+   4934
+  ],
+  [
+   5426,
+   5426
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   1024,
+   "_Thus spake Zarathustra_, lxxiii. 17, 18, and 20. (citation line closing the Self-Criticism; numbering adapted to the English edition)"
+  ],
+  [
+   5426,
+   "[Illustration: _Facsimile of Nietzsches handwriting._] (removed via remove_inside)"
+  ],
+  [
+   5296,
+   "[Late in the year 1888 ... --TRANSLATOR'S NOTE.] (5296-5302, bracketed translator note before the appendix; outside keep)"
+  ]
+ ],
+ "uncertain": [
+  "Appendix 5304-5449 is Nietzsche's own retrospect on the book (the Birth of Tragedy chapter of Ecce Homo, from his sister's biography); kept, but it duplicates text in pg52190 and the translator wrapped each section in quotation marks.",
+  "The work's title lines 'THE BIRTH OF TRAGEDY / FROM THE SPIRIT OF MUSIC' (1038-1040) and the editorial heading 'APPENDIX.' (5293) are dropped.",
+  "Footnotes [1]-[24] are translator notes (signed --TR., English translations of German quotes, citations of English editions). Marker [21] occurs three times (3681, 4123, 4526) and is only partly matched by note texts."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, Elisabeth Foerster-Nietzsche's biographical introduction and its note (77-636), the translator's footnote blocks, the translator's bracketed note opening the appendix, an illustration line and the closing Translator's Note."
+}

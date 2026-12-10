@@ -1,0 +1,179 @@
+{
+ "file": "pg52166.txt",
+ "keep": [
+  [
+   552,
+   1883
+  ],
+  [
+   1888,
+   1891
+  ],
+  [
+   1900,
+   2597
+  ],
+  [
+   2617,
+   3242
+  ],
+  [
+   3253,
+   3253
+  ],
+  [
+   3267,
+   3273
+  ],
+  [
+   3341,
+   6210
+  ],
+  [
+   2606,
+   2607
+  ]
+ ],
+ "remove_inside": [
+  [
+   1838,
+   1843
+  ],
+  [
+   1857,
+   1858
+  ],
+  [
+   1873,
+   1874
+  ],
+  [
+   2834,
+   2834
+  ],
+  [
+   2933,
+   2933
+  ],
+  [
+   3609,
+   3609
+  ],
+  [
+   3754,
+   3756
+  ],
+  [
+   4008,
+   4012
+  ],
+  [
+   4041,
+   4041
+  ],
+  [
+   4095,
+   4097
+  ],
+  [
+   4228,
+   4228
+  ],
+  [
+   4514,
+   4515
+  ],
+  [
+   4571,
+   4572
+  ],
+  [
+   4686,
+   4687
+  ],
+  [
+   4710,
+   4711
+  ],
+  [
+   4886,
+   4886
+  ],
+  [
+   5233,
+   5237
+  ],
+  [
+   5426,
+   5427
+  ],
+  [
+   5712,
+   5713
+  ],
+  [
+   6123,
+   6124
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   1845,
+   "[Footnote 4: "
+  ],
+  [
+   1855,
+   "]"
+  ],
+  [
+   1860,
+   "[Footnote 6: "
+  ],
+  [
+   1871,
+   "]"
+  ],
+  [
+   1876,
+   "[Footnote 8: "
+  ],
+  [
+   1883,
+   "]"
+  ]
+ ],
+ "uncertain": [
+  "Case of Wagner footnotes 4, 6 and 8 (lines 1845-1855, 1860-1871, 1876-1883) are Nietzsche's own (first person, unsigned, among '--Tr.' notes); they are kept in place after the Epilogue. Each still carries the wrapper '[Footnote n: ' at the start and ']' at the end, to strip. The marker regex also deletes their in-text anchors [4] 1258, [6] 1537, [8] 1816.",
+  "We Philologists: dropped the editorial date lines 'AUTUMN 1874' (3256) and '(PUBLISHED POSTHUMOUSLY)' (3258), the translator credit, and two editorial labels: the heading 'PLANS AND THOUGHTS RELATING TO A WORK ON PHILOLOGY (1875)' at 3754-3756, and '(THE FINAL DRAFT OF THE FIRST CHAPTER.)' 4228. The other headings inside (e.g. 3800, 4847, 6061) and the motto at 3267-3273 are kept as probably his.",
+  "Selected Aphorisms: dropped the title (2606-2610) and date line (2613); italic group headings at 2892, 3021, 3228 kept but may be editorial.",
+  "We Philologists has no footnote 2 (numbering jumps from [1] to [3]); nothing missing in the kept text."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title pages, contents, Ludovici's two prefaces with their notes (94-547), the NCW byline, Selected Aphorisms title/date, the We Philologists date lines and translator credit (3256-3264) and Kennedy's introduction (3277-3337), keeping the motto, two editorial labels, 'FINIS.', and all translator footnotes ('[Footnote n: ...]' blocks) except Nietzsche's three Case of Wagner notes.",
+ "delete_strings": [
+  [
+   1845,
+   "[Footnote 4: "
+  ],
+  [
+   1855,
+   "]"
+  ],
+  [
+   1860,
+   "[Footnote 6: "
+  ],
+  [
+   1871,
+   "]"
+  ],
+  [
+   1876,
+   "[Footnote 8: "
+  ],
+  [
+   1883,
+   "]"
+  ]
+ ]
+}

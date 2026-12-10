@@ -1,0 +1,76 @@
+{
+ "file": "pg52263.txt",
+ "keep": [
+  [
+   329,
+   3690
+  ],
+  [
+   3698,
+   3729
+  ],
+  [
+   3741,
+   6490
+  ],
+  [
+   6604,
+   7216
+  ],
+  [
+   7221,
+   8093
+  ],
+  [
+   35,
+   36
+  ],
+  [
+   41,
+   42
+  ],
+  [
+   3734,
+   3740
+  ]
+ ],
+ "remove_inside": [
+  [
+   669,
+   683
+  ],
+  [
+   902,
+   905
+  ],
+  [
+   1083,
+   1085
+  ],
+  [
+   1144,
+   1146
+  ],
+  [
+   1333,
+   1337
+  ],
+  [
+   2024,
+   2029
+  ],
+  [
+   3439,
+   3464
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [],
+ "uncertain": [
+  "Eternal Recurrence (6604-7216) and the Explanatory Notes to Zarathustra (7221-8093) are Nietzsche's own posthumous notes (per the translator's preface), unlike Ludovici's notes in pg1998; kept. Their section headings (e.g. 'I. ETERNAL RECURRENCE', '1. THE DOCTRINE EXPOUNDED...') may be the German editors'.",
+  "'THE END.' (3693) dropped; 'The Hammer Speaketh' (3698-3729) kept as his epilogue to Twilight of the Idols; the Antichrist title/subtitle (3734-3736) dropped as title matter.",
+  "All footnotes are Ludovici's (signed --TR. or cross-referencing 'my note' in other volumes). The Antichrist notes 6493-6538 fall outside the keep ranges."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, Ludovici's translator's preface to Twilight (99-324) and to the notes (6543-6599), all translator footnote blocks, 'THE END.' and the Antichrist title lines.",
+ "delete_strings": []
+}

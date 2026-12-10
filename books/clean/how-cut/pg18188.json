@@ -1,0 +1,30 @@
+{
+ "file": "pg18188.txt",
+ "keep": [
+  [
+   52,
+   685
+  ]
+ ],
+ "remove_inside": [
+  [
+   54,
+   54
+  ],
+  [
+   430,
+   430
+  ],
+  [
+   636,
+   637
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [],
+ "uncertain": [
+  "Line 54, the '(Inaugural Address delivered at Bale ... 1869)' line, is treated as an editorial label and removed; it could be kept as a subtitle.",
+  "Same lecture as pg51580 lines 3663-4296 (duplicate text)."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, a transcriber's note, the editorial address/date line and two translator footnotes (--TR.) placed after their paragraphs; the lecture title and text are kept."
+}

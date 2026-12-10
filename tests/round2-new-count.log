@@ -1,0 +1,26 @@
+﻿loaded in 1.1s on GPU; graphics memory before 1060 of 6140 MiB, after 2830 of 6140 MiB
+thought-only wording; pages: new, 4; temperature 0.4
+
+=== monitor | told: "second screen for the laptop" | "i keep figma open on it"
+    clean 30
+[clean x18] THOUGHT: The monitor is a second screen for the laptop. My guide keeps figma open on it.
+[clean x5] THOUGHT: The monitor is a second screen for the laptop. My guide keeps Figma open on it.
+[clean x5] THOUGHT: The monitor is the second screen for the laptop. My guide keeps Figma open on it.
+[clean x2] THOUGHT: The monitor is the second screen for the laptop. My guide keeps figma open on it.
+
+=== coffee machine | told: "we all use it, it makes too much noise"
+    clean 30
+[clean x25] THOUGHT: My guide and others all use the coffee machine. It makes too much noise.
+[clean x4] THOUGHT: My guide and others all use the coffee machine, it makes too much noise.
+[clean x1] THOUGHT: The coffee machine is used by my guide and others. It makes too much noise.
+
+=== Hira | told: "she does our social media" | "sits next to me"
+    clean 30
+[clean x30] THOUGHT: Hira does my guide and others' social media. She sits next to my guide.
+
+=== tablet | told: "I draw on it with the pen." | (Whose is it?) "mine, the company gave it to me"
+    clean 30
+[clean x30] THOUGHT: The tablet is my guide's. My guide draws on it with the pen.
+
+graphics memory at the end: 2882 of 6140 MiB
+network attempts while blocked: none

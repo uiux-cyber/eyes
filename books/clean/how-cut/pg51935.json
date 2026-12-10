@@ -1,0 +1,56 @@
+{
+ "file": "pg51935.txt",
+ "keep": [
+  [
+   218,
+   11098
+  ],
+  [
+   11112,
+   11151
+  ]
+ ],
+ "remove_inside": [
+  [
+   511,
+   515
+  ],
+  [
+   3000,
+   3005
+  ],
+  [
+   4017,
+   4035
+  ],
+  [
+   5464,
+   5472
+  ],
+  [
+   6989,
+   6996
+  ],
+  [
+   8513,
+   8518
+  ],
+  [
+   9509,
+   9513
+  ],
+  [
+   11118,
+   11118
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   11118,
+   "(Translated by T. COMMON.)"
+  ]
+ ],
+ "uncertain": [],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, J. M. Kennedy's introduction with its notes (98-213), the translator credit above the closing poem, and 18 footnotes by Kennedy ('[Footnote n: ...--J.M.K.]' blocks). The Epode 'Among Friends' is kept."
+}

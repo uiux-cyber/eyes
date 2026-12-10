@@ -1,0 +1,100 @@
+{
+ "chair": [
+  {
+   "text": "REFLECTION: My guide told me the chair is in an office, a room where a person sits working, and my guide also said there is a beige puffer jacket. I read that a chair is a piece of furniture, usually made of wood or plastic, and also of fabric, metal, wool, or stone. That fits a chair in an office, but I do not know what this chair is made of.",
+   "written": "REFLECTION: My guide told me the chair is in an office, a room where a person sits working, and my guide also said there is a beige puffer jacket. I read that a chair is a piece of furniture, usually made of wood or plastic, and also of fabric, metal, wool, or stone. That fits a chair in an office, but I do not know what this chair is made of.",
+   "stop": "end_turn",
+   "writers": [
+    "claude-opus-5-5"
+   ],
+   "models_billed": [
+    "claude-opus-5-5"
+   ],
+   "seconds": 4.4,
+   "api_seconds": 2.5,
+   "tokens": {
+    "in": 2,
+    "out": 191,
+    "store": 2531,
+    "reuse": 0
+   },
+   "estimate_dollars": 0.024076,
+   "turns": 1,
+   "blocks": [
+    "text",
+    "thinking"
+   ],
+   "plan": {
+    "status": "allowed",
+    "extra_in_use": false,
+    "five_hours": 0.52,
+    "seven_days": 0.54
+   },
+   "loaded": {
+    "key": "none",
+    "model": "claude-opus-5-5",
+    "tools": [],
+    "connectors": [],
+    "commands": 0,
+    "skills": 0,
+    "agents": 6,
+    "plugins": [
+     "cc-plugin-sec-default",
+     "cc-plugin-agents-md",
+     "cc-plugin-telemetry",
+     "cc-plugin-plugin-authoring"
+    ]
+   },
+   "notice": false,
+   "counted": true
+  }
+ ],
+ "person": [
+  {
+   "text": "REFLECTION: My guide told me this is a person wearing a shirt, and that my guide cannot see the image clearly enough to say how they feel. I read that a human is a member of the species Homo sapiens, which Linnaeus put among the primates, and that fits this person. I do not know how this person feels.",
+   "written": "REFLECTION: My guide told me this is a person wearing a shirt, and that my guide cannot see the image clearly enough to say how they feel. I read that a human is a member of the species Homo sapiens, which Linnaeus put among the primates, and that fits this person. I do not know how this person feels.",
+   "stop": "end_turn",
+   "writers": [
+    "claude-opus-5-5"
+   ],
+   "models_billed": [
+    "claude-opus-5-5"
+   ],
+   "seconds": 4.2,
+   "api_seconds": 2.3,
+   "tokens": {
+    "in": 2,
+    "out": 170,
+    "store": 2543,
+    "reuse": 0
+   },
+   "estimate_dollars": 0.023752000000000002,
+   "turns": 1,
+   "blocks": [
+    "text",
+    "thinking"
+   ],
+   "plan": {
+    "status": "allowed",
+    "extra_in_use": false,
+    "five_hours": 0.52,
+    "seven_days": 0.54
+   },
+   "loaded": {
+    "key": "none",
+    "model": "claude-opus-5-5",
+    "tools": [],
+    "connectors": [],
+    "commands": 0,
+    "skills": 0,
+    "agents": 5,
+    "plugins": [
+     "cc-plugin-agents-md",
+     "cc-plugin-telemetry"
+    ]
+   },
+   "notice": false,
+   "counted": true
+  }
+ ]
+}

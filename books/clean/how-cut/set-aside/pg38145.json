@@ -1,0 +1,351 @@
+{
+ "file": "pg38145.txt",
+ "keep": [
+  [
+   84,
+   3957
+  ]
+ ],
+ "remove_inside": [
+  [
+   317,
+   317
+  ],
+  [
+   349,
+   352
+  ],
+  [
+   450,
+   450
+  ],
+  [
+   571,
+   572
+  ],
+  [
+   601,
+   601
+  ],
+  [
+   620,
+   620
+  ],
+  [
+   652,
+   653
+  ],
+  [
+   775,
+   775
+  ],
+  [
+   797,
+   799
+  ],
+  [
+   966,
+   969
+  ],
+  [
+   1046,
+   1046
+  ],
+  [
+   1105,
+   1106
+  ],
+  [
+   1167,
+   1167
+  ],
+  [
+   1242,
+   1243
+  ],
+  [
+   1265,
+   1266
+  ],
+  [
+   1414,
+   1414
+  ],
+  [
+   1542,
+   1543
+  ],
+  [
+   1559,
+   1560
+  ],
+  [
+   1816,
+   1817
+  ],
+  [
+   3001,
+   3005
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   134,
+   "[have]"
+  ],
+  [
+   135,
+   "(lebt)"
+  ],
+  [
+   241,
+   "(Drittes)"
+  ],
+  [
+   297,
+   "(Werthschaetzung)"
+  ],
+  [
+   346,
+   "(Ordnung)"
+  ],
+  [
+   347,
+   "(Rangordnung)"
+  ],
+  [
+   541,
+   "[in the abstract]"
+  ],
+  [
+   613,
+   "[or"
+  ],
+  [
+   614,
+   "intuition]"
+  ],
+  [
+   635,
+   "[mere]"
+  ],
+  [
+   783,
+   "(Wesen und Erscheinung)"
+  ],
+  [
+   785,
+   "(Innre)"
+  ],
+  [
+   788,
+   "(Gedankengruppen)"
+  ],
+  [
+   870,
+   "(Dinge)"
+  ],
+  [
+   901,
+   "(Ding)"
+  ],
+  [
+   904,
+   "(Ding)"
+  ],
+  [
+   909,
+   "(gleiche Dinge)"
+  ],
+  [
+   925,
+   "(gleiche Dinge)"
+  ],
+  [
+   944,
+   "[of duration or measurement]"
+  ],
+  [
+   954,
+   "[themselves]"
+  ],
+  [
+   955,
+   "[that which does the]"
+  ],
+  [
+   955,
+   "[that"
+  ],
+  [
+   956,
+   "which is]"
+  ],
+  [
+   962,
+   "[the outcome of]"
+  ],
+  [
+   997,
+   "[Nature of the]"
+  ],
+  [
+   1001,
+   "[Menschen und Dinge]"
+  ],
+  [
+   1064,
+   "[artistic]"
+  ],
+  [
+   1073,
+   "[developed]"
+  ],
+  [
+   1121,
+   "[of things]"
+  ],
+  [
+   1141,
+   "[the tendencies]"
+  ],
+  [
+   1149,
+   "(Weltbetrachtung)"
+  ],
+  [
+   1149,
+   "(Mensch-Empfindung)"
+  ],
+  [
+   1208,
+   "(Erscheinung)"
+  ],
+  [
+   1226,
+   "(Genie)"
+  ],
+  [
+   1257,
+   "[the believer]"
+  ],
+  [
+   1282,
+   "(Grundstellung)"
+  ],
+  [
+   1300,
+   "(Sache)"
+  ],
+  [
+   1367,
+   "(Sollen)"
+  ],
+  [
+   1381,
+   "[consequence brings in its train]"
+  ],
+  [
+   1394,
+   "[as much as]"
+  ],
+  [
+   1505,
+   "(Werthschaetzungen)"
+  ],
+  [
+   1557,
+   "[to ends]"
+  ],
+  [
+   1585,
+   "[but]"
+  ],
+  [
+   1588,
+   "[ness]"
+  ],
+  [
+   1589,
+   "[ness]"
+  ],
+  [
+   1590,
+   "[ness]"
+  ],
+  [
+   1590,
+   "[ness]"
+  ],
+  [
+   1591,
+   "[any]"
+  ],
+  [
+   1595,
+   "[particular]"
+  ],
+  [
+   1596,
+   "[course of]"
+  ],
+  [
+   1601,
+   "[course of]"
+  ],
+  [
+   1602,
+   "[particular]"
+  ],
+  [
+   1602,
+   "[process]"
+  ],
+  [
+   1621,
+   "[in order to]"
+  ],
+  [
+   1622,
+   "[to]"
+  ],
+  [
+   1622,
+   "(Wollen)"
+  ],
+  [
+   1627,
+   "(intelligibeln Freiheit)"
+  ],
+  [
+   1737,
+   "[the quality of]"
+  ],
+  [
+   1737,
+   "[ness]"
+  ],
+  [
+   1858,
+   "(Wohl-wollen)"
+  ],
+  [
+   2846,
+   "[of punishment and reward]"
+  ],
+  [
+   3112,
+   "[fate]"
+  ],
+  [
+   3282,
+   "(das Maas)"
+  ]
+ ],
+ "uncertain": [
+  "Parenthesised German originals, e.g. '(Ding)', are Harvey's glosses and are listed in inline_remarks too. Some short English parentheticals (e.g. 358, 949, 2016, 2219) may also be his glosses; not listed.",
+  "Harvey inserts bracketed words into Nietzsche's sentences (listed in inline_remarks; some span two lines, e.g. 613-614, 955-956). Deleting them may break grammar; they are not removed by the ranges."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, production credit, title page, contents, the end line, and 22 translator/editor footnotes (numbered [n], placed after aphorisms; mostly German originals of words, one signed '--Ed.')."
+}

@@ -1,0 +1,39 @@
+{
+ "file": "pg18267.txt",
+ "keep": [
+  [
+   91,
+   91
+  ],
+  [
+   105,
+   109
+  ],
+  [
+   176,
+   2789
+  ]
+ ],
+ "remove_inside": [
+  [
+   559,
+   559
+  ],
+  [
+   561,
+   561
+  ],
+  [
+   992,
+   992
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [],
+ "uncertain": [
+  "Lines 105-109: the two epigraphs (an Indian proverb from Bothlingk plus a gloss) sit between the title page and the translator's introduction; kept as Nietzsche's motto, but this is not verified.",
+  "Lines 559 'PLANS AND THOUGHTS RELATING TO A WORK ON PHILOLOGY', 561 '(1875)' and 992 '(THE FINAL DRAFT OF THE FIRST CHAPTER.)' are treated as editorial grouping or dating labels and removed. The Voltaire motto (995) and the in-note headings at 603, 1550 and 2656 are kept as his.",
+  "'[Greek: ...]' transliterations (e.g. 1217, 1650, 1658) are left in the text; they are not notes."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, title page, contents, 'translated by' lines, J. M. Kennedy's translator's introduction (112-171), three editorial labels, the FOOTNOTES block of 14 translator notes (2792-2832) and the printer's colophon."
+}

@@ -1,0 +1,28 @@
+# What stays on the laptop and never goes into the repository.
+
+# His real memory: what he saw and was told, and small pictures that can show people.
+memory/
+
+# Downloaded software and models (large; fetched again when needed).
+.venv/
+models/
+tools/
+
+# His library: the Wikipedia files and the title list built from them.
+library/wikipedia/
+library/titles.sqlite
+
+# Book texts (downloaded from Project Gutenberg; the clean copies can be cut again from books/clean/how-cut).
+books/english/
+books/german/
+books/clean/english/
+books/clean/german/
+
+# Pictures used for tests.
+test-pictures/
+
+# Leftovers that Python or Windows may write.
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

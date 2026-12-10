@@ -1,0 +1,22 @@
+# Installed into .venv with uv. PyTorch comes from the GPU index, the rest from PyPI:
+#   uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu132
+#   uv pip install timm opencv-python-headless numpy pillow
+#   uv pip install transformers        (runs the guide model; brings tokenizers, pydantic and a few small helpers)
+# llama-cpp-python runs the language model that writes his questions. Its GPU build is not on PyPI: it is the
+# cu132 Windows wheel from the project's own releases page on GitHub (llama_cpp_python-0.3.36-py3-none-win_amd64.whl),
+# installed with "uv pip install <that file>". diskcache comes from PyPI.
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+timm==1.0.31
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+pillow==13.0.0
+transformers==5.26.0
+tokenizers==0.23.3
+llama-cpp-python==0.3.36
+diskcache==5.6.3
+# mwparserfromhell turns a Wikipedia page's markup into plain text for his library (from PyPI).
+mwparserfromhell==0.7.2
+# anthropic is used only by tests/reflect_api.py, the measurement of Claude Opus 5.5 for his reflections (from PyPI).
+# eyes.py does not use it and stays offline.
+anthropic==2.18.0

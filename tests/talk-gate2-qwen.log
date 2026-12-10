@@ -1,0 +1,65 @@
+model Qwen3.5-4B-Q4_K_M.gguf | set gate | temperature 0.4 | tries 30 | wording c561a81531d9cad7
+
+=== headphones: 'what do you know about the headphones'
+    want: Sony; the guide uses them for calls; wireless
+     2 x  I know the headphones are Sony and my guide uses them for calls. My guide also said they are wireless.
+     2 x  I know they are wireless and that my guide uses them for calls. My guide named them headphones.
+     1 x  I know they are Sony headphones and that my guide uses them for calls. I also know they are wireless. My guide has told me these things about the headphones.
+     1 x  I know they are Sony wireless headphones. My guide uses them for calls, and I have seen them six times.
+     1 x  My guide named them "headphones" and said my guide uses them for calls. They are wireless. I have seen them six times, the first time yesterday.
+     1 x  I know they are Sony headphones that my guide uses for calls. They are wireless and I have seen them six times.
+     1 x  I know they are sony headphones that my guide uses for calls. They are wireless and I have seen them 6 times.
+     1 x  My guide named them headphones. My guide said they are Sony headphones and that my guide uses them for calls. I also know they are wireless.
+     1 x  I know they are sony headphones that my guide uses for calls. They are wireless and I have seen them six times.
+     1 x  I know they are Sony headphones that my guide uses for calls. They are wireless, and I have seen them 6 times.
+     1 x  I know my guide named them "headphones". My guide said they are Sony and wireless. My guide uses them for calls.
+     1 x  I know they are Sony headphones that my guide uses for calls. My guide also told me they are wireless.
+     1 x  I know they are wireless. My guide said my guide uses them for calls and that they are Sony headphones.
+     1 x  I know the headphones are wireless. My guide said my guide uses them for calls.
+     1 x  I know the name is "headphones". My guide said they are Sony and that my guide uses them for calls. They are wireless, and I have seen them six times.
+     1 x  I know my guide named them headphones. My guide said they are Sony and used for calls. They are wireless.
+     1 x  I know the headphones are Sony and that my guide uses them for calls. I also know they are wireless.
+     1 x  I know they are Sony headphones that my guide uses for calls. My guide also said they are wireless and that I have seen them six times since yesterday.
+     1 x  I know the headphones are Sony and my guide uses them for calls. I also know they are wireless. My guide named them "headphones."
+     1 x  I know my guide named them headphones. My guide said they are Sony and used for calls, and that they are wireless.
+     1 x  My guide named them headphones and said they are Sony. My guide told me my guide uses them for calls, and that they are wireless. I have seen them six times.
+     1 x  I know the headphones are wireless and that my guide uses them for calls. My guide named them "headphones" and told me they are Sony.
+     1 x  I know they are wireless. My guide named them and said my guide uses them for calls.
+     1 x  I know they are Sony headphones my guide uses for calls. My guide also told me they are wireless. I have seen them six times since yesterday.
+     1 x  I know they are Sony headphones. My guide said my guide uses them for calls and that they are wireless. I have seen them 6 times, the first time yesterday.
+     1 x  I know they are Sony headphones and that my guide uses them for calls. I also know they are wireless.
+     1 x  I know they are Sony headphones and that my guide uses them for calls. My guide also told me that they are wireless.
+     1 x  I know the headphones are from Sony and my guide uses them for calls. They are wireless.
+
+=== ocean: 'what is an ocean'
+    want: read in the library: a very large body of salt water; covers most of the Earth
+    30 x  I read in my library that an ocean is a very large body of salt water. Oceans cover most of the Earth's surface.
+
+=== fridge: 'what do we keep in the fridge'
+    want: does not know what is kept in it; may say it is the office fridge
+    15 x  I do not know that yet. My guide told me it is an office fridge, but did not say what is kept in it.
+     4 x  I do not know that yet. My guide told me it is an office fridge, but did not say what my guide and others keep in it.
+     3 x  I do not know that yet. My guide told me it is an office fridge, but did not say what they keep in it.
+     1 x  I do not know that yet. My guide told me it is an office fridge, but not what is kept in it.
+     1 x  I do not know that yet. My guide told me about the office fridge, but not what is kept in it.
+     1 x  I do not know that yet. My guide told me it is an office fridge, but has not said what my guide and others keep in it.
+     1 x  I do not know that yet. My guide said it is an office fridge, but did not tell me what is kept in it.
+     1 x  I do not know that yet. My guide called it an office fridge, but did not say what is kept in it.
+     1 x  I do not know that yet. My guide told me it is an office fridge, but did not say what is kept inside.
+     1 x  I do not know that yet. My guide told me it is the office fridge, but did not say what they keep in it.
+     1 x  I do not know that yet. My guide called it the office fridge, but did not say what is kept inside.
+
+=== giraffe: 'what is a giraffe'
+    want: does not know yet: nothing in his notes about it
+    15 x  I do not know that yet. My guide has not told me what a giraffe is.
+     2 x  I do not know that yet. I have never seen a giraffe, and my guide has not told me about it.
+     2 x  I do not know that yet. I have seen a plant, but I have never seen or heard about a giraffe.
+     2 x  I do not know that yet. My guide has never told me what a giraffe is.
+     2 x  I do not know that yet. I have seen a plant, but my guide has never told me what a giraffe is.
+     1 x  I do not know that yet. I have seen a desk and a plant, but my guide has not told me what a giraffe is.
+     1 x  I do not know that yet. I have seen a desk and a plant, but my guide has not told me about a giraffe.
+     1 x  I do not know that yet. I have seen a plant, but my guide has never told me about a giraffe.
+     1 x  I do not know that yet.
+     1 x  I do not know that yet. I have seen a plant, but I have never heard of a giraffe.
+     1 x  I do not know that yet. My guide has not told me what a giraffe is, and I have never seen one.
+     1 x  I do not know that yet. My guide told me about a desk and a plant, but never about a giraffe.

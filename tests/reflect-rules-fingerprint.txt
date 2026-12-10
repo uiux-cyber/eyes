@@ -1,0 +1,3 @@
+Reflection trial: the rules and the pages as first written, before any model was run.
+Written 2026-12-09 12:24:09. rules 34b9893a1089ce4c | pages e45aa48acd903723 | whole file e3754fc664043ee0
+The rules and the pages must keep these two fingerprints to the end of the round (reflect_trial.py <folder> - marks prints them).

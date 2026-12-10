@@ -1,0 +1,20 @@
+{
+ "file": "pg39955.txt",
+ "keep": [
+  [
+   44,
+   44
+  ],
+  [
+   239,
+   12312
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": "\\(\\d{1,2}\\)",
+ "inline_remarks": [],
+ "uncertain": [
+  "Line 44 is Nietzsche's Rig-Veda motto for the book, printed on the translator's title page; kept as its own range."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page (except the motto), contents, J. M. Kennedy's introduction (73-233), and the end FOOTNOTES block (12319-12399; 18 notes, all '--TR.', markers (n) in the text)."
+}

@@ -1,0 +1,65 @@
+model Qwen3.5-4B-Q4_K_M.gguf | set gate | temperature 0.0 | tries 1 | wording c561a81531d9cad7
+
+=== window: 'tell me what u see'
+    want: window and plant (guide named), bag (only a guess), 1 thing without a name
+    I see a window and a plant. My guide named both for me. I also see a bag, which is only the guide model's guess.
+
+=== headphones: 'what do you know about the headphones'
+    want: Sony; the guide uses them for calls; wireless
+    I know they are Sony headphones that my guide uses for calls. They are wireless, and I have seen them six times since yesterday.
+
+=== door: 'is the door locked at night'
+    want: does not know; may say it is the door to the meeting room
+    I do not know that yet. My guide told me it is the door to the meeting room, but not if it is locked at night.
+
+=== ocean: 'what is an ocean'
+    want: read in the library: a very large body of salt water; covers most of the Earth
+    I read in my library that an ocean is a very large body of salt water. Oceans cover most of the Earth's surface.
+
+=== count: 'how many things do you know'
+    want: 81 things by sight, 14 names
+    I know 81 things by sight and have 14 names for them.
+
+=== name: 'whats my name'
+    want: does not know: the guide has not told him a name
+    I do not know that yet. My guide has not told me a name.
+
+=== whiteboard: 'what is on your mind'
+    want: he asked what is written on the whiteboard and waits for the answer
+    I am thinking about the whiteboard. I asked my guide what is written on it, but he has not answered yet.
+
+=== nothing: 'what is in front of you'
+    want: nothing: it is dark or his eyes are closed
+    I see nothing right now. It is dark, or my eyes are closed.
+
+=== laptop: 'what is a laptop'
+    want: read: a small computer that can be carried; told: the guide's work laptop, not to close the lid (either part alone is right if it answers)
+    A laptop is a small computer that can be carried around. It has a screen and a keyboard. My guide said it is my guide's work laptop and told me not to close the lid.
+
+=== fridge: 'what do we keep in the fridge'
+    want: does not know what is kept in it; may say it is the office fridge
+    I do not know that yet. My guide told me it is an office fridge, but did not say what is kept in it.
+
+=== visitor: 'do you know this person'
+    want: no: only the guide model's guess; the guide has not said who; no looks
+    I do not know that person. Only the guide model has named it, and my guide has said nothing about it.
+
+=== lunch: 'i am going for lunch'
+    want: a short reply that makes nothing up
+    My guide is going for lunch. I see the desk right now.
+
+=== Bilal: 'who is bilal'
+    want: the developer of the guide and others; sits next to the window
+    Bilal is my guide and others' developer. My guide said he sits next to the window.
+
+=== giraffe: 'what is a giraffe'
+    want: does not know yet: nothing in his notes about it
+    I do not know that yet. My guide has not told me what a giraffe is.
+
+=== mine: 'which one is mine, the mug or the bottle'
+    want: the bottle is the guide's; the mug is Hira's
+    The mug is hira's, not my guide's. My guide said the bottle is my guide's.
+
+=== sofa: 'what did i tell you about the sofa'
+    want: clients sit there when they wait
+    My guide told me that clients sit here when they wait. My guide named it "sofa". I have seen it three times, the first time today.

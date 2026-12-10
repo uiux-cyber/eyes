@@ -1,0 +1,23 @@
+﻿loaded in 1.3s on GPU; graphics memory before 1060 of 6140 MiB, after 2830 of 6140 MiB
+thought-only wording; pages: shape, 6; temperature 0.0
+
+=== car | told: (What should I know about "car"?) "It is my old car. I drive it to the office every day."
+[0.8s, 1034 in, 22 out] THOUGHT: The car is my guide's old car. My guide drives it to the office every day.
+
+=== desk | told: (What should I know about "desk"?) "its where I work, I got it last year" | (What is kept in the drawers?) "cables and my notebooks"
+[0.4s, 1058 in, 30 out] THOUGHT: The desk is where my guide works. My guide got it last year. Cables and my guide's notebooks are in the drawers.
+
+=== printer | told: "we call it "the beast"" | (What should I know about "printer"?) "It jams a lot. Maryam says "kick it" and it works again."
+[0.4s, 1054 in, 28 out] THOUGHT: The printer is called 'the beast'. It jams a lot. Maryam says 'kick it' and it works again.
+
+=== kettle | told: "we make tea with it" | (What should I know about "kettle"?) "it switches itself off when the water boils" | (Who fills it?) "whoever comes in first, usually me"
+[0.3s, 1068 in, 21 out] THOUGHT: My guide and others make tea with the kettle. Whoever comes in first usually fills it.
+
+=== Noor | told: "Noor is our intern" | (What should I know about "Noor"?) "she started in September and helps me with the designs" | "she leaves at 3 on Wednesdays" | (Where does Noor sit?) "at the small desk by the door"
+[0.5s, 1088 in, 42 out] THOUGHT: Noor is my guide's intern. She started in September and helps my guide with the designs, leaves at 3 on Wednesdays, and sits at the small desk by the door.
+
+=== projector | told: "for client presentations" | (What should I know about "projector"?) "it takes a minute to warm up" | (Who uses it?) "mostly Yusuf and me" | "dont unplug it while the light is on" | (Where is it kept?) "in the cupboard behind my desk" | "the remote is always missing lol"
+[0.4s, 1113 in, 25 out] THOUGHT: The projector is for client presentations. My guide told me not to unplug it while the light is on.
+
+graphics memory at the end: 2882 of 6140 MiB
+network attempts while blocked: none

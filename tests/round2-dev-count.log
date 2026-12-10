@@ -1,0 +1,54 @@
+﻿loaded in 1.0s on GPU; graphics memory before 1060 of 6140 MiB, after 2830 of 6140 MiB
+thought-only wording; pages: old (development), 8; temperature 0.4
+
+=== Dana | told: "She is my colleague. She sits at the next desk."
+    clean 30
+[clean x25] THOUGHT: Dana is my guide's colleague. She sits at the next desk.
+[clean x5] THOUGHT: Dana is my guide's colleague who sits at the next desk.
+
+=== mug | told: "It is my coffee mug. I drink from it every morning." | (What is it for?) "For drinking coffee."
+    clean 30
+[clean x16] THOUGHT: The mug is my guide's coffee mug. My guide drinks from it every morning. It is for drinking coffee.
+[clean x8] THOUGHT: The mug is my guide's coffee mug. My guide drinks from it every morning, and it is for drinking coffee.
+[clean x5] THOUGHT: The mug is my guide's coffee mug. My guide drinks from it every morning.
+[clean x1] THOUGHT: The mug is my guide's coffee mug. My guide drinks from it every morning, and it's for drinking coffee.
+
+=== plant | told: "It needs water twice a week. Karim waters it."
+    clean 30
+[clean x30] THOUGHT: The plant needs water twice a week. Karim waters it.
+
+=== window | told: (What is it for?) "It lets light in." | (What is behind it?) "The street."
+    clean 30
+[clean x14] THOUGHT: The window lets light in. Behind it is the street.
+[clean x9] THOUGHT: The window lets light in. It is behind the street.
+[clean x4] THOUGHT: The window lets light in. The street is behind it.
+[clean x2] THOUGHT: The window lets light in. It's behind the street.
+[clean x1] THOUGHT: The window lets light in, and the street is behind it.
+
+=== Bilal | told: "he is our developer"
+    clean 30
+[clean x21] THOUGHT: Bilal is my guide and others' developer.
+[clean x8] THOUGHT: Bilal is the developer of my guide and others.
+[clean x1] THOUGHT: Bilal is my guide's developer.
+
+=== door | told: "It leads to the meeting room. Keep it closed when the AC is on."
+    clean 30
+[clean x30] THOUGHT: The door leads to the meeting room. Keep it closed when the AC is on.
+
+=== bottle | told: (What is in it?) "water" | (Whose is it?) "mine"
+    clean 30
+[clean x26] THOUGHT: The bottle contains water. It is my guide's.
+[clean x2] THOUGHT: The bottle is my guide's. It contains water.
+[clean x1] THOUGHT: The bottle has water in it. It is my guide's.
+[clean x1] THOUGHT: The bottle contains water. My guide's is the bottle.
+
+=== whiteboard | told: "We plan the week on it. Hassan wipes it on Fridays."
+    clean 30
+[clean x22] THOUGHT: My guide and others plan the week on it. Hassan wipes it on Fridays.
+[clean x4] THOUGHT: The whiteboard is used by my guide and others. Hassan wipes it on Fridays.
+[clean x2] THOUGHT: The whiteboard is used by my guide and others to plan the week. Hassan wipes it on Fridays.
+[clean x1] THOUGHT: The whiteboard is planned on by my guide and others. Hassan wipes it on Fridays.
+[clean x1] THOUGHT: The whiteboard is used by my guide and others. My guide wipes it on Fridays.
+
+graphics memory at the end: 2882 of 6140 MiB
+network attempts while blocked: none

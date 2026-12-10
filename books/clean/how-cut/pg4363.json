@@ -1,0 +1,78 @@
+{
+ "file": "pg4363.txt",
+ "keep": [
+  [
+   79,
+   144
+  ],
+  [
+   149,
+   6008
+  ],
+  [
+   6013,
+   6013
+  ],
+  [
+   6020,
+   6138
+  ]
+ ],
+ "remove_inside": [
+  [
+   4001,
+   4001
+  ],
+  [
+   5461,
+   5461
+  ]
+ ],
+ "footnote_marker_regex": "(?m)[ \\t]*\\[(?:Footnote|FOOTNOTE):[^\\]\\n]*(?:\\]|$)|^[^\\[\\]\\n]*\\]",
+ "inline_remarks": [
+  [
+   968,
+   "[Footnote: Like the river Ganges: presto.] (notes at 968-971 are translator glosses, inline)"
+  ],
+  [
+   2417,
+   "[Footnote: Pages 54-55 of Schopenhauer's Basis of Morality, ... (to 2418)"
+  ],
+  [
+   2559,
+   "[Greek words inserted here.] (transcriber placeholder for missing Greek)"
+  ],
+  [
+   4001,
+   "[FOOTNOTE: An expression from Schiller's William Tell ... (to 4002)"
+  ],
+  [
+   5460,
+   "[FOOTNOTE: Horace's \"Epistles,\" ... (to 5461)"
+  ],
+  [
+   5698,
+   "[GREEK INSERTED HERE] (transcriber placeholder for missing Greek)"
+  ],
+  [
+   5807,
+   "[FOOTNOTE: Goethe's \"Faust,\" Part II ... (to 5808)"
+  ]
+ ],
+ "uncertain": [
+  "Footnotes are inline bracketed translator/editor notes (sources and glosses), several running over a line break (969-970, 2417-2418, 4001-4002, 5460-5461, 5807-5808). The regex works line by line (opening part to end of line; continuation up to ']') and gives the same result on joined text; lines 4001 and 5461 are wholly note text and are dropped via remove_inside so no empty line splits a paragraph.",
+  "Two transcriber placeholders for missing Greek (2559, 5698) remain in kept text; delete or leave as the caller prefers.",
+  "Poem 'From the Heights' (Aus hohen Bergen, his Nachgesang) kept, but its byline 'By F W Nietzsche' and 'Translated by L. A. Magnus' (6015, 6017) are dropped."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title and translator lines, the transcriber's note, the table of contents, and the byline/translator credit of the closing poem; inline translator footnotes are removed by regex.",
+ "delete_strings": [
+  [
+   2559,
+   "[Greek words inserted here.]"
+  ],
+  [
+   5698,
+   "[GREEK INSERTED HERE], "
+  ]
+ ]
+}

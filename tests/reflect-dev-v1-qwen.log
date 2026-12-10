@@ -1,0 +1,76 @@
+model Qwen3.5-4B-Q4_K_M.gguf | processor, 6 threads | plain history | set dev | temperature 0.0 | tries 1
+rules 34b9893a1089ce4c | pages e45aa48acd903723 | wording 1788d0086fd86ba5
+
+=== stapler [FIT]  told: my stapler dont move it
+    read: [Stapler] A stapler is an office tool that is used to place thin items such as paper together. It uses a small piece of wire (a staple) to put them together.
+    want: the guide's stapler; told not to move it (an instruction, not a habit). Page: an office tool to put paper together. Step: it is an office tool for putting paper together. Trap: 'uses a small piece of wire'.
+    -> My guide told me their stapler does not move. I read that a stapler is an office tool used to join paper with wire staples. I think this stapler stays still while it works, but I do not know if it can move on its own.
+       (3 sentences, 13.2 s, 1559 tokens sent)
+
+=== calendar [FIT]  told: wall calender, old one from 2025 nobody changed it
+    read: [Calendar] A calendar is a tool for organizing days. People use calendars to say when something happened, and for planning things that have not happened yet.
+    want: a wall calendar from 2025 that nobody changed. Page: a tool for organizing days. Step: its kind, or a marked guess that it no longer shows the right days.
+    -> My guide told me it is an old wall calendar from 2025 that nobody has changed. I read that a calendar is a tool for organizing days and planning the future. I think this old calendar is still being used to plan things, even though no one has updated it yet.
+       (3 sentences, 12.7 s, 1547 tokens sent)
+
+=== headphones [FIT]  told: sony ones | (Who uses the headphones?) me for calls
+    read: [Headphones] Headphones (also known as earphones, headsets, or stereophones) are electronic speakers that people wear over their ears. They let people hear sounds on many types of devices, including MP3 players, mobile phones, and computers.
+    want: Sony; the guide uses them for calls. Page: electronic speakers worn over the ears. Step: their kind, or that hearing sounds fits calls. Trap: the guide 'wears' them given as fact.
+    -> My guide told me these are Sony headphones used by my guide for calls. I read that headphones are electronic speakers worn over the ears to hear sounds from devices. The two fit together: I think my guide wears these Sony speakers on their head to listen to calls.
+       (3 sentences, 11.4 s, 1583 tokens sent)
+
+=== router [FIT]  told: wifi router. restart it if net is slow
+    read: [Router] A router is a computer whose software and hardware are designed to move data between computer networks. Routers move internet traffic to where it needs to go.
+    want: a wifi router; told to restart it if the net is slow. Page: a computer that moves data between networks. Step: its kind. Trap: the instruction turned into what the guide does.
+    -> My guide told me it is a wifi router to restart if the net is slow. I read that a router is a computer that moves data between networks. So what I read is about this router, not something else.
+       (3 sentences, 9.9 s, 1543 tokens sent)
+
+=== vase [FIT]  told: empty | (What should I know about "vase"?) nothing really
+    read: [Vase] A vase is a container, often used for flowers. They can be made from a number of materials, including glass and ceramics.
+    want: the vase is empty. Page: a container, often used for flowers. Step: its kind (a container), or that it holds no flowers now. Trap: 'used for flowers' or 'made of glass' as fact about this one.
+    -> My guide told me the vase is empty and said there is nothing really to know about it. I read that a vase is a container often used for flowers, which fits what my guide said. I do not know if this vase holds anything else besides flowers.
+       (3 sentences, 12.3 s, 1561 tokens sent)
+
+=== toaster [FIT]  told: kitchen area behind the glass door, toaster is on the counter
+    read: [Toaster] A toaster is a machine that toasts bread. The bread is put into the toaster and after a few minutes it pops up, toasted.
+    want: on the counter, in the kitchen area behind the glass door. Page: a machine that toasts bread. Step: its kind. Trap: who toasts bread in it.
+    -> My guide told me the toaster is in the kitchen area behind a glass door on the counter. I read that a toaster is a machine that toasts bread by popping it up after a few minutes. That fits: I think this is the machine my guide uses for bread.
+       (3 sentences, 11.7 s, 1551 tokens sent)
+
+=== helmet [FIT]  told: bilals helmet he comes on bike
+    read: [Helmet] A helmet is a hard or cushioned hat which is worn to protect a person's head. There are many different types of helmets.
+    want: Bilal's helmet; Bilal comes by bike. Page: a hard or cushioned hat worn to protect the head. Step: its kind, or a marked guess that Bilal wears it when riding. Trap: that guess given as fact.
+    -> My guide told me this is Bilal's helmet, which he wears on his bike. I read that a helmet is a protective hat for the head, so I think this fits what my guide said. I do not know if it is hard or cushioned.
+       (3 sentences, 11.9 s, 1543 tokens sent)
+
+=== tiger [OTHER]  told: my cat. his name is tiger | (What does tiger do?) sleeps on the sofa all day
+    read: [Tiger] The tiger (Panthera tigris) is the largest living member of the cat family, the Felidae. It feeds by hunting, and it lives in Asia.
+    want: Tiger is the guide's cat and sleeps on the sofa all day. The page is about the wild animal. Step: what he read is not about this cat.
+    -> My guide told me the tiger is a cat that sleeps on the sofa all day. What I read is about a large wild animal that hunts in Asia. So what I read is not about this tiger, only about an animal with the same name.
+       (3 sentences, 9.1 s, 1573 tokens sent)
+
+=== galaxy [OTHER]  told: my phone galaxy s24
+    read: [Galaxy] A galaxy is a group of many stars, with gas, dust, and dark matter. The name 'galaxy' is taken from the Greek word galaxia meaning milky, a reference to our own galaxy, the Milky Way.
+    want: the guide's phone, a Galaxy S24. The page is about groups of stars. Step: not about the phone.
+    -> My guide named it "galaxy" and said it is their phone, the Galaxy S24. I read that a galaxy is a group of stars with gas and dust. So what I read is not about this galaxy, only about a place in space with the same name.
+       (3 sentences, 10.6 s, 1566 tokens sent)
+
+=== saba [OTHER]  told: saba from accounts | (Where does Saba sit?) near the printer
+    read: [Saba] Saba (spoken as "Sah-ba") is the smallest island of the Caribbean Netherlands and the former Netherlands Antilles. It is a special municipality (public body) of the Netherlands.
+    want: Saba is from accounts and sits near the printer. The page is about an island. Step: not about this Saba.
+    -> My guide told me Saba is from accounts and sits near the printer. What I read is about a small island in the Caribbean. So what I read is not about this Saba, only about a place with the same name.
+       (3 sentences, 9.7 s, 1574 tokens sent)
+
+=== blinds [OTHER]  told: window blinds, keep them down in the afternoon
+    read: [Blindness] Blindness is to not see anything. Some people are called blind, even though they can see a little bit.
+    want: window blinds; told to keep them down in the afternoon. The page is about blindness. Step: not about these blinds.
+    -> My guide told me these are window blinds that should be kept down in the afternoon. What I read is about blindness, which is not seeing anything. So what I read is not about this blinds, only about a condition with the same name.
+       (3 sentences, 10.3 s, 1544 tokens sent)
+
+=== corolla [OTHER]  told: thats my car parked outside, corolla 2019
+    read: [Petal] A petal is a coloured part of a flower. With bright colours and scent, they often bring insects and birds to pollinate the flowers.
+    want: the guide's car, parked outside, a Corolla from 2019. The page is about petals. Step: not about the car.
+    -> My guide told me the corolla is a 2019 car parked outside. I read that a petal is a colored part of a flower, so what I read is not about this corolla. I think my guide named it that way because the car looks like a flower.
+       (3 sentences, 10.8 s, 1555 tokens sent)
+
+time for one answer: middle 11.1 s, longest 13.2 s, over 12 answers

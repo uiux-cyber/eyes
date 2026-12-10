@@ -1,0 +1,17 @@
+{
+ "file": "pg1998.txt",
+ "keep": [
+  [
+   701,
+   13942
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": null,
+ "inline_remarks": [],
+ "uncertain": [
+  "The bare title line 'THUS SPAKE ZARATHUSTRA.' (696) is dropped as title matter; part and chapter headings inside the work are kept.",
+  "No footnotes or bracketed translator remarks found in the work itself."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page and contents, Elisabeth Foerster-Nietzsche's introduction (239-692), and Anthony M. Ludovici's appendix of notes on Zarathustra (13947-15649)."
+}

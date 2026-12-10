@@ -1,0 +1,90 @@
+{
+ "file": "pg51580.txt",
+ "keep": [
+  [
+   178,
+   421
+  ],
+  [
+   433,
+   3620
+  ],
+  [
+   3663,
+   4296
+  ]
+ ],
+ "remove_inside": [
+  [
+   440,
+   440
+  ],
+  [
+   1130,
+   1130
+  ],
+  [
+   1282,
+   1283
+  ],
+  [
+   1773,
+   1782
+  ],
+  [
+   1789,
+   1789
+  ],
+  [
+   2333,
+   2333
+  ],
+  [
+   2980,
+   2987
+  ],
+  [
+   2994,
+   2994
+  ],
+  [
+   3665,
+   3665
+  ],
+  [
+   4041,
+   4041
+  ],
+  [
+   4247,
+   4248
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   1281,
+   " [the"
+  ],
+  [
+   1284,
+   "acquisition of facts, _e.g._ history, mathematics, etc.]"
+  ]
+ ],
+ "uncertain": [
+  "Lines 1281-1284 hold a bracketed translator's gloss on 'formal education'. Lines 1282-1283 lie wholly inside it and are in remove_inside (this also drops marker [5]); delete the two inline_remarks strings exactly from the end of 1281 and the start of 1284.",
+  "The lecture-date lines and the 'Inaugural Address ... 1869' line (3665) are treated as editorial and removed.",
+  "Duplicates: 178-3620 = pg28146; 3663-4296 = pg18188."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, title page, contents, Kennedy's translator's introduction (83-172), lecture-date lines, the FOOTNOTES blocks and in-paragraph translator notes, the editor's bracketed note after the fifth lecture (3622-3631) and the matter between the two works; kept his Preface, Introduction, five lectures and 'Homer and Classical Philology'.",
+ "delete_strings": [
+  [
+   1281,
+   " [the"
+  ],
+  [
+   1284,
+   "acquisition of facts, _e.g._ history, mathematics, etc.]"
+  ]
+ ]
+}

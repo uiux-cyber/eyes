@@ -1,0 +1,3 @@
+Reflection trial, Opus round: the added rules as first written, before any request was sent to the API.
+Written 2026-12-09 13:01:49. rules 34b9893a1089ce4c | pages e45aa48acd903723 | Opus rules 0cc77f152bfa3a53 | whole file 662d7abf29afdc1a
+No request had been sent at this time: the anthropic package was not installed and no key was set.

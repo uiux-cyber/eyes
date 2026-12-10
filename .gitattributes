@@ -1,0 +1,3 @@
+# Keep every file byte for byte as it is on the laptop. Some files (the program and the measured wording in tests)
+# are checked against fingerprints, so git must never change their line endings.
+* -text

@@ -1,0 +1,85 @@
+{
+ "file": "pg52190.txt",
+ "keep": [
+  [
+   324,
+   4124
+  ],
+  [
+   4167,
+   6278
+  ]
+ ],
+ "remove_inside": [
+  [
+   982,
+   992
+  ],
+  [
+   1661,
+   1687
+  ],
+  [
+   2025,
+   2028
+  ],
+  [
+   2218,
+   2226
+  ],
+  [
+   2400,
+   2407
+  ],
+  [
+   2640,
+   2650
+  ],
+  [
+   2796,
+   2796
+  ],
+  [
+   3512,
+   3522
+  ],
+  [
+   3764,
+   3779
+  ],
+  [
+   4762,
+   4786
+  ],
+  [
+   5111,
+   5124
+  ],
+  [
+   5132,
+   5132
+  ],
+  [
+   5624,
+   5626
+  ],
+  [
+   5633,
+   5633
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   6281,
+   "[The numbering given corresponds to that of the original ... --TR.] (6281-6282; outside keep)"
+  ]
+ ],
+ "uncertain": [
+  "Kept the birthday interlude 474-485 and the heading 'ECCE HOMO / HOW ONE BECOMES WHAT ONE IS' (490-493) as part of the work.",
+  "Removed the editorial date lines '(1888)' (5132) and '(1882-88)' (5633) under the Dithyramb headings (the only parenthesised-year lines in 4167-6278); the grouping heads 'SONGS, EPIGRAMS, ETC.', 'SONGS', 'EPIGRAMS', 'SPEECHES, PARABLES, AND SIMILES' are kept but may be the editors'.",
+  "The poetry section mixes poems Nietzsche published with notebook verses and fragments; all are his. Ecce Homo footnote 1 (4127-4128) and the closing translator note/footnotes (6281-6290) fall outside the keep ranges.",
+  "Dropped 'Hymn to Life' (6295-6301): words by Lou Salome, music only by Nietzsche, and the text holds only an illustration placeholder."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, Ludovici's translator's introduction (108-319), the editorial note to the poetry (4133-4162), all translator footnote blocks (including 'Translated by ...' credits), editorial date lines, and the Hymn to Life page."
+}

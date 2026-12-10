@@ -1,0 +1,73 @@
+{
+ "file": "pg25012.txt",
+ "keep": [
+  [
+   496,
+   1768
+  ],
+  [
+   1774,
+   2462
+  ],
+  [
+   2478,
+   3244
+  ],
+  [
+   3275,
+   3285
+  ],
+  [
+   3289,
+   3300
+  ],
+  [
+   3305,
+   3312
+  ],
+  [
+   2467,
+   2468
+  ]
+ ],
+ "remove_inside": [],
+ "footnote_marker_regex": "\\(\\d{1,2}\\)",
+ "inline_remarks": [
+  [
+   3275,
+   "_   10 Note._—"
+  ],
+  [
+   3289,
+   "   12 "
+  ],
+  [
+   3305,
+   "   14 "
+  ]
+ ],
+ "uncertain": [
+  "Footnotes 10, 12 and 14 (lines 3275-3285, 3289-3300, 3305-3312) are Nietzsche's own notes to The Case of Wagner (first person, unsigned; the other notes end '-Tr.' or are Ludovici's). They are kept as separate ranges after the aphorisms, out of their place in the text. Their first lines carry note-number residue to strip: '_   10 Note._-' at 3275, '   12 ' at 3289, '   14 ' at 3305. The marker regex also deletes their in-text anchors (10) at 1197, (12) at 1479, (14) at 1750.",
+  "Selected Aphorisms: dropped the translator's title (2468-2469) and the date line '(Summer 1878.)' (2474). The italic group headings at 2818, 2974, 3228 are kept but may be editorial.",
+  "Aphorism numbers in Selected Aphorisms (1.-76.) are kept; they may be the selector's numbering."
+ ],
+ "removed_summary": "Removed the Gutenberg header/licence, title page, contents, Ludovici's Translator's Preface (73-209) and Preface to the Third Edition (215-490), the Selected Aphorisms title and date line, and the end FOOTNOTES block (3251-3324) except Nietzsche's own notes 10, 12, 14; translator notes are numbered (n) in the text.",
+ "delete_strings": [
+  [
+   3275,
+   "   10 "
+  ],
+  [
+   3289,
+   "   12 "
+  ],
+  [
+   3305,
+   "   14 "
+  ],
+  [
+   2468,
+   " FROM NIETZSCHE’S RETROSPECT OF HIS YEARS OF FRIENDSHIP"
+  ]
+ ]
+}

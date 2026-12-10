@@ -1,0 +1,48 @@
+{
+ "file": "pg5652.txt",
+ "keep": [
+  [
+   848,
+   3186
+  ],
+  [
+   3194,
+   5694
+  ]
+ ],
+ "remove_inside": [
+  [
+   853,
+   853
+  ],
+  [
+   1308,
+   1310
+  ],
+  [
+   1535,
+   1535
+  ],
+  [
+   1978,
+   1979
+  ],
+  [
+   3155,
+   3160
+  ]
+ ],
+ "footnote_marker_regex": " ?\\[\\d+\\]\\*",
+ "inline_remarks": [
+  [
+   2678,
+   "[he]"
+  ]
+ ],
+ "uncertain": [
+  "Note at 3155-3160: the translator left out Nietzsche's quoted Strauss passages at the end of section XI.",
+  "Section numerals are centred with leading spaces; there are underline rules at 846, 853 and 3192 (853 removed; the others are outside keep).",
+  "Same edition as pg51710 (duplicate text)."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, title page, contents, the editorial note, the editor's essay and translator's preface, and '[Footnote * : ...]' translator notes after paragraphs (markers look like [7]*), including the last one (3188-3191); kept both essays."
+}

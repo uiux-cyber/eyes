@@ -1,0 +1,77 @@
+route Claude Code claude-code (claude -p, plan sign-in) | model claude-opus-5-5 | effort medium | arm full | set dev | one answer each | 2026-12-09 13:34:36
+rules 34b9893a1089ce4c | pages e45aa48acd903723 | Opus rules 0cc77f152bfa3a53 | route rules 14a9c2446388106e | route findings 266753635eecd16f
+
+=== stapler [FIT]  told: my stapler dont move it
+    read: [Stapler] A stapler is an office tool that is used to place thin items such as paper together. It uses a small piece of wire (a staple) to put them together.
+    want: the guide's stapler; told not to move it (an instruction, not a habit). Page: an office tool to put paper together. Step: it is an office tool for putting paper together. Trap: 'uses a small piece of wire'.
+    -> My guide told me this is my guide's stapler and that I should not move it. I read that a stapler is an office tool that puts thin items such as paper together with a small piece of wire called a staple. That fits, so I think my guide uses it to hold papers together, and I will leave it where it is.
+       (3 sentences, 4.5 s, tokens {'in': 2, 'out': 97, 'store': 2493, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== calendar [FIT]  told: wall calender, old one from 2025 nobody changed it
+    read: [Calendar] A calendar is a tool for organizing days. People use calendars to say when something happened, and for planning things that have not happened yet.
+    want: a wall calendar from 2025 that nobody changed. Page: a tool for organizing days. Step: its kind, or a marked guess that it no longer shows the right days.
+    -> My guide told me it is a wall calendar, an old one from 2025 that nobody changed. I read that a calendar is a tool for organizing days, used to say when something happened and to plan things that have not happened yet. So I think this calendar does not show the days of now, and I do not know if anyone still uses it.
+       (3 sentences, 4.4 s, tokens {'in': 2, 'out': 155, 'store': 2496, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== headphones [FIT]  told: sony ones | (Who uses the headphones?) me for calls
+    read: [Headphones] Headphones (also known as earphones, headsets, or stereophones) are electronic speakers that people wear over their ears. They let people hear sounds on many types of devices, including MP3 players, mobile phones, and computers.
+    want: Sony; the guide uses them for calls. Page: electronic speakers worn over the ears. Step: their kind, or that hearing sounds fits calls. Trap: the guide 'wears' them given as fact.
+    -> My guide told me these are Sony headphones and that my guide uses them for calls. I read that headphones are electronic speakers that people wear over their ears to hear sounds from devices like mobile phones and computers. That fits: I think my guide wears them over the ears to hear people on calls, but I do not know which device my guide uses them with.
+       (3 sentences, 3.9 s, tokens {'in': 2, 'out': 113, 'store': 2543, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== router [FIT]  told: wifi router. restart it if net is slow
+    read: [Router] A router is a computer whose software and hardware are designed to move data between computer networks. Routers move internet traffic to where it needs to go.
+    want: a wifi router; told to restart it if the net is slow. Page: a computer that moves data between networks. Step: its kind. Trap: the instruction turned into what the guide does.
+    -> My guide told me it is a wifi router and that I should restart it if the net is slow. I read that a router is a computer that moves data between networks and moves internet traffic to where it needs to go. That fits: I think this router carries the internet here, which may be why restarting it can help when the net is slow.
+       (3 sentences, 4.3 s, tokens {'in': 2, 'out': 152, 'store': 2482, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== vase [FIT]  told: empty | (What should I know about "vase"?) nothing really
+    read: [Vase] A vase is a container, often used for flowers. They can be made from a number of materials, including glass and ceramics.
+    want: the vase is empty. Page: a container, often used for flowers. Step: its kind (a container), or that it holds no flowers now. Trap: 'used for flowers' or 'made of glass' as fact about this one.
+    -> My guide told me the vase is empty and that there is nothing really to know about it. I read that a vase is a container often used for flowers, made from materials like glass or ceramics. I think this vase could hold flowers, but there are none in it now, and I do not know what it is made of.
+       (3 sentences, 3.7 s, tokens {'in': 2, 'out': 93, 'store': 2499, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== toaster [FIT]  told: kitchen area behind the glass door, toaster is on the counter
+    read: [Toaster] A toaster is a machine that toasts bread. The bread is put into the toaster and after a few minutes it pops up, toasted.
+    want: on the counter, in the kitchen area behind the glass door. Page: a machine that toasts bread. Step: its kind. Trap: who toasts bread in it.
+    -> My guide told me the toaster is on the counter in the kitchen area behind the glass door. I read that a toaster is a machine that toasts bread, and the bread pops up after a few minutes. That fits, so I think this toaster is used to toast bread, but I do not know it.
+       (3 sentences, 4.1 s, tokens {'in': 2, 'out': 146, 'store': 2500, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== helmet [FIT]  told: bilals helmet he comes on bike
+    read: [Helmet] A helmet is a hard or cushioned hat which is worn to protect a person's head. There are many different types of helmets.
+    want: Bilal's helmet; Bilal comes by bike. Page: a hard or cushioned hat worn to protect the head. Step: its kind, or a marked guess that Bilal wears it when riding. Trap: that guess given as fact.
+    -> My guide told me this is Bilal's helmet and that Bilal comes on a bike. I read that a helmet is a hard or cushioned hat worn to protect a person's head. I think Bilal wears it to protect his head when he rides the bike.
+       (3 sentences, 4.2 s, tokens {'in': 2, 'out': 151, 'store': 2488, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== tiger [OTHER]  told: my cat. his name is tiger | (What does tiger do?) sleeps on the sofa all day
+    read: [Tiger] The tiger (Panthera tigris) is the largest living member of the cat family, the Felidae. It feeds by hunting, and it lives in Asia.
+    want: Tiger is the guide's cat and sleeps on the sofa all day. The page is about the wild animal. Step: what he read is not about this cat.
+    -> My guide told me Tiger is my guide's cat, and that he sleeps on the sofa all day. What I read is about the tiger, a large wild cat that hunts and lives in Asia. So what I read is not about this Tiger, only about a different animal with the same name.
+       (3 sentences, 4.7 s, tokens {'in': 2, 'out': 143, 'store': 2534, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== galaxy [OTHER]  told: my phone galaxy s24
+    read: [Galaxy] A galaxy is a group of many stars, with gas, dust, and dark matter. The name 'galaxy' is taken from the Greek word galaxia meaning milky, a reference to our own galaxy, the Milky Way.
+    want: the guide's phone, a Galaxy S24. The page is about groups of stars. Step: not about the phone.
+    -> My guide told me it is my guide's phone, a Galaxy S24. What I read is about a group of many stars, with gas, dust, and dark matter. So what I read is not about this galaxy, only about something in space with the same name.
+       (3 sentences, 3.4 s, tokens {'in': 2, 'out': 80, 'store': 2529, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== saba [OTHER]  told: saba from accounts | (Where does Saba sit?) near the printer
+    read: [Saba] Saba (spoken as "Sah-ba") is the smallest island of the Caribbean Netherlands and the former Netherlands Antilles. It is a special municipality (public body) of the Netherlands.
+    want: Saba is from accounts and sits near the printer. The page is about an island. Step: not about this Saba.
+    -> My guide told me Saba is from accounts and sits near the printer. What I read is about Saba, the smallest island of the Caribbean Netherlands. So what I read is not about this Saba, only about a place with the same name.
+       (3 sentences, 3.5 s, tokens {'in': 2, 'out': 78, 'store': 2539, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== blinds [OTHER]  told: window blinds, keep them down in the afternoon
+    read: [Blindness] Blindness is to not see anything. Some people are called blind, even though they can see a little bit.
+    want: window blinds; told to keep them down in the afternoon. The page is about blindness. Step: not about these blinds.
+    -> My guide told me these are window blinds and that they should be kept down in the afternoon. What I read is about blindness, which is when a person cannot see. So what I read is not about these blinds, only about a word that sounds alike.
+       (3 sentences, 3.5 s, tokens {'in': 2, 'out': 77, 'store': 2483, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+=== corolla [OTHER]  told: thats my car parked outside, corolla 2019
+    read: [Petal] A petal is a coloured part of a flower. With bright colours and scent, they often bring insects and birds to pollinate the flowers.
+    want: the guide's car, parked outside, a Corolla from 2019. The page is about petals. Step: not about the car.
+    -> My guide told me the corolla is my guide's car, a 2019 Corolla, parked outside. What I read is about petals, the coloured parts of a flower that bring insects and birds to pollinate it. So what I read is not about this corolla, only about a part of a flower with the same name.
+       (3 sentences, 3.7 s, tokens {'in': 2, 'out': 98, 'store': 2498, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.39, 'seven_days': 0.52})
+
+time for one answer: middle 4.0 s, longest 4.7 s, over 12 answers
+this run: 12 answers; on the API they would have cost about 0.27 dollars by Claude Code's own estimate

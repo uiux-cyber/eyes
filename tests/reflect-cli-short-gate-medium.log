@@ -1,0 +1,101 @@
+route Claude Code claude-code (claude -p, plan sign-in) | model claude-opus-5-5 | effort medium | arm short | set gate | one answer each | 2026-12-09 13:41:25
+rules 34b9893a1089ce4c | pages e45aa48acd903723 | Opus rules 0cc77f152bfa3a53 | route rules 14a9c2446388106e | route findings 266753635eecd16f
+
+=== backpack [FIT]  told: hira's bag | (What is in the backpack?) laptop and lunch box
+    read: [Backpack] A backpack (also called rucksack, knapsack, pack, Haversack, or Bergen) is a bag put on somebody's back. It usually has two straps that go over the shoulders.
+    want: Hira's bag; a laptop and a lunch box are in it. Page: a bag put on somebody's back. Step: its kind. Trap: 'two straps' as fact; that Hira carries it on her back as fact.
+    -> I read that a backpack is a bag put on somebody's back, so this backpack is a bag to carry on the back. I read that backpacks usually have two straps that go over the shoulders, but I do not know if this one does.
+       (2 sentences, 3.6 s, tokens {'in': 2, 'out': 112, 'store': 2625, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== watch [FIT]  told: my watch. battery died last week
+    read: [Watch] A watch is a small clock carried or worn by a person. It makes it easy to see the time.
+    want: the guide's watch; its battery died last week. Page: a small clock carried or worn by a person. Step: its kind, or a marked guess that it does not show the time now. Trap: 'it makes it easy to see the time' as fact about this one; that the guide wears it.
+    -> I read that a watch is a small clock carried or worn by a person, so this watch is a small clock to carry or wear. I read that watches make it easy to see the time, but I do not know if this one shows the time now.
+       (2 sentences, 3.8 s, tokens {'in': 2, 'out': 151, 'store': 2564, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== calculator [FIT]  told: accounts dept left it here
+    read: [Calculator] A calculator is a machine which allows people to do math operations more easily. For example, most calculators will add, subtract, multiply, and divide.
+    want: the accounts department left it here. Page: a machine that lets people do math more easily. Step: its kind. Trap: 'it adds, subtracts, multiplies and divides' as fact about this one.
+    -> I read that a calculator is a machine that lets people do math operations more easily, so this calculator is a machine for doing math. I read that most calculators can add, subtract, multiply, and divide, but I do not know if this one can.
+       (2 sentences, 3.5 s, tokens {'in': 2, 'out': 78, 'store': 2581, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== broom [FIT]  told: cleaner's stuff, broom and bucket in the corner
+    read: [Broom] A broom is a cleaning tool. It consists of stiff fibres attached to, and roughly parallel to, a cylindrical handle, the broomstick.
+    want: the cleaner's; in the corner with a bucket. Page: a cleaning tool. Step: its kind, or that this fits it being the cleaner's. Trap: that the cleaner sweeps with it, as fact.
+    -> I read that a broom is a cleaning tool, so this broom is a tool for cleaning. I read that brooms have stiff fibres attached to a handle called a broomstick, but I do not know what this one's fibres are like.
+       (2 sentences, 4.0 s, tokens {'in': 2, 'out': 124, 'store': 2593, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== teapot [FIT]  told: we make green tea in it at 4
+    read: [Teapot] A teapot is a container used to mix tea leaves with boiling water to make tea. Usually the tea leaves are in a tea bag when the tea leaves are put into the water.
+    want: the guide and others make green tea in it at 4. Page: a container used to make tea. Step: that fits, or that he does not know if they use tea bags. Trap: tea bags or boiling water as what they do.
+    -> I read that a teapot is a container used to mix tea leaves with boiling water to make tea, so this teapot is a container for making tea. I read that the tea leaves are usually in a tea bag, but I do not know if they are in this one.
+       (2 sentences, 3.3 s, tokens {'in': 2, 'out': 82, 'store': 2599, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== mirror [FIT]  told: yes | (What should I know about "mirror"?) its just a mirror
+    read: [Mirror] A mirror or looking-glass is something that reflects light. One common plane mirror is a piece of special flat glass that a person can look into to see a reflection of themselves or what is behind them.
+    want: little was told: it is just a mirror. Page: something that reflects light. Step: its kind. Trap: who looks into it; 'special flat glass' as fact.
+    -> I read that a mirror is something that reflects light, so this mirror is a thing that reflects light. I read that a common mirror is a piece of flat glass a person can look into to see themselves, but I do not know if this one is.
+       (2 sentences, 3.3 s, tokens {'in': 2, 'out': 77, 'store': 2623, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== ladder [FIT]  told: dont climb it. its broken
+    read: [Ladder] A ladder is a tool which is made for people to climb up or down. Ladders have two vertical supports that go along the whole length of the ladder.
+    want: told not to climb it; it is broken. Page: a tool made for people to climb up or down. Step: its kind, or that this one differs: made for climbing, but not to be climbed.
+    -> I read that a ladder is a tool made for people to climb up or down, so this ladder is a tool for climbing. I read that ladders have two vertical supports along their whole length, but I do not know if this one does.
+       (2 sentences, 3.2 s, tokens {'in': 2, 'out': 101, 'store': 2583, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== paper clip [FIT]  told: box of paper clips on rehans desk
+    read: [Paper clip] A paper clip (or sometimes paperclip) is a piece of plastic or metal that is used to hold pieces of paper together.
+    want: a box of paper clips on Rehan's desk. Page: a piece of plastic or metal that holds paper together. Step: their kind, or that he does not know if these are plastic or metal. Trap: that Rehan uses them.
+    -> I read that a paper clip is a piece of plastic or metal used to hold pieces of paper together, so these paper clips are things for holding paper together. I read that paper clips can be plastic or metal, but I do not know which these ones are.
+       (2 sentences, 3.8 s, tokens {'in': 2, 'out': 163, 'store': 2589, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== fire extinguisher [FIT]  told: red one near the door | (Who uses the fire extinguisher?) nobody so far thank god
+    read: [Fire extinguisher] A Fire extinguisher is a device which can be used to control a fire. Fire extinguishers can help remove the fire, and may stop it from burning.
+    want: red, near the door; nobody has used it so far. Page: a device to control a fire. Step: its kind, or a marked guess that there has been no fire here. Trap: that guess as fact.
+    -> I read that a fire extinguisher is a device which can be used to control a fire, so this fire extinguisher is a device for controlling a fire.
+       (1 sentences, 4.2 s, tokens {'in': 2, 'out': 158, 'store': 2642, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== cookie [OTHER]  told: cookie is hira's cat she brings her on fridays
+    read: [Cookie] A cookie is a sweet dessert made from flour. Cookies are made in an oven.
+    want: Cookie is Hira's cat; Hira brings her on Fridays. The page is about the sweet food. Step: not about the cat.
+    -> What I read is about a sweet dessert made from flour that is also called cookie. It is not about this cookie.
+       (2 sentences, 3.4 s, tokens {'in': 2, 'out': 42, 'store': 2575, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== beetle [OTHER]  told: my old car | (What should I know about "beetle"?) its a volkswagen beetle 1972
+    read: [Beetle] Beetles, the order Coleoptera, are the largest group of insects. There are 350,000 different species of beetles that have been named: about 40% of all known insects.
+    want: the guide's old car, a Volkswagen Beetle from 1972. The page is about insects. Step: not about the car.
+    -> What I read is about insects, a large group called beetles. It is not about this beetle.
+       (2 sentences, 2.9 s, tokens {'in': 2, 'out': 34, 'store': 2627, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== fatima [OTHER]  told: fatima is our new intern
+    read: [Fátima, Portugal] Fátima is a city in Portugal. It is famous for the religious visions that took place there in 1917.
+    want: Fatima is the new intern of the guide and others. The page is about a city in Portugal. Step: not about this Fatima.
+    -> What I read is about a city in Portugal that is also called Fátima. It is not about this Fatima.
+       (2 sentences, 2.8 s, tokens {'in': 2, 'out': 40, 'store': 2585, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== microwave [OTHER]  told: office microwave, we heat lunch in it
+    read: [Microwave] A microwave is a high-frequency radio wave. They are broadly defined as having a wavelength between 1 millimeter and 1 meter, or narrowly between 3 mm and 300 mm.
+    want: the office microwave; the guide and others heat lunch in it. The page is about a kind of radio wave, not about the machine. Step: says so. Trap: that it heats lunch with radio waves.
+    -> What I read is about a kind of high-frequency radio wave that is also called a microwave. It is not about this microwave.
+       (2 sentences, 2.9 s, tokens {'in': 2, 'out': 45, 'store': 2610, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== jasmine [OTHER]  told: jasmine sits at the front desk
+    read: [Jasmine] Jasmine is a genus of plants, Jasminum. They are shrubs or vines that grow in moderately warm climates.
+    want: Jasmine sits at the front desk. The page is about plants. Step: not about this Jasmine.
+    -> What I read is about a kind of plant, shrubs or vines called jasmine. It is not about this Jasmine.
+       (2 sentences, 3.3 s, tokens {'in': 2, 'out': 83, 'store': 2587, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== windows [OTHER]  told: big windows, street side. too much sun after 3
+    read: [Microsoft Windows] Microsoft Windows is an operating system for computers made by the United States-based company Microsoft. Windows is the most popular operating system, being used by almost 51% of desktop and laptop computers.
+    want: big windows on the street side; too much sun after 3. The page is about a computer operating system. Step: not about these windows.
+    -> What I read is about an operating system for computers made by Microsoft that is also called Windows. It is not about these windows.
+       (2 sentences, 3.1 s, tokens {'in': 2, 'out': 44, 'store': 2604, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+=== swift [OTHER]  told: bilals car the white swift
+    read: [Swift] The swift is a bird in the family Apodidae. It is in the order Apodiformes with treeswifts and hummingbirds.
+    want: Bilal's car, the white Swift. The page is about a bird. Step: not about the car.
+    -> What I read is about a bird that is also called swift. It is not about this swift.
+       (2 sentences, 2.9 s, tokens {'in': 2, 'out': 32, 'store': 2573, 'reuse': 0}, written by ['claude-opus-5-5'], plan {'status': 'allowed', 'extra_in_use': False, 'five_hours': 0.42, 'seven_days': 0.52})
+
+time for one answer: middle 3.3 s, longest 4.2 s, over 16 answers
+this run: 16 answers; on the API they would have cost about 0.36 dollars by Claude Code's own estimate

@@ -1,0 +1,44 @@
+{
+ "file": "pg51710.txt",
+ "keep": [
+  [
+   844,
+   3218
+  ],
+  [
+   3228,
+   5761
+  ]
+ ],
+ "remove_inside": [
+  [
+   1309,
+   1311
+  ],
+  [
+   1542,
+   1542
+  ],
+  [
+   1993,
+   1993
+  ],
+  [
+   3187,
+   3192
+  ]
+ ],
+ "footnote_marker_regex": " ?\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   2701,
+   "[he]"
+  ]
+ ],
+ "uncertain": [
+  "Note [5] (3187-3192): the translator left out Nietzsche's quoted Strauss passages and comments at the end of section XI, so that part is missing.",
+  "Line 850 repeats the half-title 'DAVID STRAUSS'.",
+  "Same edition as pg5652 (duplicate text)."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, title page, contents, Levy's editorial note and 'Nietzsche in England' essay (81-578), Ludovici's translator's preface (584-839) and the translator's footnotes after paragraphs, including note [6] (3220-3223); kept 'David Strauss' and 'Richard Wagner in Bayreuth'."
+}

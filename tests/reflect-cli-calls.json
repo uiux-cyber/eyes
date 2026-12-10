@@ -1,0 +1,80 @@
+[
+ {
+  "when": "2026-12-09 13:23:50",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0
+ },
+ {
+  "when": "2026-12-09 13:25:09",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0
+ },
+ {
+  "when": "2026-12-09 13:25:10",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0
+ },
+ {
+  "when": "2026-12-09 13:27:01",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0
+ },
+ {
+  "when": "2026-12-09 13:28:29",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0.035512
+ },
+ {
+  "when": "2026-12-09 13:32:24",
+  "run": "plumbing (not counted)",
+  "calls": 1,
+  "estimate_dollars": 0.0016716
+ },
+ {
+  "when": "2026-12-09 13:33:13",
+  "run": "short-dev-medium",
+  "calls": 12,
+  "estimate_dollars": 0.2707,
+  "stopped": false
+ },
+ {
+  "when": "2026-12-09 13:35:24",
+  "run": "full-dev-medium",
+  "calls": 12,
+  "estimate_dollars": 0.2684,
+  "stopped": false
+ },
+ {
+  "when": "2026-12-09 13:42:19",
+  "run": "short-gate-medium",
+  "calls": 16,
+  "estimate_dollars": 0.3599,
+  "stopped": false
+ },
+ {
+  "when": "2026-12-09 13:45:02",
+  "run": "full-gate-medium",
+  "calls": 16,
+  "estimate_dollars": 0.3573,
+  "stopped": false
+ },
+ {
+  "when": "2026-12-09 15:07:51",
+  "run": "full-gate2-medium",
+  "calls": 120,
+  "estimate_dollars": 0.393,
+  "stopped": false
+ },
+ {
+  "when": "2026-12-09 15:12:51",
+  "run": "full-real-medium",
+  "calls": 2,
+  "estimate_dollars": 0.0478,
+  "stopped": false
+ }
+]

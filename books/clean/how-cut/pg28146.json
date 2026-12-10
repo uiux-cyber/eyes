@@ -1,0 +1,75 @@
+{
+ "file": "pg28146.txt",
+ "keep": [
+  [
+   121,
+   367
+  ],
+  [
+   379,
+   3566
+  ]
+ ],
+ "remove_inside": [
+  [
+   386,
+   386
+  ],
+  [
+   1076,
+   1076
+  ],
+  [
+   1228,
+   1229
+  ],
+  [
+   1719,
+   1728
+  ],
+  [
+   1735,
+   1735
+  ],
+  [
+   2279,
+   2279
+  ],
+  [
+   2926,
+   2933
+  ],
+  [
+   2940,
+   2940
+  ]
+ ],
+ "footnote_marker_regex": "\\[\\d+\\]",
+ "inline_remarks": [
+  [
+   1227,
+   " [the"
+  ],
+  [
+   1230,
+   "acquisition of facts, _e.g._ history, mathematics, etc.]"
+  ]
+ ],
+ "uncertain": [
+  "Lines 1227-1230 hold a bracketed translator's gloss on 'formal education' (it matches Kennedy's signed note in pg18267). Lines 1228-1229 lie wholly inside it and are in remove_inside (this also drops marker [5]); delete the two inline_remarks strings exactly from the end of 1227 and the start of 1230.",
+  "The five '(Delivered on the ... 1872)' lines are treated as editorial and removed.",
+  "Preface subtitle 123-124 ('To be read before the lectures...') kept as Nietzsche's.",
+  "Same lectures as pg51580 lines 178-3620 (duplicate text)."
+ ],
+ "removed_summary": "Removed the Gutenberg header and licence, transcriber's notes, title pages, the lecture-date lines, four FOOTNOTES blocks of translator notes (369-374, 1719-1728, 2926-2933, 3579-3602), the editor's bracketed note on the unwritten sixth and seventh lectures (3568-3577) and the typo list; his Preface, Introduction and five lectures are kept.",
+ "delete_strings": [
+  [
+   1227,
+   " [the"
+  ],
+  [
+   1230,
+   "acquisition of facts, _e.g._ history, mathematics, etc.]"
+  ]
+ ]
+}

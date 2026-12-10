@@ -1,0 +1,146 @@
+{
+ "umbrella": {
+  "title": "Umbrella",
+  "text": "An umbrella is a hand tool that is used to stop solar radiation or rain from falling on a person. The name origins from \"umbra\", the Latin for \"Shadow\" or \"Shade from light\"."
+ },
+ "pencil": {
+  "title": "Pencil",
+  "text": "A pencil is a kind of writing equipment that is also used to draw, usually on paper. Most pencil cores are made of graphite powder mixed with a clay binder."
+ },
+ "drawer": {
+  "title": "Drawer",
+  "text": "A drawer is a piece of furniture for storage. They are usually very short and wide and are part of a chest of drawers, where lots of drawers are stacked."
+ },
+ "rocky": {
+  "title": "Rocky",
+  "text": "Rocky is a 1976 American sports drama movie. It was written by, and starred, Sylvester Stallone."
+ },
+ "mouse": {
+  "title": "Mouse",
+  "text": "A mouse (plural mice) is a small rodent, which is a kind of mammal. It has a pointed snout, small rounded ears, a body-length scaly tail and a high breeding rate."
+ },
+ "heater": {
+  "title": "Heater",
+  "text": "A heater is a device that is made to heat an area. It can do this through different forms of heat."
+ },
+ "stapler": {
+  "title": "Stapler",
+  "text": "A stapler is an office tool that is used to place thin items such as paper together. It uses a small piece of wire (a staple) to put them together."
+ },
+ "calendar": {
+  "title": "Calendar",
+  "text": "A calendar is a tool for organizing days. People use calendars to say when something happened, and for planning things that have not happened yet."
+ },
+ "headphones": {
+  "title": "Headphones",
+  "text": "Headphones (also known as earphones, headsets, or stereophones) are electronic speakers that people wear over their ears. They let people hear sounds on many types of devices, including MP3 players, mobile phones, and computers."
+ },
+ "router": {
+  "title": "Router",
+  "text": "A router is a computer whose software and hardware are designed to move data between computer networks. Routers move internet traffic to where it needs to go."
+ },
+ "vase": {
+  "title": "Vase",
+  "text": "A vase is a container, often used for flowers. They can be made from a number of materials, including glass and ceramics."
+ },
+ "toaster": {
+  "title": "Toaster",
+  "text": "A toaster is a machine that toasts bread. The bread is put into the toaster and after a few minutes it pops up, toasted."
+ },
+ "helmet": {
+  "title": "Helmet",
+  "text": "A helmet is a hard or cushioned hat which is worn to protect a person's head. There are many different types of helmets."
+ },
+ "tiger": {
+  "title": "Tiger",
+  "text": "The tiger (Panthera tigris) is the largest living member of the cat family, the Felidae. It feeds by hunting, and it lives in Asia."
+ },
+ "galaxy": {
+  "title": "Galaxy",
+  "text": "A galaxy is a group of many stars, with gas, dust, and dark matter. The name 'galaxy' is taken from the Greek word galaxia meaning milky, a reference to our own galaxy, the Milky Way."
+ },
+ "saba": {
+  "title": "Saba",
+  "text": "Saba (spoken as \"Sah-ba\") is the smallest island of the Caribbean Netherlands and the former Netherlands Antilles. It is a special municipality (public body) of the Netherlands."
+ },
+ "blinds": {
+  "title": "Blindness",
+  "text": "Blindness is to not see anything. Some people are called blind, even though they can see a little bit."
+ },
+ "corolla": {
+  "title": "Petal",
+  "text": "A petal is a coloured part of a flower. With bright colours and scent, they often bring insects and birds to pollinate the flowers."
+ },
+ "backpack": {
+  "title": "Backpack",
+  "text": "A backpack (also called rucksack, knapsack, pack, Haversack, or Bergen) is a bag put on somebody's back. It usually has two straps that go over the shoulders."
+ },
+ "watch": {
+  "title": "Watch",
+  "text": "A watch is a small clock carried or worn by a person. It makes it easy to see the time."
+ },
+ "calculator": {
+  "title": "Calculator",
+  "text": "A calculator is a machine which allows people to do math operations more easily. For example, most calculators will add, subtract, multiply, and divide."
+ },
+ "broom": {
+  "title": "Broom",
+  "text": "A broom is a cleaning tool. It consists of stiff fibres attached to, and roughly parallel to, a cylindrical handle, the broomstick."
+ },
+ "teapot": {
+  "title": "Teapot",
+  "text": "A teapot is a container used to mix tea leaves with boiling water to make tea. Usually the tea leaves are in a tea bag when the tea leaves are put into the water."
+ },
+ "mirror": {
+  "title": "Mirror",
+  "text": "A mirror or looking-glass is something that reflects light. One common plane mirror is a piece of special flat glass that a person can look into to see a reflection of themselves or what is behind them."
+ },
+ "ladder": {
+  "title": "Ladder",
+  "text": "A ladder is a tool which is made for people to climb up or down. Ladders have two vertical supports that go along the whole length of the ladder."
+ },
+ "paper clip": {
+  "title": "Paper clip",
+  "text": "A paper clip (or sometimes paperclip) is a piece of plastic or metal that is used to hold pieces of paper together."
+ },
+ "fire extinguisher": {
+  "title": "Fire extinguisher",
+  "text": "A Fire extinguisher is a device which can be used to control a fire. Fire extinguishers can help remove the fire, and may stop it from burning."
+ },
+ "cookie": {
+  "title": "Cookie",
+  "text": "A cookie is a sweet dessert made from flour. Cookies are made in an oven."
+ },
+ "beetle": {
+  "title": "Beetle",
+  "text": "Beetles, the order Coleoptera, are the largest group of insects. There are 350,000 different species of beetles that have been named: about 40% of all known insects."
+ },
+ "fatima": {
+  "title": "Fátima, Portugal",
+  "text": "Fátima is a city in Portugal. It is famous for the religious visions that took place there in 1917."
+ },
+ "microwave": {
+  "title": "Microwave",
+  "text": "A microwave is a high-frequency radio wave. They are broadly defined as having a wavelength between 1 millimeter and 1 meter, or narrowly between 3 mm and 300 mm."
+ },
+ "jasmine": {
+  "title": "Jasmine",
+  "text": "Jasmine is a genus of plants, Jasminum. They are shrubs or vines that grow in moderately warm climates."
+ },
+ "windows": {
+  "title": "Microsoft Windows",
+  "text": "Microsoft Windows is an operating system for computers made by the United States-based company Microsoft. Windows is the most popular operating system, being used by almost 51% of desktop and laptop computers."
+ },
+ "swift": {
+  "title": "Swift",
+  "text": "The swift is a bird in the family Apodidae. It is in the order Apodiformes with treeswifts and hummingbirds."
+ },
+ "chair": {
+  "title": "Chair",
+  "text": "A Chair is a piece of furniture that is usually made out of wood or plastic. It can also be made out of fabric, metal, wool, and stone."
+ },
+ "person": {
+  "title": "Human",
+  "text": "A human, or human being, is a member of the species Homo sapiens, which means 'wise man' in Latin. Carolus Linnaeus put humans in the mammalian order of primates."
+ }
+}

@@ -1,0 +1,157 @@
+library: ready, 19,798,289 pages in ['en', 'simple']
+
+================ list A2 ================
+
+'a mug' -> simple: 'Mug' (32 ms, 106 letters)
+    A mug is a container for drinking. It usually has one handle on the side)there are also two-handled mugs).
+    words met: ['container', 'drinking', 'Handle (grip)']
+
+'the window' -> simple: 'Window' (55 ms, 139 letters)
+    A window is an opening in a wall or roof of a building, in a car etc., to let air and light in. It is usually filled with a sheet of glass.
+    words met: ['wall', 'building', 'car', 'air', 'light', 'glass']
+
+'my phone' -> simple: 'Telephone' (47 ms, 104 letters)
+    A telephone, also known as a phone, is a communication tool. People use it to talk with people far away.
+    words met: ['communication', 'tool']
+
+"hira's mug" -> simple: 'Mug' (22 ms, 106 letters)
+    A mug is a container for drinking. It usually has one handle on the side)there are also two-handled mugs).
+    words met: ['container', 'drinking', 'Handle (grip)']
+
+'office desk' -> nothing kept: none (12 ms)  [its page is in the part not downloaded yet: en: 'Office desk']
+
+'swivel chair' -> en: 'Swivel chair' (44 ms, 318 letters)
+    A swivel, swivelling, spinny, or revolving chair is a chair with a single central leg that allows the seat to rotate 360 degrees to the left or right. A concept of a rotating chair with swivel castors was illustrated by the Nuremberg noble in his 1505 technological illuminated manuscript, the so-called, on folio 10r.
+    words met: ['chair', 'Caster', 'Nuremberg', 'illuminated manuscript']
+
+'ballpoint pen' -> simple: 'Ballpoint pen' (21 ms, 162 letters)
+    A ballpoint pen or biro (pronounced "BY-roe", named after its inventor László Bíró), is a modern kind of pen for writing. It uses oil-based ink of high viscosity.
+    words met: ['László Bíró', 'pen', 'writing', 'viscosity', 'ink']
+
+'pencil' -> simple: 'Pencil' (50 ms, 156 letters)
+    A pencil is a kind of writing equipment that is also used to draw, usually on paper. Most pencil cores are made of graphite powder mixed with a clay binder.
+    words met: ['paper', 'graphite', 'clay']
+
+'eraser' -> simple: 'Eraser' (15 ms, 238 letters)
+    Erasers, also called rubbers, are tools made from rubber or vinyl and are used to get rid of marks made from pencils, or some types of pens. Some erasers may be attached to a pencil, while others can be temporarily removed and then added.
+    words met: ['tool', 'rubber']
+
+'ruler' -> simple: 'Ruler' (25 ms, 75 letters)
+    A ruler (or 'rule') is an instrument of measurement. Rulers measure length.
+    words met: ['instrument', 'measure', 'length']
+
+'scissors' -> simple: 'Scissors' (34 ms, 93 letters)
+    Knives are better than scissors for some uses. Unlike a knife, scissors have two sharp edges.
+    words met: ['knife']
+
+'paper clip' -> simple: 'Paper clip' (19 ms, 115 letters)
+    A paper clip (or sometimes paperclip) is a piece of plastic or metal that is used to hold pieces of paper together.
+    words met: []
+
+'binder clip' -> simple: 'Binder clip' (15 ms, 107 letters)
+    A binder clip is a simple tool for holding pieces of paper together. They are usually made of spring steel.
+    words met: ['tool', 'paper', 'steel']
+
+'calculator' -> simple: 'Calculator' (19 ms, 152 letters)
+    A calculator is a machine which allows people to do math operations more easily. For example, most calculators will add, subtract, multiply, and divide.
+    words met: ['mathematics', 'addition', 'subtraction', 'multiplication', 'Division (mathematics)']
+
+'desk fan' -> simple: 'Fan (machine)' (25 ms, 70 letters)
+    Fans are a device used for cooling many things down when they are hot.
+    words met: []
+
+'wall clock' -> en: 'Clock' (256 ms, 241 letters)
+    A clock or chronometer is a device that measures and displays time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units such as the day, the lunar month, and the year.
+    words met: ['time', 'Invention', 'day', 'lunar month', 'year']
+
+'table lamp' -> en: 'Light fixture' (97 ms, 265 letters)
+    A light fixture (US English), light fitting (UK English) or luminaire is an electrical lighting device containing one or more light sources, such as light bulbs, and all the accessory components required for its operation to provide illumination to the environment.
+    words met: ['Electric light', 'Lighting']
+
+'light bulb' -> simple: 'Light bulb' (21 ms, 194 letters)
+    A light-bulb produces light from electricity. In addition to lighting a dark space, they can be used to show an electronic device is on, to direct traffic, for heat, and for many other purposes.
+    words met: ['light', 'electricity', 'Electronics', 'traffic', 'heat']
+
+'light switch' -> en: 'Light switch' (79 ms, 265 letters)
+    In electrical wiring, a light switch is a switch most commonly used to operate electric lights, permanently connected equipment, or electrical outlets. Portable lamps such as table lamps may have a light switch mounted on the socket, base, or in-line with the cord.
+    words met: ['electrical wiring', 'switch', 'electric light', 'AC power plugs and sockets']
+
+'power bank' -> en: 'Battery pack' (76 ms, 212 letters)
+    A battery pack is a set of any number of (preferably) identical batteries or individual battery cells. They may be configured in a series, parallel or a mixture of both to deliver the desired voltage and current.
+    words met: ['Battery (electricity)', 'battery cell']
+
+'earphones' -> simple: 'Earphones' (12 ms, 181 letters)
+    Earphones or earbuds are a small type of audio listening device, similar to headphones, that people wear in their outer ear. Earphones are lighter and more portable than headphones.
+    words met: ['headphones']
+
+'speaker' -> nothing kept: many (13 ms)
+
+'microphone' -> simple: 'Microphone' (19 ms, 121 letters)
+    A microphone, sometimes referred to as a mike or mic (both IPA pronunciation:), converts sound into an electrical signal.
+    words met: ['International Phonetic Alphabet', 'sound', 'Signal (electrical engineering)']
+
+'router' -> simple: 'Router' (21 ms, 158 letters)
+    A router is a computer whose software and hardware are designed to move data between computer networks. Routers move internet traffic to where it needs to go.
+    words met: ['computer', 'software', 'Computer hardware', 'Computer network', 'internet traffic']
+
+'projector' -> nothing kept: many (23 ms)
+
+'curtains' -> simple: 'Curtain' (24 ms, 178 letters)
+    A curtain is a piece of cloth used to block light, water, or cold air from entering a place (some curtains are better at blocking than others because of the type of fabric used).
+    words met: ['cloth', 'light', 'fabric', 'water']
+
+'blinds' -> simple: 'Blindness' (77 ms, 102 letters)
+    Blindness is to not see anything. Some people are called blind, even though they can see a little bit.
+    words met: ['sight']
+
+'carpet' -> simple: 'Carpet' (26 ms, 49 letters)
+    A carpet is a rectangular piece of woven textile.
+    words met: ['weaving', 'textile']
+
+'bookshelf' -> simple: 'Bookcase' (39 ms, 77 letters)
+    A bookcase, or bookshelf, is a piece of furniture that is used to hold books.
+    words met: ['furniture', 'book']
+
+'trash can' -> simple: 'Waste container' (46 ms, 209 letters)
+    A waste container (known more commonly in British English as a dustbin, rubbish-bin or simply a bin, and American English as a trash can) is a container, usually made of plastic or metal, used to store refuse.
+    words met: ['British English', 'American English']
+
+'tea cup' -> simple: 'Teacup' (27 ms, 106 letters)
+    A teacup is a porcelain cup that is used to hold liquid for drinking. It is usually used for drinking tea.
+    words met: ['porcelain', 'cup', 'liquid', 'drink', 'tea']
+
+'thermos' -> en: 'Vacuum flask' (122 ms, 166 letters)
+    A vacuum flask (also known as a Dewar flask, Dewar bottle or thermos) is an insulating storage vessel that slows the rate at which its contents change in temperature.
+    words met: ['thermal insulation', 'vacuum']
+
+'lunch box' -> nothing kept: none (19 ms)  [its page is in the part not downloaded yet: en: 'Lunch box']
+
+'umbrella' -> simple: 'Umbrella' (32 ms, 174 letters)
+    An umbrella is a hand tool that is used to stop solar radiation or rain from falling on a person. The name origins from "umbra", the Latin for "Shadow" or "Shade from light".
+    words met: ['tool', 'rain']
+
+'wallet' -> simple: 'Wallet' (38 ms, 252 letters)
+    A wallet is a small flat container, mostly of leather or fabric, that a person uses to hold cash, credit cards, identification cards, etc. Most men usually keep their wallets in their pockets, while women usually keep them in larger bags called purses.
+    words met: ['leather', 'fabric', 'cash', 'credit card']
+
+'sunglasses' -> simple: 'Sunglasses' (15 ms, 119 letters)
+    Sunglasses are dark tinted eyeglasses. They are often worn to protect the eyes from sunlight or as a fashion accessory.
+    words met: ['eyeglasses', 'eye', 'sunlight', 'fashion accessory']
+
+'wristwatch' -> simple: 'Watch' (41 ms, 87 letters)
+    A watch is a small clock carried or worn by a person. It makes it easy to see the time.
+    words met: ['clock']
+
+'helmet' -> simple: 'Helmet' (20 ms, 120 letters)
+    A helmet is a hard or cushioned hat which is worn to protect a person's head. There are many different types of helmets.
+    words met: ['hat', 'head']
+
+'bicycle' -> simple: 'Bicycle' (44 ms, 161 letters)
+    A bicycle (or bike) is a small, human powered land vehicle with a seat, two wheels, two pedals, and a metal chain connected to cogs on the pedals and rear wheel.
+    words met: ['human', 'vehicle', 'seat', 'wheel', 'Pedal']
+
+'air purifier' -> en: 'Air purifier' (45 ms, 253 letters)
+    An air purifier or air cleaner is a device which removes contaminants from the air in a room to improve indoor air quality. These devices are commonly marketed to people with allergies or asthma, and at reducing or eliminating second-hand tobacco smoke.
+    words met: ['contaminant', 'indoor air quality', 'allergies', 'asthma', 'passive smoking']
+
+text kept for 36 name(s); slowest lookup: 256 ms
