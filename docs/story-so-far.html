@@ -130,7 +130,7 @@ sending.</p>
   <tr><td class="t">15:37</td><td><span class="q">"ok, from where do we start"</span>: the six-step order.</td></tr>
   <tr><td class="t">15:42</td><td>Moving eyes and a motorised camera discussed; left for later.</td></tr>
   <tr><td class="t">17:27</td><td>Start with the laptop camera, in <code>D:\Client\Eyes</code>. You chose the "full speed" software set (2.2 GB).</td></tr>
-  <tr><td class="t">evening</td><td>His eyes were built: the vision model DINOv2-small on the graphics chip. Tested live on the camera, he learned the room, marked a newcomer as new, and remembered after a restart. While testing I looked at nine camera images of your office (see section 9).</td></tr>
+  <tr><td class="t">17:42</td><td>His eyes were built: the vision model DINOv2-small on the graphics chip. Tested live on the camera for about 80 seconds (your yes to the software question included the camera test), with a throwaway memory: he learned the room, marked a newcomer as new, and remembered after a restart. While testing I looked at nine camera images of your office (see section 9).</td></tr>
   <tr><td class="t">18:47</td><td><span class="q">"Yes, delete them"</span>: the four test screenshots were deleted.</td></tr>
   <tr><td class="t">18:50</td><td>You opened the viewer at <code>http://127.0.0.1:8765</code>: <span class="q">"yes its working"</span>.</td></tr>
   <tr><td class="t">18:59</td><td><span class="q">"all the 3 are working, not accurate ... Please build the next thing"</span></td></tr>
@@ -336,33 +336,38 @@ he is courteous in person and hard on the page; he speaks English with a German 
 
 <h2>8. Privacy, downloads and what has left the laptop</h2>
 
-<h3>Rules that have held throughout</h3>
+<h3>The rules, and since when they have held</h3>
 <ul>
-  <li>His program runs offline. The viewer answers only this computer (127.0.0.1).</li>
-  <li>Pictures and camera frames never leave the laptop.</li>
-  <li>Every download was asked about first, with its source and size.</li>
-  <li>No API key, password or sign-in code is ever typed into the chat. Accounts and sign-ins are yours to do.</li>
-  <li>Tests run on stock pictures and a throwaway memory, never on his real memory and never while your copy runs.</li>
+  <li><b>From the start:</b> his program runs offline, and the viewer answers only this computer (127.0.0.1).</li>
+  <li><b>From the start:</b> no API key, password or sign-in code is typed into the chat. Accounts and sign-ins are yours to do.</li>
+  <li><b>From the start, with one slip:</b> every download is asked about first, with its source and size. The slip was an accidental second download of the vision model (section 9).</li>
+  <li><b>From the evening of 7 December:</b> I do not view camera frames, his small pictures or screenshots of the viewer. Before that I viewed nine camera images of your office (section 9).</li>
+  <li><b>From the evening of 7 December:</b> tests run on stock pictures and a throwaway memory, never on the camera, never on his real memory, never while your copy runs. The very first test of his eyes, that afternoon, ran on the live camera for about 80 seconds, with your yes and a throwaway memory.</li>
+  <li><b>From 9 December, your rule:</b> pictures are never sent to a cloud model, so better seeing must come from a model on the laptop.</li>
 </ul>
 
-<h3>Everything downloaded, each with your yes</h3>
+<h3>Everything downloaded</h3>
 <table>
   <tr><th>When</th><th>What</th><th>Size</th></tr>
   <tr><td>7 Dec</td><td>The software set for his eyes (PyTorch GPU build and others) and the vision model</td><td>2.2 GB</td></tr>
-  <tr><td>7 Dec</td><td>Guide model Florence-2-large</td><td>1.5 GB</td></tr>
+  <tr><td>7 Dec</td><td>Guide model Florence-2-large, 16 small Python packages, and two public sample photos for tests (a car, two cats)</td><td>1.5 GB</td></tr>
+  <tr><td>7 to 8 Dec</td><td>The vision model a second time, by accident, when a test copy of the program ran without its model folder set (no yes asked; see section 9)</td><td>84 MB</td></tr>
   <tr><td>8 Dec</td><td>One stock photo of a skier</td><td>0.1 MB</td></tr>
   <tr><td>8 Dec</td><td>MiniCPM5-2B and the program that runs it</td><td>1.7 GB</td></tr>
   <tr><td>8 Dec</td><td>Qwen 3.5 4B (tried, not used)</td><td>2.6 GB</td></tr>
-  <tr><td>8 Dec</td><td>Simple English and English Wikipedia, and a reader package</td><td>25.9 GB</td></tr>
+  <tr><td>8 Dec</td><td>Simple English and English Wikipedia, and a reader package. 25.9 GB is how Windows counts it; counted in thousands, as elsewhere in this document, it is 27.8 GB, of which the English file is 27 GB</td><td>25.9 GB</td></tr>
   <tr><td>9 Dec</td><td><code>anthropic</code> package and the <code>ant</code> sign-in tool (installed, not used yet)</td><td>3 MB + 14.6 MB</td></tr>
   <tr><td>10 Dec</td><td>His books from Project Gutenberg</td><td>12 MB</td></tr>
 </table>
+<p>Every row except the accidental one had your yes first. The third test picture, the lake, was not downloaded: it is one of
+Windows' own lock-screen pictures, copied from this laptop.</p>
 
 <h3>What has left the laptop</h3>
 <ul>
+  <li><b>This conversation itself.</b> Everything I read or write here goes to Anthropic as part of the chat, as it does whenever you use Claude Code: the program, the test pages, file lists, his character, your notes, and the answers of every test.</li>
+  <li><b>Nine camera images of your office (7 December),</b> which I viewed while testing his eyes. Viewing them put them into this conversation, so they went to Anthropic with it. No camera picture has been viewed or sent since. (The public car and cats photos, which I looked at to check the guide's names, went the same way.)</li>
   <li><b>The Opus reflection test (9 December):</b> text only. The instructions, worked examples, made-up test notes, the library text for each, and your two real notes (with your yes, once). Claude Code added your account's email address and the test folder's path to each request, as it does with any use of your sign-in.</li>
-  <li><b>This repository (10 December):</b> the program's code and documents, pushed to a private GitHub repository (section 11). No memory, pictures, models or books.</li>
-  <li>Nothing else. No picture has ever been sent.</li>
+  <li><b>This repository (10 December):</b> the program's code and documents, pushed to a private GitHub repository (section 11). No memory, pictures, models or books. It does carry your two real notes and the made-up first names used in the test pages (in the README and in <code>tests\</code>), and this document, which quotes every message you typed.</li>
 </ul>
 
 <h2>9. What went wrong, and how it was put right</h2>
@@ -428,10 +433,14 @@ Otherwise it can switch to the new Console sign-in and bill your chats to it.</d
 </table>
 <p>The repository is <b>private</b>, on your GitHub account, under the MIT licence. The licence covers the code and documents
 in it. It is not a backup: his memory, the models, the books and Wikipedia exist only on this laptop.</p>
+<p>I made it private because it carries your two real notes, the first names used in the test pages, and this document
+with every message you typed. Making it public would need those taken out first, from the files and from the history
+of earlier versions, not just a switch of the setting.</p>
 
-<div class="page"></div>
-<h2>Appendix: everything you typed</h2>
-<p class="small">Every message you typed, in order, as written (button answers included). The first was a long pasted text about how image models work, shown here by its first line.</p>
+<h2 style="margin-top:12mm">Appendix: everything you typed</h2>
+<p class="small">Every message you typed, in order (60, button answers included), in your own spelling, with line breaks joined. Three long messages are
+shortened, where you see "...": the first, a pasted text about how image models work, is shown by its first line. Words in
+brackets are mine, saying what a button answered.</p>
 <table>
   <tr><td class="t">7 Dec 13:53</td><td>(pasted) "how a Claude sees an image? or chatgpt analyze an image or how nano banana knows there is a dog in the image? are they all follow CNN? ..."</td></tr>
   <tr><td class="t">13:58</td><td>what do you think about the stack and overall - share your insights.</td></tr>
