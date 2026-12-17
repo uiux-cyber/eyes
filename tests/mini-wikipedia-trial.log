@@ -1,0 +1,332 @@
+His library is open: 7,331,817 pages.
+library: ready, 7,331,817 pages in ['mini']
+
+================ list Z (40 names) ================
+
+'stool' -> nothing kept: many (12 ms)
+
+'bench' -> nothing kept: many (7 ms)
+
+'cushion' -> mini: 'Cushion' (6 ms, 182 letters)
+    A cushion is a soft bag of some ornamental material, usually stuffed with wool, hair, feathers, polyester staple fiber, non-woven material, cotton, or even paper torn into fragments.
+    words met: ['Wool', 'Feather', 'Polyester', 'Staple fiber', 'Non-woven', 'Paper']
+      followed 'Wool' -> 'Wool' (6 ms)
+          Wool is an animal fiber and consists of protein together with a small percentage of lipids. This makes it chemically quite distinct from cotton and other plant fibers, which are mainly cellulose, and akin to silk, another animal fiber composed primarily of protein.
+      followed 'Feather' -> 'Feather' (6 ms)
+          Feathers are epidermal growths that form a distinctive outer covering, or plumage, on both avian (bird) and some non-avian dinosaurs and other archosaurs. They are the most complex integumentary structures found in vertebrates and an example of a complex evolutionary novelty.
+
+'rug' -> mini: 'Carpet' (3 ms, 304 letters)
+    A carpet or rug is a textile floor covering that typically consists of an upper layer of pile attached to a backing. In Europe, the pile was traditionally made of wool, but since the 20th century, synthetic fibres such as polypropylene, nylon, and polyester have been used as less expensive alternatives.
+    words met: ['Textile', 'Floor covering', 'Pile (textile)', 'Europe', 'Wool', 'Synthetic fiber']
+      followed 'Textile' -> 'Textile' (2 ms)
+          A textile is any of various fibre-based materials, including fibres, yarns, filaments, threads, and different types of fabric. Originally, textiles were woven; however, weaving is not the only manufacturing method, and many other methods were later developed to form textile structures based on their intended use.
+      followed 'Floor covering' -> 'Flooring' (0 ms)
+          Flooring is the general term for a permanent covering of a floor, or for the work of installing such a floor covering. Floor covering is a term to generically describe any finish material applied over a floor structure to provide a walking surface.
+
+'doormat' -> nothing kept: many (0 ms)
+
+'bucket' -> mini: 'Bucket' (0 ms, 185 letters)
+    A bucket is typically a watertight, vertical cylinder or truncated cone or square, with an open top and a flat bottom that is attached to a semicircular carrying handle called the bail.
+    words met: ['Cylinder (geometry)', 'Truncation (geometry)', 'Cone (geometry)', 'Handle (grip)', 'Bail handle']
+      followed 'Cylinder (geometry)' -> 'Cylinder' (8 ms)
+          A cylinder (from Ancient Greek κύλινδρος (kúlindros) 'roller, tumbler') has traditionally been a three-dimensional solid, one of the most basic of curvilinear geometric shapes.
+      followed 'Truncation (geometry)' -> 'Truncation (geometry)' (10 ms)
+          In geometry, a truncation is an operation in any dimension that cuts polytope vertices, creating a new facet in place of each vertex. The term originates from Kepler's names for the Archimedean solids.
+
+'broom' -> mini: 'Broom' (5 ms, 236 letters)
+    A broom, also known as a broomstick, is a cleaning tool, consisting of usually stiff fibers (often made of materials such as plastic, glued hair, or corn husks) attached to, and roughly parallel to, a cylindrical handle, the broomstick.
+    words met: ['Cleaning tool']
+      followed 'Cleaning tool' -> nothing new: none (0 ms)
+
+'ladder' -> mini: 'Ladder' (6 ms, 317 letters)
+    A ladder is a vertical or inclined set of rungs or steps commonly used for climbing or descending. There are two types: rigid ladders that are self-supporting or that may be leaned against a vertical surface such as a wall, and flexible ladders, such as those made of rope or wire rope, that may be hung from the top.
+    words met: ['Vertical direction', 'Step (footing)', 'Vertical and horizontal', 'Rope', 'Wire rope']
+      followed 'Vertical direction' -> 'Vertical and horizontal' (2 ms)
+          In astronomy, geography and related sciences, a line or plane passing by a given point is said to be vertical if it contains the local gravity direction at that point.
+      followed 'Step (footing)' -> nothing new: none (0 ms)
+      followed 'Vertical and horizontal' -> nothing new: read already (1 ms)
+      followed 'Rope' -> 'Rope' (2 ms)
+          A rope is a group of yarns, plies, fibres, or strands that are twisted or braided together into a larger and stronger form. Ropes have high tensile strength and can be used for dragging and lifting.
+
+'hammer' -> mini: 'Hammer' (0 ms, 242 letters)
+    A hammer is a tool, most often a hand tool, consisting of a weighted "head" fixed to a long handle that is swung to deliver an impact to an object. This can be used to drive nails into wood, to shape metal (as with a forge), or to crush rock.
+    words met: ['Tool', 'Hand tool', 'Nail (fastener)', 'Wood', 'Metal', 'Forge']
+      followed 'Tool' -> 'Tool' (0 ms)
+          A tool is an object that can extend an individual's ability to modify features of the surrounding environment or help them accomplish a particular task, and proto-typically refers to solid hand-operated non-biological objects with a single broad purpose that lack multiple functions, unlike machines or computers.
+      followed 'Hand tool' -> 'Hand tool' (0 ms)
+          A hand tool is any tool that is powered by hand rather than a motor. Categories of hand tools include wrenches, pliers, cutters, files, striking tools, struck or hammered tools, screwdrivers, vises, clamps, snips, hacksaws, drills, and knives.
+
+'screwdriver' -> mini: 'Screwdriver' (0 ms, 68 letters)
+    A screwdriver is a tool, manual or powered, used for turning screws.
+    words met: ['Tool', 'Screw']
+      followed 'Tool' -> 'Tool' (0 ms)
+          A tool is an object that can extend an individual's ability to modify features of the surrounding environment or help them accomplish a particular task, and proto-typically refers to solid hand-operated non-biological objects with a single broad purpose that lack multiple functions, unlike machines or computers.
+      followed 'Screw' -> 'Screw' (19 ms)
+          A screw is an externally helical threaded fastener capable of being tightened or released by a twisting force (torque) to the head. The most common use of screws is to hold objects together and there are many forms for a variety of materials.
+
+'tape measure' -> mini: 'Tape measure' (1 ms, 235 letters)
+    A tape measure or measuring tape is a long, flexible ruler used to measure length or distance. It usually consists of a ribbon of cloth, plastic, fibreglass, or metal (usually - hard steel alloy) strip with linear measurement markings.
+    words met: ['Ruler', 'Length', 'Distance']
+      followed 'Ruler' -> 'Ruler' (1 ms)
+          A ruler is an instrument used to make length measurements, whereby a length is read from a series of markings called "rules" along an edge of the device. Alternatively, it is called a rule, scale, line gauge, or metre/meter stick.
+      followed 'Length' -> 'Length' (2 ms)
+          Length is a measure of distance. In the International System of Quantities, length is a quantity with dimension distance.
+
+'flashlight' -> mini: 'Flashlight' (4 ms, 303 letters)
+    A flashlight (American English) or electric torch (Commonwealth English), usually shortened to torch, is a portable hand-held electric lamp. Formerly, the light source typically was a miniature incandescent light bulb, but these have been displaced by light-emitting diodes (LEDs) since the early 2000s.
+    words met: ['American English', 'Commonwealth English', 'Incandescent light bulb', 'Light-emitting diode']
+      followed 'American English' -> 'American English' (3 ms)
+          American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States. English is the most widely spoken language in the U.S., as well as the common language used in government, education, and commerce in all 50 states, the District of …
+      followed 'Commonwealth English' -> 'English in the Commonwealth of Nations' (2 ms)
+          Commonwealth English is the set of varieties of the English language used in current and former countries of the Commonwealth. It connotes a mostly similar set of word spellings, punctuation rules and grammatical conventions.
+
+'envelope' -> mini: 'Envelope' (0 ms, 143 letters)
+    An envelope is a common packaging item, usually made of thin, flat material. It is designed to contain a flat object, such as a letter or card.
+    words met: ['Packaging', 'Letter (message)', 'Greeting card']
+      followed 'Packaging' -> 'Packaging' (0 ms)
+          Packaging is the science, art, and technology of enclosing or protecting products for distribution, storage, sale, and use. Packaging also refers to the process of designing, evaluating, and producing packages.
+      followed 'Letter (message)' -> 'Letter (message)' (0 ms)
+          A letter is a written message conveyed from one person (or group of people) to another through a medium. Something epistolary means that it is a form of letter writing.
+
+'clipboard' -> mini: 'Clipboard' (0 ms, 248 letters)
+    A clipboard is a thin, rigid writing board with a clip at the top for holding paper in place. A clipboard is typically used to support paper with one hand while writing on it with the other, especially when other writing surfaces are not available.
+    words met: []
+
+'highlighter' -> mini: 'Highlighter' (12 ms, 167 letters)
+    A highlighter, also called a fluorescent pen, is a type of writing device used to bring attention to sections of text by marking them with a vivid, translucent colour.
+    words met: ['Translucent', 'Fluorescent']
+      followed 'Translucent' -> 'Transparency and translucency' (0 ms)
+          In the field of optics, transparency (also called pellucidity or diaphaneity) is the physical property of allowing light to pass through the material without appreciable scattering of light.
+      followed 'Fluorescent' -> 'Fluorescence' (8 ms)
+          Fluorescence is one of two kinds of photoluminescence, the emission of light by a substance that has absorbed light or other electromagnetic radiation. When exposed to ultraviolet radiation, many substances will glow (fluoresce) with colored visible light.
+
+'teapot' -> mini: 'Teapot' (2 ms, 170 letters)
+    A teapot is a vessel used for steeping tea leaves or a herbal mix in boiling or near-boiling water and serving the resulting infusion called tea; usually put in a teacup.
+    words met: ['Steeping', 'Tea leaves', 'Herbal tea', 'Water', 'Infusion', 'Tea']
+      followed 'Steeping' -> 'Steeping' (4 ms)
+          Steeping is the soaking of an organic solid, such as leaves or coffee granules, in a liquid (usually water) to extract flavours or to soften it. The specific process of teas being prepared for drinking by leaving the leaves in heated water to release the flavour and nutrients is known as steeping.
+      followed 'Tea leaves' -> 'Camellia sinensis' (5 ms)
+          Camellia sinensis, commonly known as tea plant, tea shrub, and tea tree, is a species of evergreen shrub in the flowering plant family Theaceae. Originally native to the highlands of the Hengduan–Purvanchal region between southwestern China, northern Myanmar and northeastern India, the leaves, buds and stems of C. …
+
+'frying pan' -> mini: 'Frying pan' (3 ms, 252 letters)
+    A frying pan, also called frypan or skillet, is a flat-bottomed cookware used for frying, searing and browning foods. It typically ranges from 20 to 30 cm (8 to 12 in) in diameter with relatively low sides that flare outwards, a long handle and no lid.
+    words met: ['Cookware', 'Frying', 'Searing', 'Browning (cooking)', 'Handle', 'Lid']
+      followed 'Cookware' -> 'Cookware and bakeware' (0 ms)
+          Cookware and bakeware is food preparation equipment, such as cooking pots (saucepan in British English), frying pans, baking sheets etc. used in kitchens. Cookware is used on a stove or range cooktop, while bakeware is used in an oven.
+      followed 'Frying' -> 'Frying' (8 ms)
+          Frying is the cooking of food in oil or fat. Similar to sautéing, pan-fried foods are generally turned over once or twice during cooking to ensure that the food is evenly cooked, using tongs or a spatula, whereas sautéed foods are cooked by "tossing in the pan".
+
+'cutting board' -> mini: 'Cutting board' (0 ms, 257 letters)
+    A cutting board (or chopping board) is a durable flat surface on which to place material for cutting. The kitchen cutting board is commonly used in food preparation with knives; other types exist for cutting raw materials such as leather, rubber or plastic.
+    words met: ['Cutting', 'Kitchen', 'Food preparation', 'Knives', 'Raw material', 'Leather']
+      followed 'Cutting' -> 'Cutting' (9 ms)
+          Cutting is the separation or opening of a physical object through the application of an acutely directed force.
+      followed 'Kitchen' -> 'Kitchen' (2 ms)
+          A kitchen is a room or part of a room used for cooking and food preparation in a dwelling or in a commercial establishment. A modern middle-class residential kitchen is typically equipped with a stove, a sink with hot and cold running water, a refrigerator, and worktops and kitchen cabinets arranged according to a …
+
+'toaster' -> mini: 'Toaster' (5 ms, 154 letters)
+    A toaster is a small electric appliance that uses radiant heat to cook sliced bread into toast. When cooked the bread browns due to the maillard reaction.
+    words met: ['Small appliance', 'Radiant heat', 'Sliced bread', 'Toast (food)', 'Maillard reaction']
+      followed 'Small appliance' -> 'Small appliance' (4 ms)
+          A small domestic appliance (also known as a small electric appliance or minor appliance or simply a small appliance, small domestic or small electric) is a portable or semi-portable machine, generally used on table-tops, counter-tops or other platforms, to accomplish a household task.
+      followed 'Radiant heat' -> 'Thermal radiation' (5 ms)
+          Thermal radiation is electromagnetic radiation emitted by the thermal motion of particles in matter. All matter with a temperature greater than absolute zero emits thermal radiation.
+
+'microwave oven' -> mini: 'Microwave oven' (0 ms, 162 letters)
+    A microwave oven, or simply microwave, is an electric oven that heats and cooks food by exposing it to electromagnetic radiation in the microwave frequency range.
+    words met: ['Oven', 'Electromagnetic radiation', 'Microwave', 'Frequency']
+      followed 'Oven' -> 'Oven' (5 ms)
+          An oven is a tool that is used to expose materials to a hot environment. Ovens contain a hollow chamber and provide a means of heating the chamber in a controlled way.
+      followed 'Electromagnetic radiation' -> 'Electromagnetic radiation' (8 ms)
+          In physics, electromagnetic radiation (EMR) or an electromagnetic wave (EMW) is a self-propagating wave of the electromagnetic field that carries momentum and radiant energy through space.
+
+'dishwasher' -> mini: 'Dishwasher' (8 ms, 321 letters)
+    A dishwasher is a machine that is used to clean dishware, cookware, and cutlery automatically. Unlike manual dishwashing, which relies on physical scrubbing to remove soiling, the mechanical dishwasher cleans by spraying hot water, typically between 45 and 75 °C (110 and 170 °F), at the dishes, with lower temperatures …
+    words met: ['Dishware', 'Cookware', 'Cutlery', 'Dishwashing']
+      followed 'Dishware' -> 'Tableware' (2 ms)
+          Tableware items are the dishware and utensils used for setting a table, serving food, and dining. The term includes cutlery, glassware, serving dishes, serving utensils, and other items used for practical as well as decorative purposes.
+      followed 'Cookware' -> 'Cookware and bakeware' (1 ms)
+          Cookware and bakeware is food preparation equipment, such as cooking pots (saucepan in British English), frying pans, baking sheets etc. used in kitchens. Cookware is used on a stove or range cooktop, while bakeware is used in an oven.
+
+'washing machine' -> mini: 'Washing machine' (5 ms, 160 letters)
+    A washing machine (laundry machine, clothes washer, or washer) is a machine designed to launder clothing. The term is mostly applied to machines that use water.
+    words met: ['Laundry']
+      followed 'Laundry' -> 'Laundry' (4 ms)
+          Laundry is the washing of clothing and other textiles, and, more broadly, their drying and ironing as well. Laundry has been part of history since humans began to wear clothes, so the methods by which different cultures have dealt with this universal human need are of interest to several branches of scholarship.
+
+'coat hanger' -> nothing kept: many (0 ms)
+
+'suitcase' -> mini: 'Suitcase' (5 ms, 159 letters)
+    A suitcase is a form of baggage. It is a rectangular container with a handle and is typically used to carry one's clothes and other belongings while traveling.
+    words met: ['Baggage']
+      followed 'Baggage' -> 'Baggage' (5 ms)
+          Baggage, or luggage, consists of bags, cases, and containers which hold a traveler's personal articles while the traveler is in transit. A modern traveler can be expected to have packages containing clothing, toiletries, small possessions, and trip necessities.
+
+'handbag' -> mini: 'Handbag' (2 ms, 184 letters)
+    A handbag, commonly known as a purse in North American English, is a handled medium-to-large bag used to carry personal items. It has also been called a pocketbook in parts of the U.S.
+    words met: ['North American English', 'Handle (grip)', 'Bag']
+      followed 'North American English' -> 'North American English' (5 ms)
+          North American English (NAmE) encompasses the English language as spoken in both the United States and Canada. Because of their related histories and cultures, plus the similarities between the pronunciations (accents), vocabulary, and grammar of American English and Canadian English, linguists often group the two …
+      followed 'Handle (grip)' -> 'Handle' (2 ms)
+          A handle is a part of, or an attachment to, an object that allows it to be grasped and manipulated by hand. The design of each type of handle involves substantial ergonomic issues, even where these are dealt with intuitively or by following tradition.
+
+'necklace' -> mini: 'Necklace' (6 ms, 146 letters)
+    A necklace is an article of jewellery that is worn around the neck. Necklaces may have been one of the earliest types of adornment worn by humans.
+    words met: ['Jewellery', 'Neck']
+      followed 'Jewellery' -> 'Jewellery' (4 ms)
+          Jewellery (or jewelry in American English) consists of decorative items worn for personal adornment such as brooches, rings, necklaces, earrings, pendants, bracelets, and cufflinks.
+      followed 'Neck' -> 'Neck' (2 ms)
+          The neck is the part of the body in many vertebrates that connects the head to the torso. It supports the weight of the head and protects the nerves that transmit sensory and motor information between the brain and the rest of the body.
+
+'bracelet' -> mini: 'Bracelet' (2 ms, 139 letters)
+    A bracelet is an article of jewellery that is worn around the wrist. Bracelets may serve different uses, such as being worn as an ornament.
+    words met: ['Jewellery', 'Wrist']
+      followed 'Jewellery' -> 'Jewellery' (5 ms)
+          Jewellery (or jewelry in American English) consists of decorative items worn for personal adornment such as brooches, rings, necklaces, earrings, pendants, bracelets, and cufflinks.
+      followed 'Wrist' -> 'Wrist' (4 ms)
+          In human anatomy, the wrist is variously defined as (1) the carpus or carpal bones, the complex of eight bones forming the proximal skeletal segment of the hand; (2) the wrist joint or radiocarpal joint, the joint between the radius and the carpus and; (3) the anatomical region surrounding the carpus including the …
+
+'scarf' -> mini: 'Scarf' (0 ms, 245 letters)
+    A scarf (pl.: scarves or scarfs) is a long piece of fabric that is worn on or around the neck, shoulders, or head. A scarf is used for warmth, sun protection, cleanliness, fashion, religious reasons, or to show support for a sports club or team.
+    words met: []
+
+'glove' -> mini: 'Glove' (0 ms, 290 letters)
+    A glove is a garment covering the hand, with separate sheaths or openings for each finger including the thumb. Gloves protect and comfort hands against cold or heat, damage by friction, abrasion or chemicals, and disease; or in turn to provide a guard for what a bare hand should not touch.
+    words met: ['Garment', 'Hand', 'Thumb']
+      followed 'Garment' -> 'Clothing' (7 ms)
+          Clothing (also known as clothes, garments, dress, apparel, or attire) consists of items worn on the body. Clothing is typically made from textiles but may also be made from animal skins, furs, and other natural materials and synthetic fibres.
+      followed 'Hand' -> 'Hand' (5 ms)
+          A hand is a prehensile, multi-fingered appendage located at the end of the forearm or forelimb of primates such as humans, chimpanzees, monkeys, and lemurs. A few other vertebrates such as the koala (which has two opposable thumbs on each "hand" and fingerprints extremely similar to human fingerprints) are often …
+
+'slipper' -> mini: 'Slipper' (5 ms, 173 letters)
+    Slippers are a type of shoes falling under the broader category of light footwear, that are easy to put on and off and are intended to be worn indoors, particularly at home.
+    words met: ['Footwear']
+      followed 'Footwear' -> 'Footwear' (1 ms)
+          Footwear or footgear refers to garments worn on the feet, which typically serve the purpose of protection against adversities of the environment such as wear from rough ground; stability on slippery ground; and temperature.
+
+'pencil sharpener' -> mini: 'Pencil sharpener' (3 ms, 164 letters)
+    A pencil sharpener (or pencil pointer, or in Ireland parer or topper) is a tool for sharpening a wood-cased pencil's writing point by shaving away its worn surface.
+    words met: ['Republic of Ireland', 'Pencil']
+      followed 'Republic of Ireland' -> 'Republic of Ireland' (8 ms)
+          Ireland, also known as the Republic of Ireland (Poblacht na hÉireann), is a country in Northwestern Europe. It consists of 26 of the 32 counties of the island of Ireland, with a population of about 5.4 million.
+      followed 'Pencil' -> 'Pencil' (2 ms)
+          A pencil is a writing or drawing implement with a solid pigment core in a protective casing that reduces the risk of core breakage and keeps it from marking the user's hand.
+
+'label maker' -> mini: 'Label printer' (0 ms, 248 letters)
+    A label printer is a computer printer that prints on self-adhesive label material and/or card-stock (tags). A label printer with built-in keyboard and display for stand-alone use (not connected to a separate computer) is often called a label maker.
+    words met: ['Computer printer', 'Adhesive', 'Label', 'Card stock']
+      followed 'Computer printer' -> 'Printer (computing)' (7 ms)
+          A printer is a peripheral machine which makes a durable representation of graphics or text, usually on paper. While most output is human-readable, bar code printers are an example of an expanded use for printers.
+      followed 'Adhesive' -> 'Adhesive' (4 ms)
+          Adhesive, also known as glue, cement, mucilage, or paste, is any non-metallic substance applied to one or both surfaces of two separate items that binds them together and resists their separation.
+
+'ring light' -> mini: 'Ring flash' (4 ms, 303 letters)
+    A ring flash is a photographic flash that surrounds a camera lens with a circular source of light. Unlike conventional flashes which provide a point light source, a ring flash is intended to illuminate a subject with minimal shadows by closely and evenly surrounding the optical axis of the camera lens.
+    words met: ['Photographic flash', 'Point light source', 'Optical axis']
+      followed 'Photographic flash' -> 'Flash (photography)' (4 ms)
+          A flash is a device used in photography that produces a brief burst of light (lasting around 1⁄200 of a second) at a color temperature of about 5500 K to help illuminate a scene.
+      followed 'Point light source' -> nothing new: none (0 ms)
+      followed 'Optical axis' -> 'Optical axis' (6 ms)
+          An optical axis is an imaginary line that passes through the geometrical center of an optical system such as a camera lens, microscope or telescopic sight. Lens elements often have rotational symmetry about the axis.
+
+'graphics tablet' -> mini: 'Graphics tablet' (0 ms, 319 letters)
+    A graphics tablet (also known as a digitizer, digital graphic tablet, pen tablet, drawing tablet, external drawing pad or digital art board) is a computer input device that enables a user to hand draw or paint images, animations and graphics, with a special pen-like stylus, similar to the way a person draws pictures …
+    words met: ['Input device', 'Stylus (computing)']
+      followed 'Input device' -> 'Input device' (0 ms)
+          In computing, an input device is a piece of equipment used to enter data and control signals to an information processing system, such as a computer or information appliance.
+      followed 'Stylus (computing)' -> 'Stylus (computing)' (0 ms)
+          In computing, a stylus (or stylus pen) is a small pen-shaped instrument whose tip position on a computer monitor can be detected. It is used to draw, or make selections by tapping.
+
+'tripod' -> mini: 'Tripod' (0 ms, 316 letters)
+    A tripod is a portable three-legged frame or stand, used as a platform for supporting the weight and maintaining the stability of some other object. The three-legged (triangular stance) design provides good stability against gravitational loads as well as horizontal shear forces, and better leverage for resisting …
+    words met: ['Weight', 'Shear force', 'Table (furniture)']
+      followed 'Weight' -> 'Weight' (19 ms)
+          In science and engineering, the weight of an object is a quantity associated with the gravitational force exerted on the object by other objects in its environment, although there is some variation and debate as to the exact definition.
+      followed 'Shear force' -> 'Shear force' (4 ms)
+          In solid mechanics, shearing forces are unaligned forces acting on one part of a body in a specific direction, and another part of the body in the opposite direction.
+
+'surge protector' -> mini: 'Surge protector' (6 ms, 316 letters)
+    A surge protector, spike suppressor, surge suppressor, surge diverter, surge protection device (SPD), transient voltage suppressor (TVS), or transient voltage surge suppressor (TVSS) is an appliance or device intended to protect electrical devices in alternating current (AC) circuits from voltage spikes with very …
+    words met: ['Electronics', 'Alternating current', 'Voltage spike']
+      followed 'Electronics' -> 'Electronics' (1 ms)
+          Electronics is a scientific and engineering discipline that studies and applies the principles of physics to design, create, and operate devices that manipulate electrons and other electrically charged particles.
+      followed 'Alternating current' -> 'Alternating current' (4 ms)
+          Alternating current (AC) is an electric current that periodically reverses direction and changes its magnitude continuously with time, in contrast to direct current (DC), which flows only in one direction.
+
+'smoke detector' -> mini: 'Smoke detector' (0 ms, 275 letters)
+    A smoke detector is a device that senses smoke, typically as an indicator of fire. Smoke detectors/alarms are usually housed in plastic enclosures, typically shaped like a disk about 125 millimetres (5 in) in diameter and 25 millimetres (1 in) thick, but shape and size vary.
+    words met: ['Smoke', 'Fire']
+      followed 'Smoke' -> 'Smoke' (0 ms)
+          Smoke is an aerosol (a suspension of particulates in gases) emitted when a material undergoes combustion or pyrolysis, together with the quantity of air that is entrained or otherwise mixed into the mass.
+      followed 'Fire' -> 'Fire' (8 ms)
+          Fire is the rapid oxidation of a fuel in the exothermic chemical process of combustion, releasing heat, light, and various reaction products. Flames, the most visible portion of the fire, are produced in the combustion reaction when the fuel reaches its ignition point temperature.
+
+'the doorbell' -> mini: 'Doorbell' (0 ms, 210 letters)
+    A doorbell is a signaling device typically placed near a door to a building's entrance. When a visitor presses a button, the bell rings inside the building, alerting the occupant to the presence of the visitor.
+    words met: ['Door', 'Button (control)', 'Bell']
+      followed 'Door' -> 'Door' (5 ms)
+          A door is a hinged or otherwise movable barrier that allows ingress (entry) into and egress (exit) from an enclosure. The created opening in the wall is a doorway or portal.
+      followed 'Button (control)' -> 'Push-button' (5 ms)
+          A push-button (also spelled pushbutton) or simply button is a simple switch mechanism to control some aspect of a machine or a process. Buttons are typically made out of hard material, usually plastic or metal.
+
+'my headset' -> nothing kept: many (5 ms)
+
+"omar's thermostat" -> mini: 'Thermostat' (4 ms, 188 letters)
+    A thermostat is a regulating device component which senses the temperature of a physical system and performs actions so that the system's temperature is maintained near a desired setpoint.
+    words met: ['Temperature', 'Physical system', 'Setpoint (control system)']
+      followed 'Temperature' -> 'Temperature' (6 ms)
+          In classical thermodynamics and kinetic theory, temperature reflects the average kinetic energy of the particles in a system, providing a quantitative measure of how energy is distributed among microscopic degrees of freedom.
+      followed 'Physical system' -> 'Physical system' (0 ms)
+          A physical system is a collection of physical objects under study. The collection differs from a set; the objects must coexist and have some physical relationship.
+
+list Z: text kept for 35 of 40; with words to follow: 33 of 35; nothing kept: {'many': 5}; slowest lookup: 19 ms
+
+================ list P (20 names) ================
+
+'Arthur Schopenhauer' -> nothing kept: person (11 ms)
+
+'Richard Wagner' -> nothing kept: person (4 ms)
+
+'Cosima Wagner' -> nothing kept: person (5 ms)
+
+'Franz Overbeck' -> nothing kept: person (2 ms)
+
+'Jacob Burckhardt' -> nothing kept: person (4 ms)
+
+'Georg Brandes' -> nothing kept: person (5 ms)
+
+'Malwida von Meysenbug' -> nothing kept: person (1 ms)
+
+'Erwin Rohde' -> mini: 'Erwin Rohde' (0 ms, 79 letters)
+    Erwin Rohde was one of the great German classical scholars of the 19th century.
+    words met: ['Germany']
+      followed 'Germany' -> 'Germany' (0 ms)
+          Germany, officially the Federal Republic of Germany, is a country in Western and Central Europe. It lies between the Baltic Sea and the North Sea to the north with the Alps to the south.
+
+'Paul Rée' -> nothing kept: person (20 ms)
+
+'Lou Andreas-Salomé' -> nothing kept: person (3 ms)
+
+'Marie Curie' -> nothing kept: person (5 ms)
+
+'Ada Lovelace' -> nothing kept: person (5 ms)
+
+'Nikola Tesla' -> nothing kept: person (4 ms)
+
+'Frida Kahlo' -> nothing kept: person (4 ms)
+
+'Ibn Battuta' -> nothing kept: person (1 ms)
+
+'Jane Austen' -> nothing kept: person (14 ms)
+
+'Leonardo da Vinci' -> nothing kept: person (3 ms)
+
+'Malala Yousafzai' -> nothing kept: person (4 ms)
+
+'Abdul Sattar Edhi' -> nothing kept: person (4 ms)
+
+'Isaac Newton' -> nothing kept: person (9 ms)
+
+list P: text kept for 1 of 20; with words to follow: 1 of 1; nothing kept: {'person': 19}; slowest lookup: 20 ms
+
+words followed that gave a new page: 62

@@ -18,6 +18,19 @@ books/german/
 books/clean/english/
 books/clean/german/
 
+# His letters (downloaded from archive.org; the clean copy can be cut again from books/clean/how-cut/letters).
+books/letters/
+books/clean/letters/
+
+# The book finder's index: it holds the full text of his books and letters.
+library/books.sqlite
+library/books-vectors.npy
+library/books.sqlite.tmp
+library/books-vectors.tmp.npy
+library/*.zim
+# The book finder trial's output quotes the start of each passage it found.
+tests/book-finder-trial*.log
+
 # Pictures used for tests.
 test-pictures/
 

@@ -1,0 +1,329 @@
+His library is open: 7,331,817 pages.
+library: ready, 7,331,817 pages in ['mini']
+
+================ list Y (40 names) ================
+
+'wardrobe' -> mini: 'Wardrobe' (9 ms, 148 letters)
+    A wardrobe, also called armoire or almirah, is a piece of standing furniture used for storing clothes. The term is also sometimes used for a closet.
+    words met: ['Furniture', 'Clothes', 'Closet']
+      followed 'Furniture' -> 'Furniture' (3 ms)
+          Furniture refers to objects intended to support various human activities, such as seating (e.g., stools, chairs, and sofas), eating (tables), storing items, working, and sleeping (e.g., beds and hammocks).
+      followed 'Clothes' -> 'Clothing' (9 ms)
+          Clothing (also known as clothes, garments, dress, apparel, or attire) consists of items worn on the body. Clothing is typically made from textiles but may also be made from animal skins, furs, and other natural materials and synthetic fibres.
+
+'nightstand' -> mini: 'Nightstand' (8 ms, 170 letters)
+    A nightstand, alternatively night table, bedside table, daystand or bedside cabinet, is a small table or cabinet designed to stand beside a bed or elsewhere in a bedroom.
+    words met: ['Table (furniture)', 'Cabinetry', 'Bed', 'Bedroom']
+      followed 'Table (furniture)' -> 'Table (furniture)' (0 ms)
+          A table is a piece of furniture with a raised flat top and is supported most commonly by 1 to 4 legs (although some can have more). It is used as a surface for working, eating or placing things.
+      followed 'Cabinetry' -> 'Cabinetry' (0 ms)
+          A cabinet is a case or cupboard with shelves or drawers for storing or displaying items. Some cabinets are stand-alone while others are built into a wall or are attached to it like a medicine cabinet.
+
+'mattress' -> mini: 'Mattress' (10 ms, 179 letters)
+    A mattress is a large, usually rectangular pad for supporting a person lying down, especially for sleeping. It is designed to be used as a bed, or on a bed frame as part of a bed.
+    words met: ['Lying (position)', 'Sleep', 'Bed', 'Bed frame']
+      followed 'Lying (position)' -> 'Lying (position)' (12 ms)
+          Lying – also called recumbency, prostration, or decubitus in medicine (from Latin decumbo 'to lie down') – is a type of human position in which the body is more or less horizontal and supported along its length by the surface underneath.
+      followed 'Sleep' -> 'Sleep' (0 ms)
+          Sleep is a state of reduced mental and physical activity in which consciousness is altered and certain sensory activity is inhibited. During sleep, there is a marked decrease in muscle activity and interactions with the surrounding environment.
+
+'hammock' -> mini: 'Hammock' (9 ms, 194 letters)
+    A hammock, from Spanish hamaca, borrowed from Taíno and Arawak hamaka, is a sling made of fabric, rope, or netting, suspended between two or more points, used for swinging, sleeping, or resting.
+    words met: ['Taíno language', 'Arawak language', 'Swing (seat)', 'Sleep', 'Human relaxation']
+      followed 'Taíno language' -> 'Taíno language' (0 ms)
+          Taíno is an extinct Arawakan language spoken by the Taíno people of the Caribbean. At the time of Spanish contact it was the most common language spoken throughout the Caribbean.
+      followed 'Arawak language' -> 'Lokono language' (9 ms)
+          Lokono (Lokono Dian, literally "people's talk" by its speakers), also known as Arawak (Arowak, Aruák; Eastern Maroon Creole: Aluwakatongo), is an Arawakan language spoken by the Lokono (Arawak) Indigenous peoples of South America in eastern Venezuela, Colombia, Guyana, Trinidad and Tobago, Suriname, and French Guiana.
+
+'recliner' -> mini: 'Recliner' (7 ms, 170 letters)
+    A recliner, also known as a reclining chair, lounger and an armchair, is an armchair or sofa that reclines when the occupant lowers the chair's back and raises its front.
+    words met: ['Chair', 'Couch']
+      followed 'Chair' -> 'Chair' (6 ms)
+          A chair is a type of seat, typically designed for one person and consisting of one or more legs, a flat or slightly angled seat, and a back-rest. It may be made of wood, metal, or synthetic materials, and may be padded or upholstered in various colors and fabrics.
+      followed 'Couch' -> 'Couch' (0 ms)
+          A couch, also known as a sofa, settee, chesterfield, or davenport, is a cushioned piece of furniture that can seat multiple people. It is commonly found in the form of a bench with upholstered armrests and is often fitted with springs and tailored cushion and pillows.
+
+'bean bag' -> mini: 'Bean bag' (0 ms, 216 letters)
+    A bean bag (also beanbag) is a sealed bag containing dried beans, PVC pellets, expanded polystyrene, or expanded polypropylene. The bags are commonly used for throwing games, but they have various other applications.
+    words met: ['Bean', 'Polyvinyl chloride', 'Polystyrene', 'Polypropylene', 'Throwing game']
+      followed 'Bean' -> 'Bean' (7 ms)
+          A bean is the seed of plants in many genera of the legume family (Fabaceae) used as a vegetable for human consumption or animal feed. The seeds are sold fresh or preserved through drying (a pulse).
+      followed 'Polyvinyl chloride' -> 'Polyvinyl chloride' (6 ms)
+          Polyvinyl chloride, alternatively poly(vinyl chloride), colloquially vinyl or polyvinyl, abbreviated PVC, is the world's third-most widely produced synthetic polymer of plastic (after polyethylene and polypropylene).
+
+'colander' -> mini: 'Colander' (4 ms, 223 letters)
+    A colander or cullender is a kitchen utensil perforated with holes used to strain foods such as pasta or to rinse vegetables. The perforations of the colander allow liquid to drain through while retaining the solids inside.
+    words met: ['Pasta']
+      followed 'Pasta' -> 'Pasta' (0 ms)
+          Pasta is a type of food typically made from an unleavened dough of wheat flour mixed with water or eggs, and formed into sheets or other shapes, then cooked by boiling or baking.
+
+'whisk' -> mini: 'Whisk' (10 ms, 248 letters)
+    A whisk is a cooking utensil which can be used to blend ingredients smooth or to incorporate air into a mixture, in a process known as whisking or whipping. Most whisks consist of a long, narrow handle with a series of wire loops joined at the end.
+    words met: ['Cooking utensil', 'Ingredients', 'Mixture']
+      followed 'Cooking utensil' -> 'Kitchen utensil' (0 ms)
+          A kitchen utensil is a small hand-held tool used for food preparation. Common kitchen tasks include cutting food items to size, heating food on an open fire or on a stove, baking, grinding, mixing, blending, and measuring; different utensils are made for each task.
+      followed 'Ingredients' -> 'Ingredient' (12 ms)
+          National laws usually require prepared food products to display a list of ingredients and specifically require that certain additives be listed. In the European Union, food labeling regulations also mandate that allergens such as nuts, milk, and gluten be clearly emphasized within the ingredient list to protect …
+
+'ladle' -> nothing kept: many (3 ms)
+
+'spatula' -> mini: 'Spatula' (0 ms, 124 letters)
+    A spatula is a broad, flat, flexible blade used to mix, spread and lift material including foods, drugs, plaster and paints.
+    words met: []
+
+'rolling pin' -> mini: 'Rolling pin' (5 ms, 143 letters)
+    A rolling pin is a cylindrical food preparation utensil used to shape and flatten dough. Two styles of rolling pin are found: rollers and rods.
+    words met: ['List of food preparation utensils', 'Dough']
+      followed 'List of food preparation utensils' -> nothing new: none (0 ms)
+      followed 'Dough' -> 'Dough' (10 ms)
+          Dough is a malleable, sometimes elastic paste most commonly made from flour or meal. Dough is typically made by mixing flour with a small amount of water or other liquid, and sometimes includes yeast, other leavening agents, or ingredients such as fats or flavourings.
+
+'grater' -> mini: 'Grater' (0 ms, 188 letters)
+    A grater, also referred to as a shredder, is a kitchen utensil used to grate or shred foods into fine pieces. They come in several shapes and sizes, with box graters being the most common.
+    words met: ['Kitchen utensil']
+      followed 'Kitchen utensil' -> 'Kitchen utensil' (0 ms)
+          A kitchen utensil is a small hand-held tool used for food preparation. Common kitchen tasks include cutting food items to size, heating food on an open fire or on a stove, baking, grinding, mixing, blending, and measuring; different utensils are made for each task.
+
+'corkscrew' -> mini: 'Corkscrew' (0 ms, 306 letters)
+    A corkscrew is a tool for drawing corks from wine bottles and other household bottles that may be sealed with corks. In its traditional form, a corkscrew simply consists of a pointed metallic helix (often called the "worm") attached to a handle, which the user screws into the cork and pulls to extract it.
+    words met: ['Cork (plug)', 'Wine bottle', 'Helix']
+      followed 'Cork (plug)' -> 'Stopper (plug)' (10 ms)
+          A stopper, bung, or cork is a cylindrical or conical closure used to seal a container, such as a bottle, tube, or barrel.
+      followed 'Wine bottle' -> 'Wine bottle' (0 ms)
+          A wine bottle is a bottle, generally a glass bottle, that is used for holding wine. Some wines are fermented in the bottle while others are bottled only after fermentation.
+
+'can opener' -> mini: 'Can opener' (10 ms, 320 letters)
+    A can opener (North American and Australian English) or tin opener (British English) is a mechanical device used to open metal tin cans. Although preservation of food using tin cans had been practiced since at least 1772 in the Netherlands, the first can openers were not patented until 1855 in England and 1858 in the …
+    words met: ['Metal', 'Tin can', 'Canning', 'Patented']
+      followed 'Metal' -> 'Metal' (0 ms)
+          A metal (from Ancient Greek μέταλλον (métallon) 'mine, quarry, metal') is a material that, when polished or fractured, shows a lustrous appearance, and conducts electricity and heat relatively well.
+      followed 'Tin can' -> 'Steel and tin cans' (12 ms)
+          A steel can, tin can, tin (especially in British English, Australian English, Canadian English and South African English), or can is a container made of thin metal, for distribution or storage of goods.
+
+'blender' -> nothing kept: many (0 ms)
+
+'rice cooker' -> mini: 'Rice cooker' (8 ms, 159 letters)
+    A rice cooker or rice steamer is an automated kitchen appliance designed to boil or steam rice. It consists of a heat source, a cooking bowl, and a thermostat.
+    words met: ['Kitchen appliance', 'Rice']
+      followed 'Kitchen appliance' -> 'Home appliance' (0 ms)
+          A home appliance, also referred to as a domestic appliance, an electric appliance or a household appliance, is a machine which assists in household functions such as cooking, cleaning and food preservation.
+      followed 'Rice' -> 'Rice' (7 ms)
+          Rice is a cereal grain and, in its domesticated form, is the staple food of over half of the world's population, particularly in Africa and Asia. Rice is the seed of the grass species Oryza sativa (Asian rice)—or, less commonly, Oryza glaberrima (African rice).
+
+'saucepan' -> mini: 'Saucepan' (3 ms, 320 letters)
+    A saucepan is one of the basic forms of cookware (not technically a pan), in the form of a round cooking vessel, typically 3.5 to 4 inches (90 to 100 mm) deep, and wide enough to hold at least 1 US quart (33 imp fl oz; 950 ml) of water, with sizes typically ranging up to 4 US quarts (130 imp fl oz; 3.8 L), and having …
+    words met: ['Cookware and bakeware', 'Cooking']
+      followed 'Cookware and bakeware' -> 'Cookware and bakeware' (0 ms)
+          Cookware and bakeware is food preparation equipment, such as cooking pots (saucepan in British English), frying pans, baking sheets etc. used in kitchens. Cookware is used on a stove or range cooktop, while bakeware is used in an oven.
+      followed 'Cooking' -> 'Cooking' (10 ms)
+          Cooking, also known as cookery, is the art, science and craft of using heat to make food more palatable, digestible, nutritious, or safe. Cooking techniques and ingredients vary widely, from grilling food over an open fire, to using electric stoves, to baking in various types of ovens, to boiling and blanching in …
+
+'oven mitt' -> mini: 'Oven glove' (3 ms, 303 letters)
+    An oven glove, also commonly known as an oven mitt, is a thermal insulated glove or mitten usually worn in the kitchen to easily protect the wearer's hand from hot objects such as ovens, stoves, cookware, etc. They are functionally similar to pot-holders, but designed to be worn over one's entire hand.
+    words met: ['Thermal insulation', 'Glove', 'Mitten', 'Kitchen', 'Oven', 'Stove']
+      followed 'Thermal insulation' -> 'Thermal insulation' (4 ms)
+          Thermal insulation is the reduction of heat transfer (i.e., the transfer of thermal energy between objects of differing temperature) between objects in thermal contact or in range of radiative influence.
+      followed 'Glove' -> 'Glove' (3 ms)
+          A glove is a garment covering the hand, with separate sheaths or openings for each finger including the thumb. Gloves protect and comfort hands against cold or heat, damage by friction, abrasion or chemicals, and disease; or in turn to provide a guard for what a bare hand should not touch.
+
+'salt shaker' -> mini: 'Salt and pepper shakers' (0 ms, 269 letters)
+    Salt and pepper shakers or salt and pepper pots, of which the first item can also be called a salt cellar in British English, are condiment dispensers used in European cuisine that are designed to allow diners to distribute grains of edible salt and ground peppercorns.
+    words met: ['Salt cellar', 'British English', 'Condiment', 'European cuisine', 'Edible salt', 'Peppercorns']
+      followed 'Salt cellar' -> 'Salt cellar' (0 ms)
+          A salt cellar (also called a salt, salt-box) is an article of tableware for holding and dispensing salt. In British English, the term can be used for what in North American English are called salt shakers.
+      followed 'British English' -> 'British English' (12 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+
+'the hairbrush' -> mini: 'Hairbrush' (0 ms, 181 letters)
+    A hairbrush is a brush with rigid (hard or inflexible) or light and soft spokes used in hair care for smoothing, styling, and detangling human hair, or for grooming an animal's fur.
+    words met: ['Brush', 'Hair care', 'Hair']
+      followed 'Brush' -> 'Brush' (7 ms)
+          A brush is a common tool with bristles, wire, or other filaments. It generally comprises a handle or block to which filaments are affixed in either a parallel or perpendicular orientation, depending on the way the brush is to be gripped during use.
+      followed 'Hair care' -> 'Hair care' (5 ms)
+          Hair care or haircare is an overall term for hygiene and cosmetology involving the hair which grows from the human scalp, and to a lesser extent facial, pubic and other body hair.
+
+'hair dryer' -> mini: 'Hair dryer' (5 ms, 171 letters)
+    A hair dryer (the handheld type also referred to as a blow dryer) is an electromechanical device that blows ambient air in hot or warm settings for styling or drying hair.
+    words met: ['Electromechanical']
+      followed 'Electromechanical' -> 'Electromechanics' (0 ms)
+          Electromechanics combine processes and procedures drawn from electrical engineering and mechanical engineering. Electromechanics focus on the interaction of electrical and mechanical systems as a whole and how the two systems interact with each other.
+
+'bathtub' -> mini: 'Bathtub' (11 ms, 251 letters)
+    A bathtub, also abbreviated as bath or tub, is a container for holding water in which a person or another animal may bathe. Modern bathtubs can be made of thermoformed acrylic, porcelain-enameled steel or cast iron, or fiberglass-reinforced polyester.
+    words met: ['Bathing', 'Thermoformed', 'Acrylic resin', 'Porcelain enamel', 'Steel', 'Cast iron']
+      followed 'Bathing' -> 'Bathing' (0 ms)
+          Bathing is the immersion of the body, wholly or partially, usually in water, but often in another medium such as hot air. It is most commonly practised as part of personal cleansing, and less frequently for relaxation or as a leisure activity.
+      followed 'Thermoformed' -> 'Thermoforming' (9 ms)
+          Thermoforming is a manufacturing process where a plastic sheet is heated to a pliable forming temperature, formed to a specific shape in a mold, and trimmed to create a usable product.
+
+'sponge' -> mini: 'Sponge' (0 ms, 167 letters)
+    Sponges or sea sponges are primarily marine invertebrates of the animal phylum Porifera. They are filter feeders that are typically bound to the seabed, being sessile.
+    words met: ['Marine invertebrates', 'Animal', 'Phylum', 'Filter feeder', 'Seabed', 'Sessility (motility)']
+      followed 'Marine invertebrates' -> 'Marine invertebrates' (10 ms)
+          Marine invertebrates are invertebrate animals that live in marine habitats, and make up most of the macroscopic life in the oceans. It is a polyphyletic blanket term that contains all marine animals except the marine vertebrates, including the non-vertebrate members of the phylum Chordata such as lancelets, sea …
+      followed 'Animal' -> 'Animal' (0 ms)
+          Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia. Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula, during embryonic development.
+
+'push pin' -> mini: 'Drawing pin' (10 ms, 280 letters)
+    A drawing pin (in British English) or thumb tack (in North American English), also called a push-pin, is a short, small pin or nail with a flat, broad head that can be pressed into place with pressure from the thumb, often used for hanging light articles on a wall or noticeboard.
+    words met: ['British English', 'North American English', 'Pin', 'Nail (fastener)']
+      followed 'British English' -> 'British English' (2 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+      followed 'North American English' -> 'North American English' (7 ms)
+          North American English (NAmE) encompasses the English language as spoken in both the United States and Canada. Because of their related histories and cultures, plus the similarities between the pronunciations (accents), vocabulary, and grammar of American English and Canadian English, linguists often group the two …
+
+'rubber band' -> mini: 'Rubber band' (10 ms, 225 letters)
+    A rubber band (also known as an elastic band) is a loop of rubber, usually ring or oval shaped, and commonly used to hold multiple objects together. The rubber band was patented in England on March 17, 1845, by Stephen Perry.
+    words met: ['England', 'Stephen Perry (inventor)']
+      followed 'England' -> 'England' (0 ms)
+          England is a country that is part of the United Kingdom. It is located on the island of Great Britain, of which it covers about 62%, and more than 100 smaller adjacent islands.
+      followed 'Stephen Perry (inventor)' -> nothing new: person (10 ms)
+
+'fountain pen' -> mini: 'Fountain pen' (4 ms, 95 letters)
+    A fountain pen is a writing instrument that uses a metal nib to apply water-based ink to paper.
+    words met: ['Writing instrument', 'Nib (pen)', 'Fountain pen ink']
+      followed 'Writing instrument' -> 'Writing implement' (0 ms)
+          A writing implement or writing instrument is an object used to produce writing. Writing consists of different figures, lines, and or forms.
+      followed 'Nib (pen)' -> 'Nib (pen)' (0 ms)
+          A nib is the part of a quill, dip pen, fountain pen, ball point, or stylus which comes into contact with the writing surface in order to deposit ink. Different types of nibs vary in their purpose, shape and size, as well as the material from which they are made.
+
+'magnifying glass' -> mini: 'Magnifying glass' (6 ms, 280 letters)
+    A magnifying glass is a convex lens—usually mounted in a frame with a handle—that is used to produce a magnified image of an object. A magnifying glass can also be used to focus light, such as to concentrate the Sun's radiation to create a hot spot at the focus for fire starting.
+    words met: ['Convex lens', 'Magnification', 'Image', 'Focus (optics)']
+      followed 'Convex lens' -> nothing new: none (0 ms)
+      followed 'Magnification' -> 'Magnification' (0 ms)
+          Magnification is the process of enlarging the apparent size, not physical size, of something. This enlargement is quantified by a size ratio called optical magnification.
+      followed 'Image' -> 'Image' (0 ms)
+          An image or picture is a visual representation. An image can be two-dimensional, such as a drawing, painting, or photograph, or three-dimensional, such as a carving or sculpture.
+
+'paperweight' -> mini: 'Paperweight' (10 ms, 208 letters)
+    A paperweight is a small solid object heavy enough, when placed on top of papers, to keep them from blowing away in a breeze or from moving under the strokes of a painting brush (as with Chinese calligraphy).
+    words met: ['Chinese calligraphy']
+      followed 'Chinese calligraphy' -> 'Chinese calligraphy' (10 ms)
+          Chinese calligraphy is the writing of Chinese characters as an art form, combining visual art and interpretation of their literary meaning. This type of expression has been widely practiced in China and has been generally held in high esteem across East Asia.
+
+'flash drive' -> mini: 'Flash drive' (0 ms, 148 letters)
+    A flash drive is a portable computer drive that uses flash memory. Flash drives are the larger memory modules consisting of a number of flash chips.
+    words met: ['Flash memory']
+      followed 'Flash memory' -> 'Flash memory' (10 ms)
+          Flash memory is an electronic non-volatile computer memory storage medium that can be electrically erased and reprogrammed. The two main types of flash memory, NOR flash and NAND flash, are named for the NOR and NAND logic gates.
+
+'game controller' -> mini: 'Game controller' (10 ms, 182 letters)
+    A game controller, gaming controller, or simply controller, is an input device or input/output device used with video games or entertainment systems to provide input to a video game.
+    words met: ['Input device', 'Input/Output Device', 'Video game']
+      followed 'Input device' -> 'Input device' (0 ms)
+          In computing, an input device is a piece of equipment used to enter data and control signals to an information processing system, such as a computer or information appliance.
+      followed 'Input/Output Device' -> 'Input/output' (5 ms)
+          In computing, input/output (I/O, i/o, or informally io or IO) is the communication between an information processing system, such as a computer, and the outside world, such as another computer system, peripherals, or a human operator.
+
+'alarm clock' -> mini: 'Alarm clock' (5 ms, 267 letters)
+    An alarm clock or alarm is a clock that is designed to alert an individual or group of people at a specified time. The primary function of these clocks is to awaken people from their night's sleep or short naps; they can sometimes be used for other reminders as well.
+    words met: ['Wakefulness']
+      followed 'Wakefulness' -> 'Wakefulness' (12 ms)
+          Wakefulness is a daily recurring brain state in which an individual is conscious and engages in coherent cognitive and behavioural responses to the external world.
+
+'hourglass' -> mini: 'Hourglass' (0 ms, 287 letters)
+    An hourglass (or sandglass, sand timer, or sand clock) is a device used to measure the passage of time. It comprises two glass bulbs connected vertically by a narrow neck that allows a regulated flow of a substance (historically sand) from the upper bulb to the lower one due to gravity.
+    words met: ['Time', 'Glass', 'Sand', 'Gravity']
+      followed 'Time' -> 'Time' (0 ms)
+          Time is the continuous progression of existence that occurs in an apparently irreversible succession from the past, through the present, and into the future. Time dictates all forms of action, age, and causality, being a component quantity of various measurements used to sequence events, to compare the duration of …
+      followed 'Glass' -> 'Glass' (8 ms)
+          Glass is an amorphous (non-crystalline) solid. Because it is often transparent and chemically inert, glass has found widespread practical, technological, and decorative use in window panes, tableware, and optics.
+
+'padlock' -> mini: 'Padlock' (0 ms, 161 letters)
+    Padlocks are portable locks with a shackle that may be passed through an opening (such as a chain link, or hasp staple) to prevent use, theft, vandalism or harm.
+    words met: ['Lock (security device)', 'Shackle', 'Chain', 'Theft', 'Vandalism', 'Harm']
+      followed 'Lock (security device)' -> 'Lock and key' (10 ms)
+          A lock is a mechanical or electronic fastening device that is released by a physical object (such as a key, keycard, fingerprint, RFID card, security token or coin), by supplying secret information (such as a number or letter permutation or password), by a combination thereof, or it may only be able to be opened from …
+      followed 'Shackle' -> 'Shackle' (0 ms)
+          A shackle (or shacklebolt), also known as a gyve, is a U-shaped piece of metal secured with a clevis pin or bolt across the opening, or a hinged metal loop secured with a quick-release locking pin mechanism.
+
+'ironing board' -> nothing kept: none (0 ms)
+
+'vacuum cleaner' -> mini: 'Vacuum cleaner' (0 ms, 212 letters)
+    A vacuum cleaner, also known simply as a vacuum (or a hoover in the UK), is a device that uses suction, and often agitation, in order to remove dirt and other debris from carpets, hard floors, and other surfaces.
+    words met: ['Suction', 'Dirt']
+      followed 'Suction' -> 'Suction' (17 ms)
+          Suction is the day-to-day term for the movement of gases or liquids along a pressure gradient with the implication that the movement occurs because the lower pressure pulls the gas or liquid.
+      followed 'Dirt' -> 'Dirt' (7 ms)
+          Dirt is any matter considered unclean, especially when in contact with a person's clothes, skin, or possessions. In such cases, they are said to become dirty.
+
+'watering can' -> mini: 'Watering can' (3 ms, 178 letters)
+    A watering can (or watering pot or watering jug) is a portable container, usually with a handle and a funnel, used to water plants by hand. It has been in use since at least A.D.
+    words met: []
+
+'picture frame' -> mini: 'Picture frame' (7 ms, 245 letters)
+    A picture frame is a protective and decorative edging for a picture, such as a painting or photograph. It makes displaying the work safer and easier and both sets the picture apart from its surroundings and aesthetically integrates it with them.
+    words met: ['Picture', 'Painting', 'Photograph']
+      followed 'Picture' -> 'Image' (2 ms)
+          An image or picture is a visual representation. An image can be two-dimensional, such as a drawing, painting, or photograph, or three-dimensional, such as a carving or sculpture.
+      followed 'Painting' -> 'Painting' (2 ms)
+          Painting is a visual art, characterized by the practice of applying paint, pigment, color, or other medium to a solid surface. The medium is commonly applied to the base with a brush.
+
+'jigsaw puzzle' -> mini: 'Jigsaw puzzle' (18 ms, 179 letters)
+    A jigsaw puzzle (with context, sometimes just jigsaw or just puzzle) is a tiling puzzle that requires the assembly of often irregularly shaped, interlocking, and mosaicked pieces.
+    words met: ['Tiling puzzle']
+      followed 'Tiling puzzle' -> 'Tiling puzzle' (5 ms)
+          Tiling puzzles are puzzles involving two-dimensional packing problems in which a number of flat shapes have to be assembled into a larger given shape without overlaps (and often without gaps).
+
+'my sweater' -> mini: 'Sweater' (10 ms, 268 letters)
+    A sweater (North American English) or pullover, also called a jersey or jumper (British English, Hiberno-English and Australian English), is a piece of clothing, typically with long sleeves, made of knitted or crocheted material that covers the upper part of the body.
+    words met: ['North American English', 'British English', 'Hiberno-English', 'Australian English', 'Knitted', 'Crocheted']
+      followed 'North American English' -> 'North American English' (10 ms)
+          North American English (NAmE) encompasses the English language as spoken in both the United States and Canada. Because of their related histories and cultures, plus the similarities between the pronunciations (accents), vocabulary, and grammar of American English and Canadian English, linguists often group the two …
+      followed 'British English' -> 'British English' (10 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+
+"bilal's dumbbell" -> mini: 'Dumbbell' (0 ms, 157 letters)
+    The dumbbell, a type of free weight, is a piece of equipment used in weight training. It is usually used individually and/or in pairs, with one in each hand.
+    words met: ['Weight training']
+      followed 'Weight training' -> 'Strength training' (11 ms)
+          Strength training, also known as weight training or resistance training, is exercise designed to improve physical strength. It may involve lifting weights, bodyweight exercises (such as push-ups, pull-ups, and squats), isometrics (holding a position under tension, such as planks), and plyometrics (explosive movements …
+
+list Y: text kept for 37 of 40; with words to follow: 35 of 37; nothing kept: {'many': 2, 'none': 1}; slowest lookup: 18 ms
+
+================ list R (20 names) ================
+
+'Paul Deussen' -> nothing kept: person (9 ms)
+
+'Heinrich Köselitz' -> nothing kept: person (0 ms)
+
+'Carl von Gersdorff' -> nothing kept: none (5 ms)
+
+'Bernhard Förster' -> nothing kept: person (5 ms)
+
+'Friedrich Wilhelm Ritschl' -> nothing kept: person (0 ms)
+
+'Hans von Bülow' -> nothing kept: person (0 ms)
+
+'Meta von Salis' -> nothing kept: person (14 ms)
+
+'Carl Spitteler' -> nothing kept: person (0 ms)
+
+'Joseph Victor Widmann' -> nothing kept: none (0 ms)
+
+'Helen Zimmern' -> nothing kept: person (6 ms)
+
+'Hermann Levi' -> nothing kept: person (6 ms)
+
+'Julius Langbehn' -> nothing kept: person (5 ms)
+
+'Otto Binswanger' -> nothing kept: person (6 ms)
+
+'Karl Hillebrand' -> nothing kept: person (2 ms)
+
+'Siegfried Lipiner' -> nothing kept: person (7 ms)
+
+'Gustav Teichmüller' -> nothing kept: person (5 ms)
+
+'African Spir' -> nothing kept: person (0 ms)
+
+'Friedrich Albert Lange' -> nothing kept: person (0 ms)
+
+'Eugen Dühring' -> nothing kept: person (11 ms)
+
+'Resa von Schirnhofer' -> nothing kept: none (0 ms)
+
+list R: text kept for 0 of 20; with words to follow: 0 of 0; nothing kept: {'person': 17, 'none': 3}; slowest lookup: 14 ms
+
+words followed that gave a new page: 60

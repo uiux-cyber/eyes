@@ -146,3 +146,97 @@ handed to him as a book of his.
   1901" in The Joyful Wisdom, "in the year 1900" quoted in the essay on Strauss, and Zarathustra's "my brother".
 - Nobody has read all 31 books word for word, so a short remark by a translator that names no one and no year could
   still be somewhere inside.
+
+# His letters
+
+Downloaded on 10 December 2026 from archive.org (item `selectedletterso00nietuoft`), as the plain text that archive.org
+made by reading the scanned pages: `letters\selectedletterso00nietuoft_djvu.txt`, 661,789 bytes, sha256
+`0f0c99e2ee14793ac7840ec58ca5242ddf108045319913c4e20f348f011b79ce`. archive.org marks the item NOT_IN_COPYRIGHT.
+
+The book is *Selected Letters of Friedrich Nietzsche*, edited with a preface by Oscar Levy, translated by Anthony M.
+Ludovici, published in Garden City, New York, by Doubleday, Page & Company in 1921. It is a selection from the
+five-volume German edition of his letters printed between 1900 and 1909. The letters to and from Georg Brandes were
+translated by Beatrice Marshall. Ludovici died in 1971; the book is public domain in the United States, where it was
+published in 1921, but in countries that protect a translation until 70 years after the translator's death it may be
+protected until the end of 2041.
+
+**Use only the clean copy** in `clean\letters\`, never the downloaded file: the download also holds Levy's preface, notes
+on the correspondents, footnotes by the translator and by his sister, notes by his sister that name his illness and
+death, letters written to him by others, and page headings.
+
+## Clean copy: his letters only
+
+`clean\letters\letters-english.jsonl` holds one letter per line, with these fields: `to` (whom it was written to),
+`date` (place and date as the book prints them), `year`, `sister_edition` (see below), `note`, `source_lines` (where
+it stands in the download) and `text` (his words). `clean\letters\letters-english.txt` is the same, for reading, with a
+heading line over each letter. Who a letter is to and its date are labels for the finder, not his words.
+
+**166 letters, from 1856 to 31 December 1888**: to Peter Gast 41, Erwin Rohde 22, his mother 17, Karl von Gersdorff 17,
+his sister 13, Georg Brandes 11, his mother and sister 5, Malwida von Meysenbug 5, Reinhart von Seydlitz 5, Hans von
+Bulow 5, Jacob Burckhardt 5, August Strindberg 5, and 15 to others (Madame Louise O., Gustav Krug, Karl Fuchs, Hippolyte
+Taine, the Ritschls, Karl Knortz, his publisher, the Basel Educational Council, his sister and her husband).
+
+**Taken out:** Levy's preface and the notes on the correspondents; the page headings and page numbers; 167 footnotes by the
+translator, his sister, Peter Gast and the editors (28 of them were found by reading the pages, not by their mark: the
+scan had lost or misread the mark, or the footnote ran on to the next page); the footnote numbers inside his sentences
+(146, each read in its sentence; one was a comma that the scan read as "3", so that comma is missing); his sister's
+concluding remark and her other notes; the ruling of Basel University on his pension (1879); the introduction to the
+Brandes letters; a printed plate of verse; and words the translator added in square brackets ("[Corps]", "[of Wagner]",
+"[of the pamphlet]", English renderings of two German song lines, an address in brackets after a signature).
+
+**Not his words, so not in the clean copy:** the 27 letters written *to* him (by Hans and Marie von Bulow, Burckhardt,
+Taine, Strindberg and Brandes).
+
+**Set aside, written after the agreed cut-off (3 January 1889):**
+- to Peter Gast, the postcard postmarked Turin 4 January 1889, signed "The Man on the Cross";
+- to Strindberg, undated, signed "The Crucified";
+- to Brandes, undated, signed "The Crucified"; the book itself says it reached Copenhagen after his collapse.
+
+**Kept by the date rule, but you may want it out:** to Strindberg, Turin, 31 December 1888, signed "Nietzsche Caesar".
+It was written as his breakdown began ("I have appointed a meeting day of monarchs in Rome"). The record carries a note
+saying so.
+
+**Marked, and left out of the book finder by default:** the 19 letters to his sister, to his mother and sister, and to
+his sister and her husband (`sister_edition: true`). They come through her own edition, and she is known to have forged
+about 30 of his letters, some by making a letter to their mother look as if it was written to her (shown by Karl
+Schlechta in the 1950s). Which of these 19 are genuine cannot be told from this book.
+
+**Left out, perhaps his:** three lines in square brackets after a quoted letter of Wagner's in the letter to Peter Gast of
+26 February 1888 ("Wagner was then forty-eight years old and Baudelaire was forty..."). They may be his own aside or the
+translator's.
+
+**Kept, but not words:** "[...]" and "[ ]" where the editors cut something out of a letter.
+
+**Kept as the book has them:** his own marginal notes (their labels, such as "(Marginal note.)", are taken out) and one
+footnote of his own, about Stendhal's diary, which now stands at the end of its letter (to Peter Gast, 20 June 1888).
+
+**How well the scan was read.** The text was not corrected, apart from joining 1,050 words that were split at the end of a
+line (each join is checked against the words of his clean English books and logged). Words set in Greek type in the
+book come out as nonsense letters. Two measures:
+- Of the 68,080 lower-case words, 973 (1.4%) do not appear in his clean English books. Most of these are real words the
+  books never use (heartiest, publisher, dysentery, programme); some are misreadings ("wras", "wrorld").
+- In 40 lines picked at random with a fixed seed (20261210) before they were read, about 360 words, 3 words are plainly
+  misread ("cxliortatio" for exhortatio, "Amalfl", "wrorld") and one place name may be ("Sampierdorena"). That is about
+  1 word in 100, and it is a lower bound: a misreading that makes another real word cannot be seen without the page
+  pictures, which were not downloaded. The lines were drawn from the copy as it stood before the last corrections
+  below, which changed fewer than 20 of its lines.
+
+**How it was cut and checked:** `clean\how-cut\letters\` holds the settings (`letters_settings.json`: page headings the
+scan misread, every footnote's lines, the parts that are not letters, the strings taken out), the table of letters
+(`letters_table.json`, made by `letters_find.py`), the cutting program (`letters_cut.py`) and the checks written before
+the cut was run (`PASS-LINES.md`, with the results at its end). Every letter's first and last line was read in the final
+copy, every footnote candidate at the bottom of the 364 pages was looked at, and the clean copy was searched for page
+headings, every run of capital letters (to catch signatures the scan misspelled), "Translator", "Editor", "Note by",
+"E.F.N.", "Frau F", "sister", years after 1888, square brackets and every "Nietzsche" in the third person; every hit was
+read. What remains is his own words, for example his joke "certainly not before 1901" and "the Editor in Chief of the
+Journal des Debats".
+
+Three cross-checks found what the first reading missed. A footnote that ends in mid-sentence was followed to the next
+page, where it goes on (a reply of Malwida von Meysenbug's quoted by the translator; one line of it had stayed in a
+letter to Peter Gast). Every footnote number taken out was matched to a footnote on its page or the next (two footnotes
+had been missed: on Rudolf von Delbrück, and on Johann Strauss's "Gypsy Baron"). Every short paragraph that never says
+"I", "my", "you" or "we" was read, which also found a letter heading the scan had printed in mixed capitals ("To KARL
+Fuces."): the letter to Karl Fuchs of 14 December 1887 had been joined to the end of the letter to Peter Gast before it.
+
+As with the books, nobody has read all 166 letters word for word, so a short gloss by the translator that names no one
+could still be somewhere inside.

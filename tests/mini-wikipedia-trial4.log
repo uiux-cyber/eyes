@@ -1,0 +1,348 @@
+His library is open: 7,331,817 pages.
+library: ready, 7,331,817 pages in ['mini']
+
+================ list X (40 names) ================
+
+'thimble' -> mini: 'Thimble' (18 ms, 248 letters)
+    A thimble is a small pitted cup worn on the finger that protects it from being pricked or poked by a needle while sewing. The Old English word þȳmel, the ancestor of thimble, is derived from Old English þūma, the ancestor of the English word thumb.
+    words met: ['Sewing', 'Old English']
+      followed 'Sewing' -> 'Sewing' (7 ms)
+          Sewing is the craft of fastening pieces of textiles together using a sewing needle and thread. Sewing is one of the oldest of the textile arts, originating in the Paleolithic era.
+      followed 'Old English' -> 'Old English' (7 ms)
+          Old English (Englisċ or Ænglisċ), or Anglo-Saxon, is the earliest attested form of the English language, spoken in England and southern and eastern Scotland in the Early Middle Ages.
+
+'sewing machine' -> mini: 'Sewing machine' (5 ms, 231 letters)
+    A sewing machine is a machine used to sew fabric and materials together with thread. Sewing machines were invented during the first Industrial Revolution to decrease the amount of manual sewing work performed in clothing companies.
+    words met: ['Machine', 'Sew', 'Fabric', 'Thread (yarn)', 'First Industrial Revolution', 'Sewing']
+      followed 'Machine' -> 'Machine' (3 ms)
+          A machine is a thermodynamic system that uses power to apply forces and control movement to perform an action. The term is commonly applied to artificial devices, such as those employing engines or motors, but also to natural biological macromolecules, such as molecular machines.
+      followed 'Sew' -> 'Sewing' (1 ms)
+          Sewing is the craft of fastening pieces of textiles together using a sewing needle and thread. Sewing is one of the oldest of the textile arts, originating in the Paleolithic era.
+
+'safety pin' -> mini: 'Safety pin' (6 ms, 258 letters)
+    A safety pin is a variation of the regular pin which includes a simple spring mechanism and a clasp. The clasp forms a closed loop to properly fasten the pin to whatever it is applied to and covers the end of the pin to protect the user from the sharp point.
+    words met: ['Pin (device)', 'Spring (device)']
+      followed 'Pin (device)' -> 'Pin' (6 ms)
+          A pin is a device, typically pointed, used for fastening objects or fabrics together.
+      followed 'Spring (device)' -> 'Spring (device)' (6 ms)
+          A spring is a device consisting of an elastic but largely rigid material (typically metal) bent or molded into a form (especially a coil) that can return into shape after being compressed, extended or twisted.
+
+'shoelace' -> mini: 'Shoelaces' (6 ms, 282 letters)
+    Shoelaces, also called shoestrings (US English) or bootlaces (UK English), are a system commonly used to secure shoes, boots, and other footwear. They typically consist of a pair of strings or cords, one for each shoe, finished off at both ends with stiff sections, known as aglets.
+    words met: ['Shoe', 'Boot', 'Footwear', 'String (cord)', 'Aglet']
+      followed 'Shoe' -> 'Shoe' (3 ms)
+          A shoe is an item of footwear normally found in pairs intended to protect and comfort the human foot, usually made in such a way that one is designed to fit the left foot and the other the right foot.
+      followed 'Boot' -> 'Boot' (6 ms)
+          A boot is a type of footwear. Most boots mainly cover the foot and the ankle, while some also cover some part of the lower calf.
+
+'keychain' -> mini: 'Keychain' (5 ms, 262 letters)
+    A keychain, also called a key chain or keyring, is a small ring or chain of metal to which several keys or fobs can be attached. The terms keyring and keychain are often used interchangeably to mean both the individual ring, or a combined unit of a ring and fob.
+    words met: ['Key (lock)']
+      followed 'Key (lock)' -> 'Lock and key' (3 ms)
+          A lock is a mechanical or electronic fastening device that is released by a physical object (such as a key, keycard, fingerprint, RFID card, security token or coin), by supplying secret information (such as a number or letter permutation or password), by a combination thereof, or it may only be able to be opened from …
+
+'earmuffs' -> mini: 'Earmuffs' (6 ms, 276 letters)
+    Earmuffs are accessories designed to cover a person's ears either for warmth or for hearing protection. Both types of earmuff consist of a thermoplastic or metal head-band that fits over the top or back of the head, and a cushion or cup at each end to usually cover both ears.
+    words met: ['Hearing protection device', 'Plastic', 'Human head']
+      followed 'Hearing protection device' -> 'Hearing protection device' (4 ms)
+          A hearing protection device, also known as an HPD, is an ear protection device worn in or over the ears while exposed to hazardous noise and provide hearing protection to help prevent noise-induced hearing loss.
+      followed 'Plastic' -> 'Plastic' (2 ms)
+          Plastics are a wide range of synthetic or semisynthetic materials composed primarily of polymers. Their defining characteristic, plasticity, allows them to be molded, extruded, or pressed into a diverse range of solid forms.
+
+'necktie' -> mini: 'Necktie' (5 ms, 301 letters)
+    A necktie (American English) – also called a long tie or, more usually, simply a tie (Commonwealth English) – is a cloth article of formal neckwear or office attire worn for decorative or symbolic purposes, knotted at the throat, resting under a folded shirt collar, and usually draped down the chest.
+    words met: ['American English', 'Commonwealth English', 'Formal wear', 'Neckwear', 'Office attire', 'Shirt collar']
+      followed 'American English' -> 'American English' (3 ms)
+          American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States. English is the most widely spoken language in the U.S., as well as the common language used in government, education, and commerce in all 50 states, the District of …
+      followed 'Commonwealth English' -> 'English in the Commonwealth of Nations' (2 ms)
+          Commonwealth English is the set of varieties of the English language used in current and former countries of the Commonwealth. It connotes a mostly similar set of word spellings, punctuation rules and grammatical conventions.
+
+'cufflink' -> mini: 'Cufflink' (2 ms, 229 letters)
+    Cufflinks are items of jewelry that are used to secure the cuffs of dress shirts. Cufflinks can be manufactured from a variety of different materials, such as glass, stone, leather, metal, precious metal or combinations of these.
+    words met: ['Cuff', 'Dress shirt']
+      followed 'Cuff' -> 'Cuff' (2 ms)
+          A cuff is a layer of fabric at the lower edge of the sleeve of a garment (shirt, coat, jacket, etc.) at the wrist, or at the ankle end of a trouser leg. The function of turned-back cuffs is to protect the cloth of the garment from fraying and, when frayed, to allow the cuffs to be readily repaired or replaced, without …
+      followed 'Dress shirt' -> 'Dress shirt' (4 ms)
+          In American English, a dress shirt, button shirt, button-front, button-front shirt, or button-up shirt — simply shirt in British English — is a garment with a collar and a full-length opening at the front, which is fastened using buttons or shirt studs.
+
+'hairpin' -> mini: 'Hairpin' (4 ms, 200 letters)
+    A hairpin or hair pin is a long device used to hold a person's hair in place. It may be used simply to secure long hair out of the way for convenience or as part of an elaborate hairstyle or coiffure.
+    words met: ['Hairstyle']
+      followed 'Hairstyle' -> 'Hairstyle' (2 ms)
+          A hairstyle, hairdo, haircut, or coiffure refers to the styling of hair, usually on the human head but sometimes on the face or body. The fashioning of hair can be considered an aspect of personal grooming, fashion, and cosmetics, although practical, cultural, and popular considerations also influence some hairstyles.
+
+'nail clipper' -> mini: 'Nail clipper' (3 ms, 137 letters)
+    A nail clipper (also called nail clippers, a nail trimmer, a nail cutter or nipper type) is a hand tool used to trim nails and hangnails.
+    words met: ['Hand tool', 'Nail (anatomy)', 'Hangnail']
+      followed 'Hand tool' -> 'Hand tool' (1 ms)
+          A hand tool is any tool that is powered by hand rather than a motor. Categories of hand tools include wrenches, pliers, cutters, files, striking tools, struck or hammered tools, screwdrivers, vises, clamps, snips, hacksaws, drills, and knives.
+      followed 'Nail (anatomy)' -> 'Nail (anatomy)' (6 ms)
+          A nail is a protective plate characteristically found at the tip of the digits (fingers and toes) of almost all primates (except for marmosets), homologous to the claws in other tetrapod animals.
+
+'tweezers' -> mini: 'Tweezers' (4 ms, 244 letters)
+    Tweezers are small hand tools used for grasping objects too small to be easily handled with the human fingers. Tweezers are thumb-driven forceps most likely derived from tongs used to grab or hold hot objects since the dawn of recorded history.
+    words met: ['Hand tool', 'Finger', 'Forceps', 'Tongs', 'Recorded history']
+      followed 'Hand tool' -> 'Hand tool' (1 ms)
+          A hand tool is any tool that is powered by hand rather than a motor. Categories of hand tools include wrenches, pliers, cutters, files, striking tools, struck or hammered tools, screwdrivers, vises, clamps, snips, hacksaws, drills, and knives.
+      followed 'Finger' -> 'Finger' (7 ms)
+          A finger is a prominent, multi-jointed digit on the forelimbs of tetrapod vertebrate animals with prehensile extremities (i.e. hands) such as humans and other primates, and is typically covered with a keratinized nail to protect the end (i.e. fingertip).
+
+'cotton swab' -> mini: 'Cotton swab' (5 ms, 203 letters)
+    Cotton swabs (American English) or cotton buds (British English), also Q-tips (proprietary eponym, American English), are wads of cotton wrapped around a short rod made of wood, rolled paper, or plastic.
+    words met: ['American English', 'British English', 'Proprietary eponym', 'Cotton', 'Plastic']
+      followed 'American English' -> 'American English' (2 ms)
+          American English, sometimes called United States English or U.S. English, is the set of varieties of the English language native to the United States. English is the most widely spoken language in the U.S., as well as the common language used in government, education, and commerce in all 50 states, the District of …
+      followed 'British English' -> 'British English' (4 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+
+'first aid kit' -> mini: 'First aid kit' (4 ms, 224 letters)
+    A first-aid kit, or medkit and med kit, is a collection of supplies and equipment used to provide immediate medical care, known as first aid, for minor injuries and emergencies until professional treatment becomes available.
+    words met: ['Medical care', 'First aid', 'Emergencies']
+      followed 'Medical care' -> 'Health care' (6 ms)
+          Health care, or healthcare, is the improvement or maintenance of health via the prevention, diagnosis, treatment, amelioration or cure of disease, illness, injury, and other physical and mental impairments in people.
+      followed 'First aid' -> 'First aid' (4 ms)
+          First aid is the first and immediate assistance given to any person with a medical emergency, with care provided to preserve life, prevent the condition from worsening, or to promote recovery until medical services arrive.
+
+'walking stick' -> mini: 'Walking stick' (3 ms, 200 letters)
+    A walking stick (also known as a walking cane, cane, walking staff, or staff) is a device used primarily to aid walking, provide postural stability or support, or assist in maintaining a good posture.
+    words met: ['Walking', 'Good posture']
+      followed 'Walking' -> 'Walking' (2 ms)
+          Walking (also known as ambulation) is one of the main gaits of terrestrial locomotion among legged animals. Walking is typically slower than running and other gaits.
+      followed 'Good posture' -> 'Spinal posture' (4 ms)
+          Spinal posture is the position of the spine in the human body. It is debated what the optimal spinal posture is, and whether poor spinal posture causes lower back pain.
+
+'stroller' -> mini: 'Stroller' (4 ms, 258 letters)
+    A stroller, also known as a pushchair or buggy (British English), is a wheeled device used for transporting infants and young children. Strollers can have a variety of features such as cup holders, a storage basket, or the ability to carry multiple children.
+    words met: ['British English', 'Baby transport']
+      followed 'British English' -> 'British English' (2 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+      followed 'Baby transport' -> 'Baby transport' (4 ms)
+          Various methods of transporting children have been used in different cultures and times. These methods include baby carriages (prams in British English), infant car seats, portable bassinets (carrycots), strollers (pushchairs), slings, backpacks, baskets and bicycle carriers.
+
+'high chair' -> mini: 'High chair' (3 ms, 253 letters)
+    A high chair is a piece of furniture used for feeding older babies and younger toddlers. The seat is raised a fair distance from the ground, so that a person of adult height may spoon-feed the child comfortably from a standing position (hence the name).
+    words met: ['Furniture', 'Baby', 'Toddler', 'Spoon-feed']
+      followed 'Furniture' -> 'Furniture' (4 ms)
+          Furniture refers to objects intended to support various human activities, such as seating (e.g., stools, chairs, and sofas), eating (tables), storing items, working, and sleeping (e.g., beds and hammocks).
+      followed 'Baby' -> 'Infant' (5 ms)
+          In common terminology, a baby is the very young offspring of adult human beings, while infant (from Latin īnfāns 'baby, child', literally 'unspeaking') is a formal or specialised synonym.
+
+'pacifier' -> mini: 'Pacifier' (3 ms, 208 letters)
+    A pacifier is a rubber, plastic, or silicone nipple substitute given to an infant and toddler to suckle on between feedings to quiet their distress by satisfying the need to suck when they do not need to eat.
+    words met: ['Breastfeeding']
+      followed 'Breastfeeding' -> 'Breastfeeding' (5 ms)
+          Breastfeeding, also known as nursing, is the process whereby breast milk is fed to an infant or toddler. Infants may suckle directly from the breast, or milk may be extracted with a breast pump and then fed to the infant.
+
+'teddy bear' -> mini: 'Teddy bear' (5 ms, 315 letters)
+    A teddy bear, or simply a teddy, is a stuffed toy in the form of a bear. The teddy bear was named by Morris Michtom after the 26th president of the United States, Theodore Roosevelt; it was developed apparently simultaneously in the first decade of the 20th century by two toymakers: Richard Steiff in Germany and …
+    words met: ['Stuffed toy', 'Bear', 'Morris Michtom', 'Theodore Roosevelt', 'Richard Steiff']
+      followed 'Stuffed toy' -> 'Stuffed toy' (3 ms)
+          A stuffed toy is a toy with an outer fabric sewn from a textile and stuffed with flexible material. They are known by many names, such as stuffed animals, plush toys, plushies, stuffies and teddies; in Britain and Australia, they may also be called soft toys or cuddly toys.
+      followed 'Bear' -> 'Bear' (6 ms)
+          Bears are carnivoran mammals of the family Ursidae. They are classified as caniforms within the suborder Caniformia.
+
+'rocking chair' -> mini: 'Rocking chair' (2 ms, 174 letters)
+    A rocking chair or rocker is a type of chair with two curved bands (also known as rockers) attached to the bottom of the legs, connecting the legs on each side to each other.
+    words met: ['Chair']
+      followed 'Chair' -> 'Chair' (3 ms)
+          A chair is a type of seat, typically designed for one person and consisting of one or more legs, a flat or slightly angled seat, and a back-rest. It may be made of wood, metal, or synthetic materials, and may be padded or upholstered in various colors and fabrics.
+
+'footstool' -> mini: 'Footstool' (5 ms, 245 letters)
+    A footstool (foot stool, footrest, foot rest) is a piece of furniture or a support used to elevate the feet. There are two main types of footstool, which can be loosely categorized into those designed for comfort and those designed for function.
+    words met: ['Furniture', 'Support (structure)', 'Foot', 'Comfort']
+      followed 'Furniture' -> 'Furniture' (2 ms)
+          Furniture refers to objects intended to support various human activities, such as seating (e.g., stools, chairs, and sofas), eating (tables), storing items, working, and sleeping (e.g., beds and hammocks).
+      followed 'Support (structure)' -> 'Structural support' (7 ms)
+          A structural support is a part of a building or structure that provides the necessary stiffness and strength in order to resist the internal forces (vertical forces of gravity and lateral forces due to wind and earthquakes) and guide them safely to the ground.
+
+'coat rack' -> mini: 'Hatstand' (6 ms, 162 letters)
+    A hatstand (UK), hatrack (US), coat rack, coat stand, hat tree, hall tree, or portmanteau is a device used to store hats and often coats on, and umbrellas within.
+    words met: ['Hat', 'Coat', 'Umbrella']
+      followed 'Hat' -> 'Hat' (3 ms)
+          A hat is a head covering which is worn for various reasons, including protection against weather conditions, ceremonial reasons such as university graduation, religious reasons, comedy, safety, or as a fashion accessory.
+      followed 'Coat' -> 'Coat' (3 ms)
+          A coat is an outer garment for the upper body, worn by any gender for warmth or fashion. Coats typically have long sleeves and are open down the front, and closing by means of buttons, zippers, hook-and-loop fasteners (AKA velcro), toggles, a belt, or a combination of some of these.
+
+'laundry basket' -> mini: 'Laundry basket' (3 ms, 162 letters)
+    A laundry basket (also known as a hamper) is a basket used for storing clean or dirty clothes, for storage before washing and drying, or for transporting clothes.
+    words met: ['Hamper', 'Basket', 'Clothes', 'Storage room', 'Clothes washing', 'Drying']
+      followed 'Hamper' -> 'Hamper' (3 ms)
+          A hamper refers to one of several related basket-like items. In primarily British usage, it refers to a wicker basket, usually large, that is used for the transport of items, often food.
+      followed 'Basket' -> 'Basket' (4 ms)
+          A basket is a container that is traditionally constructed from stiff fibers, and can be made from a range of materials, including wood splints, runners, and cane.
+
+'clothespin' -> mini: 'Clothespin' (2 ms, 202 letters)
+    A clothespin (US English) or clothes peg (UK English), also spelled "clothes pin" is a fastener used to hang up clothes for drying, usually on a clothes line. Clothespins come in many different designs.
+    words met: ['Fastener', 'Clothes', 'Clothes line']
+      followed 'Fastener' -> 'Fastener' (6 ms)
+          A fastener (US English) or fastening (UK English) is a hardware device that mechanically joins or affixes two or more objects together. In general, fasteners are used to create non-permanent joints; that is, joints that can be removed or dismantled without damaging the joining components.
+      followed 'Clothes' -> 'Clothing' (3 ms)
+          Clothing (also known as clothes, garments, dress, apparel, or attire) consists of items worn on the body. Clothing is typically made from textiles but may also be made from animal skins, furs, and other natural materials and synthetic fibres.
+
+'dustpan' -> mini: 'Dustpan' (3 ms, 226 letters)
+    A dustpan, the small version of which is also known as a "hearth brush and shovel” (from its use of cleaning the fireplace hearth), is a cleaning utensil. The dustpan is commonly used in combination with a broom or long brush.
+    words met: ['Tool', 'Broom', 'Brush']
+      followed 'Tool' -> 'Tool' (2 ms)
+          A tool is an object that can extend an individual's ability to modify features of the surrounding environment or help them accomplish a particular task, and proto-typically refers to solid hand-operated non-biological objects with a single broad purpose that lack multiple functions, unlike machines or computers.
+      followed 'Broom' -> 'Broom' (3 ms)
+          A broom, also known as a broomstick, is a cleaning tool, consisting of usually stiff fibers (often made of materials such as plastic, glued hair, or corn husks) attached to, and roughly parallel to, a cylindrical handle, the broomstick.
+
+'feather duster' -> mini: 'Feather duster' (3 ms, 192 letters)
+    A feather duster is a cleaning tool that is typically made from a wooden dowel handle onto which feathers are wound with a wire. The feathers are most often 14 to 32 inches (36 to 81 cm) long.
+    words met: ['Feather']
+      followed 'Feather' -> 'Feather' (3 ms)
+          Feathers are epidermal growths that form a distinctive outer covering, or plumage, on both avian (bird) and some non-avian dinosaurs and other archosaurs. They are the most complex integumentary structures found in vertebrates and an example of a complex evolutionary novelty.
+
+'plunger' -> mini: 'Plunger' (5 ms, 165 letters)
+    A plunger is a tool driven by or against fluid pressure. In plumbing, the term plunger commonly refers to handheld tools used to clear blockages in drains and pipes.
+    words met: ['Plumbing']
+      followed 'Plumbing' -> 'Plumbing' (5 ms)
+          Plumbing is any system that conveys fluids for a wide range of applications. Plumbing uses pipes, valves, plumbing fixtures, tanks, and other apparatuses to convey fluids.
+
+'tablecloth' -> mini: 'Tablecloth' (5 ms, 149 letters)
+    A tablecloth is a cloth used to cover a table. Some are mainly ornamental coverings, which may also help protect the table from scratches and stains.
+    words met: ['Textile', 'Table (furniture)']
+      followed 'Textile' -> 'Textile' (4 ms)
+          A textile is any of various fibre-based materials, including fibres, yarns, filaments, threads, and different types of fabric. Originally, textiles were woven; however, weaving is not the only manufacturing method, and many other methods were later developed to form textile structures based on their intended use.
+      followed 'Table (furniture)' -> 'Table (furniture)' (2 ms)
+          A table is a piece of furniture with a raised flat top and is supported most commonly by 1 to 4 legs (although some can have more). It is used as a surface for working, eating or placing things.
+
+'placemat' -> mini: 'Placemat' (6 ms, 270 letters)
+    A placemat or table mat is a covering or pad designating an individual place setting, unlike the larger tablecloth that covers the entire surface. Placemats are made from many different materials, depending on their purpose: to protect, decorate, entertain or advertise.
+    words met: ['Place setting']
+      followed 'Place setting' -> 'Table setting' (6 ms)
+          Table setting (laying a table) or place setting refers to the way to set a table with tableware—such as eating utensils and for serving and eating. The arrangement for a single diner is called a place setting.
+
+'trivet' -> mini: 'Trivet' (3 ms, 272 letters)
+    A trivet is an object placed between a serving dish, bowl, pot, or pan and a dining table, usually to protect the table from heat damage. The word trivet refers to three feet, but the term is sometimes used in British English to refer to trivets with four feet or no feet.
+    words met: ['Bowl (vessel)', 'Table (furniture)', 'Heat']
+      followed 'Bowl (vessel)' -> 'Bowl' (2 ms)
+          A bowl is a typically round dish or container generally used for preparing, serving, storing, or consuming food. The interior of a bowl is characteristically shaped like a spherical cap, with the edges and the bottom, forming a seamless curve.
+      followed 'Table (furniture)' -> 'Table (furniture)' (2 ms)
+          A table is a piece of furniture with a raised flat top and is supported most commonly by 1 to 4 legs (although some can have more). It is used as a surface for working, eating or placing things.
+
+'ice cube tray' -> nothing kept: none (0 ms)
+
+'measuring cup' -> mini: 'Measuring cup' (2 ms, 209 letters)
+    A measuring cup is a kitchen utensil used primarily to measure the volume of liquid or bulk solid cooking ingredients such as flour and sugar, especially for volumes from about 50 mL (approx. 2 fl oz) upwards.
+    words met: ['List of food preparation utensils', 'Volume', 'Cooking', 'Millilitre', 'Fluid ounce']
+      followed 'List of food preparation utensils' -> nothing new: none (0 ms)
+      followed 'Volume' -> 'Volume' (5 ms)
+          Volume is a measure of regions in three-dimensional space. It is often quantified numerically using SI derived units (such as the cubic metre and litre) or by various imperial or US customary units (such as the gallon, quart, cubic inch).
+      followed 'Cooking' -> 'Cooking' (3 ms)
+          Cooking, also known as cookery, is the art, science and craft of using heat to make food more palatable, digestible, nutritious, or safe. Cooking techniques and ingredients vary widely, from grilling food over an open fire, to using electric stoves, to baking in various types of ovens, to boiling and blanching in …
+
+'kitchen scale' -> mini: 'Weighing scale' (4 ms, 163 letters)
+    A scale or balance is a device used to measure weight or mass. These are also known as mass scales, weight scales, mass balances, massometers, and weight balances.
+    words met: ['Weight', 'Mass']
+      followed 'Weight' -> 'Weight' (5 ms)
+          In science and engineering, the weight of an object is a quantity associated with the gravitational force exerted on the object by other objects in its environment, although there is some variation and debate as to the exact definition.
+      followed 'Mass' -> 'Mass' (5 ms)
+          Mass is an intrinsic physical quantity of a body which in modern physics is generally defined as the strength of an object's gravitational attraction to other bodies.
+
+'garlic press' -> mini: 'Garlic press' (6 ms, 184 letters)
+    A garlic press, also known as a garlic crusher, is a kitchen utensil to crush garlic cloves efficiently by forcing them through a grid of small holes, usually with some type of piston.
+    words met: ['Kitchen utensil', 'Garlic', 'Piston']
+      followed 'Kitchen utensil' -> 'Kitchen utensil' (2 ms)
+          A kitchen utensil is a small hand-held tool used for food preparation. Common kitchen tasks include cutting food items to size, heating food on an open fire or on a stove, baking, grinding, mixing, blending, and measuring; different utensils are made for each task.
+      followed 'Garlic' -> 'Garlic' (7 ms)
+          Garlic (Allium sativum) is a species of bulbous flowering plants in the genus Allium. Its close relatives include the onion, shallot, leek, chives, Welsh onion, and Chinese onion.
+
+'peeler' -> mini: 'Peeler' (4 ms, 319 letters)
+    A peeler (vegetable scraper) is a kitchen tool, a distinct type of kitchen knife, consisting of a metal blade with a slot with a sharp edge attached to a handle, used to remove the outer layer (the "skin" or "peel") of some vegetables such as potatoes, broccoli stalks, and carrots, and fruits such as apples and pears.
+    words met: ['List of food preparation utensils', 'Vegetable', 'Potato', 'Broccoli', 'Carrot', 'Fruit']
+      followed 'List of food preparation utensils' -> nothing new: none (1 ms)
+      followed 'Vegetable' -> 'Vegetable' (4 ms)
+          Vegetables are edible parts of plants that are consumed by humans or other animals as food. This original meaning is still commonly used, and is applied to plants collectively to refer to all edible plant matter, including flowers, fruits, stems, leaves, roots, and seeds.
+      followed 'Potato' -> 'Potato' (4 ms)
+          The potato is a starchy tuberous vegetable native to the Americas that is consumed as a staple food in many parts of the world. Potatoes are underground stem tubers of the plant Solanum tuberosum, a perennial in the nightshade family Solanaceae.
+
+'pressure cooker' -> mini: 'Pressure cooker' (3 ms, 167 letters)
+    A pressure cooker is a sealed vessel used for cooking food with the use of high pressure steam and water or a water-based liquid, in a process called pressure cooking.
+    words met: ['High pressure', 'Steam', 'Pressure']
+      followed 'High pressure' -> 'High pressure' (5 ms)
+          In science and engineering, the study of high pressure examines its effects on materials and the design and construction of devices, such as a diamond anvil cell, which can create high pressure.
+      followed 'Steam' -> 'Steam' (4 ms)
+          Steam is water vapor, often mixed with air and/or an aerosol of liquid water droplets. This may occur by evaporation or by boiling, where heat is applied until water reaches the enthalpy of vaporization.
+
+'waffle iron' -> mini: 'Waffle iron' (4 ms, 208 letters)
+    A waffle iron or waffle maker is a kitchen utensil used to cook waffles between two hinged metal plates. Both plates have gridded indentations to shape the waffle from the batter or dough placed between them.
+    words met: ['Kitchen utensil', 'Waffle', 'Batter (cooking)']
+      followed 'Kitchen utensil' -> 'Kitchen utensil' (2 ms)
+          A kitchen utensil is a small hand-held tool used for food preparation. Common kitchen tasks include cutting food items to size, heating food on an open fire or on a stove, baking, grinding, mixing, blending, and measuring; different utensils are made for each task.
+      followed 'Waffle' -> 'Waffle' (4 ms)
+          A waffle is a dish made from usually leavened batter or dough that is cooked between two plates that are patterned to give a characteristic size, shape, and surface impression.
+
+'coffee grinder' -> nothing kept: none (0 ms)
+
+'the mailbox' -> mini: 'Letter box' (4 ms, 314 letters)
+    A letter box, letterbox, letter plate, letter hole, mail slot or mailbox is a receptacle for receiving incoming mail at a private residence or business. For outgoing mail, post boxes are often used for depositing the mail for collection, although some letter boxes are also capable of holding outgoing mail for a …
+    words met: ['Mail', 'Post box']
+      followed 'Mail' -> 'Mail' (3 ms)
+          The mail, or post, is a system for physically transporting postcards, letters, and parcels. A postal service can be private or public, though many governments place restrictions on private systems.
+      followed 'Post box' -> 'Post box' (4 ms)
+          A post box (British English; also written postbox; also known as pillar box), also known as a collection box, mailbox, letter box or drop box (American English), is a physical box into which members of the public can deposit outgoing mail intended for collection by the agents of a country's postal service.
+
+'my bathrobe' -> mini: 'Bathrobe' (3 ms, 209 letters)
+    A bathrobe is a loose-fitting outer garment (a robe) worn by people, often after washing the body or around a pool. A bathrobe is considered to be very informal clothing, and is not worn with everyday clothes.
+    words met: ['Clothing', 'Robe']
+      followed 'Clothing' -> 'Clothing' (3 ms)
+          Clothing (also known as clothes, garments, dress, apparel, or attire) consists of items worn on the body. Clothing is typically made from textiles but may also be made from animal skins, furs, and other natural materials and synthetic fibres.
+      followed 'Robe' -> 'Robe' (3 ms)
+          A robe is a loose-fitting outer garment. Unlike garments described as capes or cloaks, robes usually have sleeves.
+
+"ali's skateboard" -> mini: 'Skateboard' (2 ms, 225 letters)
+    A skateboard is a type of sports equipment used for skateboarding. It is usually made of a specially designed 7–8-ply maple plywood deck and has polyurethane wheels attached to the underside by a pair of skateboarding trucks.
+    words met: ['Sports equipment', 'Skateboarding', 'Maple', 'Plywood', 'Polyurethane']
+      followed 'Sports equipment' -> 'Sports equipment' (3 ms)
+          Sports equipment, also called sporting goods, are the tools, materials, apparel, and gear that vary in shape, size, and usage in a particular sport. It includes balls, nets, rackets, protective gears like helmets, goggles, etc. Since the performer must use sports equipment, it can also serve for protection.
+      followed 'Skateboarding' -> 'Skateboarding' (4 ms)
+          Skateboarding is an action sport that involves riding and performing tricks using a skateboard, as well as a recreational activity, an art form, an entertainment industry job, and a method of transportation.
+
+list X: text kept for 38 of 40; with words to follow: 38 of 38; nothing kept: {'none': 2}; slowest lookup: 18 ms
+
+================ list Q (20 names) ================
+
+'Karl Joël' -> nothing kept: person (0 ms)
+
+'Heinrich Romundt' -> nothing kept: none (0 ms)
+
+'Ernst Wilhelm Fritzsch' -> nothing kept: none (0 ms)
+
+'Paul Julius Möbius' -> nothing kept: person (0 ms)
+
+'Alois Riehl' -> nothing kept: person (0 ms)
+
+'Max Heinze' -> nothing kept: none (1 ms)
+
+'Friedrich Zarncke' -> nothing kept: none (0 ms)
+
+'Georg Curtius' -> nothing kept: person (0 ms)
+
+'Otto Ribbeck' -> nothing kept: person (0 ms)
+
+'Eduard Hanslick' -> nothing kept: person (0 ms)
+
+'Ola Hansson' -> nothing kept: person (0 ms)
+
+'Laura Marholm' -> nothing kept: person (0 ms)
+
+'Johannes Volkelt' -> nothing kept: person (0 ms)
+
+'Ludwig Rütimeyer' -> nothing kept: person (0 ms)
+
+'Julius Bahnsen' -> nothing kept: person (0 ms)
+
+'Philipp Mainländer' -> nothing kept: person (1 ms)
+
+'Rudolf Haym' -> nothing kept: person (0 ms)
+
+'Eduard Zeller' -> nothing kept: person (0 ms)
+
+'Raoul Richter' -> nothing kept: none (0 ms)
+
+'Albert Brenner' -> nothing kept: person (0 ms)
+
+list Q: text kept for 0 of 20; with words to follow: 0 of 0; nothing kept: {'person': 15, 'none': 5}; slowest lookup: 1 ms
+
+words followed that gave a new page: 69

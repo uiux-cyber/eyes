@@ -1,0 +1,345 @@
+His library is open: 7,331,817 pages.
+library: ready, 7,331,817 pages in ['mini']
+
+================ list X (40 names) ================
+
+'wrench' -> mini: 'Wrench' (12 ms, 186 letters)
+    A wrench or spanner is a tool used to provide grip and mechanical advantage in applying torque to turn objects—usually rotary fasteners, such as nuts and bolts—or keep them from turning.
+    words met: ['Tool', 'Mechanical advantage', 'Torque', 'Fastener', 'Nut (hardware)', 'Screw']
+      followed 'Tool' -> 'Tool' (3 ms)
+          A tool is an object that can extend an individual's ability to modify features of the surrounding environment or help them accomplish a particular task, and proto-typically refers to solid hand-operated non-biological objects with a single broad purpose that lack multiple functions, unlike machines or computers.
+      followed 'Mechanical advantage' -> 'Mechanical advantage' (3 ms)
+          Mechanical advantage is a measure of the force amplification achieved by using a tool, mechanical device or machine system. The device trades off input forces against movement to obtain a desired amplification in the output force.
+
+'pliers' -> mini: 'Pliers' (5 ms, 215 letters)
+    Pliers are a hand tool used to hold objects firmly, possibly developed from tongs used to handle hot metal in Bronze Age Europe. They are also useful for bending and physically compressing a wide range of materials.
+    words met: ['Hand tool', 'Tongs', 'Bronze Age', 'Bending', 'Compression (physical)', 'Metal']
+      followed 'Hand tool' -> 'Hand tool' (3 ms)
+          A hand tool is any tool that is powered by hand rather than a motor. Categories of hand tools include wrenches, pliers, cutters, files, striking tools, struck or hammered tools, screwdrivers, vises, clamps, snips, hacksaws, drills, and knives.
+      followed 'Tongs' -> 'Tongs' (8 ms)
+          Tongs are a type of tool used to grip and lift objects, often too hot to hold, instead of holding them with the hands. There are many forms of tongs adapted to their specific use.
+
+'electric drill' -> nothing kept: none (1 ms)
+
+'toolbox' -> mini: 'Toolbox' (3 ms, 200 letters)
+    A toolbox (also called toolkit, tool chest or workbox) is a box to organize, carry, and protect the owner's tools. They could be used for trade, a hobby or DIY, and their contents vary with the craft.
+    words met: ['Do it yourself']
+      followed 'Do it yourself' -> 'Do it yourself' (13 ms)
+          "Do it yourself" ("DIY") is the practice of undertaking the construction, modification, or repair of objects or spaces independently, without the assistance of qualified professionals or certified experts.
+
+'paintbrush' -> mini: 'Paintbrush' (11 ms, 129 letters)
+    A paintbrush is a brush used to apply paint or ink. A paintbrush is usually made by clamping bristles to a handle with a ferrule.
+    words met: ['Brush', 'Paint', 'Ink', 'Bristles', 'Ferrule']
+      followed 'Brush' -> 'Brush' (4 ms)
+          A brush is a common tool with bristles, wire, or other filaments. It generally comprises a handle or block to which filaments are affixed in either a parallel or perpendicular orientation, depending on the way the brush is to be gripped during use.
+      followed 'Paint' -> 'Paint' (4 ms)
+          Paint is a material or mixture of colored liquid that, when applied to a solid material and allowed to dry, adds a film-like layer. As art, this is used to create an image or images known as a painting.
+
+'wheelbarrow' -> mini: 'Wheelbarrow' (8 ms, 173 letters)
+    A wheelbarrow is a small hand-propelled load-bearing vehicle, usually with just one wheel, designed to be pushed and guided by a single person using two handles at the rear.
+    words met: ['Wheel']
+      followed 'Wheel' -> 'Wheel' (5 ms)
+          A wheel is a rotating component (typically circular in shape) intended to turn on an axle bearing. The wheel is one of the key components of the wheel and axle, which is one of the six simple machines.
+
+'garden hose' -> mini: 'Garden hose' (4 ms, 274 letters)
+    A garden hose, hosepipe, or simply hose is a flexible tube used to convey water. There are a number of common attachments available for the end of the hose, such as sprayers and sprinklers (which are used to concentrate water at one point or to spread it over a large area).
+    words met: ['Hose (tubing)', 'Water', 'Sprayer', 'Irrigation sprinkler']
+      followed 'Hose (tubing)' -> 'Hose' (11 ms)
+          A hose, also called a hose-pipe, is a flexible hollow tube or pipe designed to carry fluids from one location to another, often from a faucet or hydrant.
+      followed 'Water' -> 'Water' (15 ms)
+          Water is an inorganic compound with the chemical formula H2O. It is a transparent, tasteless, odorless, and nearly colorless chemical substance.
+
+'lawn mower' -> mini: 'Lawn mower' (13 ms, 194 letters)
+    A lawn mower (also known as a grass cutter or simply mower, also often spelled lawnmower) is a device utilizing one or more revolving blades (or a reel) to cut a grass surface to an even height.
+    words met: ['Mower', 'Lawn']
+      followed 'Mower' -> 'Mower' (4 ms)
+          A mower is a person or machine that cuts (mows) grass or other plants that grow on the ground. Usually mowing is distinguished from reaping, which uses similar implements, but is the traditional term for harvesting grain crops, e.g. with reapers and combines.
+      followed 'Lawn' -> 'Lawn' (6 ms)
+          A lawn is an area of soil-covered land planted with grasses and other durable plants such as clover which is maintained at a short height with a lawn mower (or sometimes grazing animals) and used for aesthetic and recreational purposes.
+
+'rake' -> nothing kept: many (7 ms)
+
+'shovel' -> mini: 'Shovel' (9 ms, 209 letters)
+    A shovel is a tool used for digging, lifting, and moving bulk materials, such as soil, coal, gravel, snow, sand, or ore. Most shovels are hand tools consisting of a broad blade fixed to a medium-length handle.
+    words met: ['Tool', 'Soil', 'Coal', 'Gravel', 'Snow', 'Sand']
+      followed 'Tool' -> 'Tool' (6 ms)
+          A tool is an object that can extend an individual's ability to modify features of the surrounding environment or help them accomplish a particular task, and proto-typically refers to solid hand-operated non-biological objects with a single broad purpose that lack multiple functions, unlike machines or computers.
+      followed 'Soil' -> 'Soil' (8 ms)
+          Soil, also commonly referred to as earth, is a mixture of organic matter, minerals, gases, water, and organisms that together support the life of plants and soil organisms.
+
+'bird feeder' -> mini: 'Bird feeder' (9 ms, 270 letters)
+    A birdfeeder, bird table, or tray feeder is a device placed outdoors to supply bird food to birds (bird feeding). The success of a bird feeder in attracting birds depends upon its placement and the kinds of foods offered, as different species have different preferences.
+    words met: ['Bird food', 'Bird', 'Bird feeding']
+      followed 'Bird food' -> 'Bird food' (12 ms)
+          Bird food or bird seed is food intended for consumption by wild, commercial, or pet birds. It is typically composed of seeds, nuts, dry fruits, flour, and may be enriched with vitamins and proteins.
+      followed 'Bird' -> 'Bird' (11 ms)
+          Birds are a group of warm-blooded vertebrate animals constituting the class Aves, characterised by feathers, toothless beaked jaws, the laying of hard-shelled eggs, a high metabolic rate, a four-chambered heart, and a strong yet lightweight skeleton.
+
+'doorknob' -> mini: 'Door handle' (6 ms, 232 letters)
+    A door handle or doorknob is a handle used to open or close a door. Door handles can be found on all types of doors including: exterior doors of residential and commercial buildings, internal doors, cupboard doors and vehicle doors.
+    words met: ['Handle', 'Door', 'Residential building', 'Commercial buildings']
+      followed 'Handle' -> 'Handle' (5 ms)
+          A handle is a part of, or an attachment to, an object that allows it to be grasped and manipulated by hand. The design of each type of handle involves substantial ergonomic issues, even where these are dealt with intuitively or by following tradition.
+      followed 'Door' -> 'Door' (7 ms)
+          A door is a hinged or otherwise movable barrier that allows ingress (entry) into and egress (exit) from an enclosure. The created opening in the wall is a doorway or portal.
+
+'chandelier' -> mini: 'Chandelier' (10 ms, 319 letters)
+    A chandelier is an ornamental lighting device, typically with spreading branched supports for multiple lights, designed to be hung from the ceiling. Chandeliers are often ornate, and they were originally designed to hold candles, but now incandescent light bulbs as well as fluorescent lamps and LEDs are commonly used.
+    words met: ['Candle', 'Incandescent light bulb', 'Fluorescent lamps', 'Light-emitting diode']
+      followed 'Candle' -> 'Candle' (6 ms)
+          A candle is an ignitable wick embedded in wax, or another flammable solid substance such as tallow, that provides light, and in some cases, a fragrance. A candle can also provide heat or a method of keeping time.
+      followed 'Incandescent light bulb' -> 'Incandescent light bulb' (6 ms)
+          An incandescent light bulb, also known as an incandescent lamp or incandescent light globe, is an electric light that produces illumination by Joule heating a filament until it glows.
+
+'lampshade' -> mini: 'Lampshade' (5 ms, 249 letters)
+    A lampshade is a fixture that envelops the light bulb to redirect the light it emits. The shade is often affixed onto a light fixture to reduce the intensity of the light, shield the bulb from a harsh environment, or for décor by altering the color.
+    words met: ['Electric light', 'Décor', 'Color']
+      followed 'Electric light' -> 'Electric light' (6 ms)
+          An electric light, lamp, or light bulb is an electrical device that produces light from electricity. It is the most common form of artificial lighting.
+      followed 'Décor' -> 'Interior design' (13 ms)
+          Interior design is the art and science of enhancing the interior of a building to achieve a healthier and more aesthetically pleasing environment for the people using the space.
+
+'fireplace' -> mini: 'Fireplace' (10 ms, 189 letters)
+    A fireplace or hearth is a structure made of brick, stone or metal designed to contain a fire. Fireplaces are used to heat a room or dwelling and also for the relaxing ambiance they create.
+    words met: ['Brick', 'Rock (geology)', 'Metal', 'Fire', 'Dwelling']
+      followed 'Brick' -> 'Brick' (10 ms)
+          A brick is a type of building material used to build walls, pavements, and other elements in masonry construction. Properly, the term brick denotes a unit primarily composed of clay, but it is now also used informally to denote building units made of other materials or other chemically cured construction blocks.
+      followed 'Rock (geology)' -> 'Rock (geology)' (8 ms)
+          In geology, a rock (also called a stone) is any naturally occurring solid mass or aggregate of minerals or mineraloid matter. It is categorized by the minerals included, its chemical composition, and the way in which it is formed.
+
+'radiator' -> mini: 'Radiator' (7 ms, 220 letters)
+    A radiator is a heat exchanger used to transfer thermal energy from one medium to another for the purpose of cooling and heating. The majority of radiators are constructed to function in cars, buildings, and electronics.
+    words met: ['Heat exchanger', 'Thermal energy', 'Car', 'Building', 'Electronics']
+      followed 'Heat exchanger' -> 'Heat exchanger' (9 ms)
+          A heat exchanger is a system used to transfer heat between a source and a working fluid. Heat exchangers are used in both cooling and heating processes.
+      followed 'Thermal energy' -> 'Thermal energy' (6 ms)
+          The term "thermal energy" is often used ambiguously in physics and engineering.
+
+'dehumidifier' -> mini: 'Dehumidifier' (6 ms, 262 letters)
+    A dehumidifier is an air conditioning device which reduces and maintains the level of humidity in the air. This is done usually for health or thermal comfort reasons or to eliminate musty odor and to prevent the growth of mildew by extracting water from the air.
+    words met: ['Air conditioning', 'Humidity', 'Thermal comfort', 'Odor', 'Mildew']
+      followed 'Air conditioning' -> 'Air conditioning' (7 ms)
+          Air conditioning, often abbreviated as A/C (US) or air con (UK), is the process of removing heat from an enclosed space to achieve a more comfortable interior temperature and, in some cases, controlling the humidity of internal air.
+      followed 'Humidity' -> 'Humidity' (7 ms)
+          Humidity is the concentration of water vapor present in the air. Water vapor, the gaseous state of water, is generally invisible to the naked eye.
+
+'space heater' -> mini: 'Space heater' (10 ms, 183 letters)
+    A space heater is an appliance used to heat a single small- to medium-sized area. This type of heater can be contrasted with central heating, which distributes heat to multiple areas.
+    words met: ['Home appliance', 'Central heating']
+      followed 'Home appliance' -> 'Home appliance' (6 ms)
+          A home appliance, also referred to as a domestic appliance, an electric appliance or a household appliance, is a machine which assists in household functions such as cooking, cleaning and food preservation.
+      followed 'Central heating' -> 'Central heating' (11 ms)
+          A central heating system provides warmth to a number of spaces within a building from one main source of heat.
+
+'bookend' -> mini: 'Bookend' (10 ms, 266 letters)
+    A bookend is an object tall, sturdy, and heavy enough that is placed at either end of a row of upright books to support or buttress them. Heavy bookends—made of wood, bronze, marble, and even large geodes—have been used in libraries, stores, and homes for centuries.
+    words met: ['Book', 'Buttress', 'Wood', 'Bronze', 'Marble', 'Geode']
+      followed 'Book' -> 'Book' (11 ms)
+          A book is a written work of substantial length created by one or more authors, these writings are typically printed on many sheets of paper as pages bound together into a bookblock, this bookblock is glued to the middle of a foldable cover that protects the pages.
+      followed 'Buttress' -> 'Buttress' (13 ms)
+          A buttress is an architectural structure built against or projecting from a wall which serves to support or reinforce the wall. Buttresses are fairly common on more ancient (typically Gothic) buildings, as a means of providing support to act against the lateral (sideways) forces arising out of inadequately braced roof …
+
+'pencil case' -> mini: 'Pencil case' (12 ms, 196 letters)
+    A pencil case or pencil box is a container used to store pencils. A pencil case can also contain a variety of other stationery such as sharpeners, pens, glue sticks, erasers, scissors, and rulers.
+    words met: ['Pencil', 'Stationery', 'Pencil sharpener', 'Pen', 'Glue stick', 'Eraser']
+      followed 'Pencil' -> 'Pencil' (6 ms)
+          A pencil is a writing or drawing implement with a solid pigment core in a protective casing that reduces the risk of core breakage and keeps it from marking the user's hand.
+      followed 'Stationery' -> 'Stationery' (3 ms)
+          Stationery refers to sheets, pads, envelopes, rolls, reels, and books for writing on, including cut paper, continuous form paper. Stationery usually specifies materials to be written on by hand (e.g., letter paper) or by equipment such as computer printers.
+
+'adhesive tape' -> mini: 'Adhesive tape' (8 ms, 124 letters)
+    Adhesive tape is one of many varieties of backing materials coated with an adhesive. Several types of adhesives can be used.
+    words met: ['Adhesive']
+      followed 'Adhesive' -> 'Adhesive' (5 ms)
+          Adhesive, also known as glue, cement, mucilage, or paste, is any non-metallic substance applied to one or both surfaces of two separate items that binds them together and resists their separation.
+
+'glue stick' -> mini: 'Glue stick' (6 ms, 221 letters)
+    Glue sticks are solid and hard adhesives in twist or push-up tubes often used for arts and crafts. Users can apply glue by holding the open tube to keep their fingers clean and rubbing the exposed stick against a surface.
+    words met: ['Adhesive']
+      followed 'Adhesive' -> 'Adhesive' (3 ms)
+          Adhesive, also known as glue, cement, mucilage, or paste, is any non-metallic substance applied to one or both surfaces of two separate items that binds them together and resists their separation.
+
+'crayon' -> mini: 'Crayon' (6 ms, 272 letters)
+    A crayon (pronounced CRAY-onn) (or wax pastel) is a stick of pigmented wax used for writing or drawing. Wax crayons differ from pastels, in which the pigment is mixed with a dry binder such as gum arabic, and from oil pastels, where the binder is a mixture of wax and oil.
+    words met: ['Pigment', 'Wax', 'Pastel', 'Binder (material)', 'Gum arabic', 'Oil pastel']
+      followed 'Pigment' -> 'Pigment' (7 ms)
+          A pigment is a chemical compound that gives a substance or organism color, or is used by humans to add or alter color or change visual appearance. Pigments are nearly or completely insoluble and chemically unreactive in water or another medium; in contrast, dyes are colored substances which are soluble or go into …
+      followed 'Wax' -> 'Wax' (4 ms)
+          Waxes are a diverse class of organic compounds that are lipophilic solids that are malleable near ambient temperatures. They include higher alkanes and lipids, typically with melting points above about 40 °C (104 °F), melting to give low viscosity liquids.
+
+'easel' -> mini: 'Easel' (11 ms, 320 letters)
+    An easel is an upright support used for displaying or fixing something resting upon it, at an angle of about 20° to the vertical. In particular, painters traditionally use an easel to support a painting while they work on it, normally standing up; easels are also sometimes used to display finished paintings and prints.
+    words met: ['Painters']
+      followed 'Painters' -> 'Painting' (6 ms)
+          Painting is a visual art, characterized by the practice of applying paint, pigment, color, or other medium to a solid surface. The medium is commonly applied to the base with a brush.
+
+'index card' -> mini: 'Index card' (10 ms, 219 letters)
+    An index card, called a record card in British English and a system card in Australian English, consists of card stock (heavy paper) cut to a standard size, used for recording and storing small amounts of discrete data.
+    words met: ['British English', 'Australian English', 'Card stock', 'Paper', 'Index (publishing)']
+      followed 'British English' -> 'British English' (7 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+      followed 'Australian English' -> 'Australian English' (17 ms)
+          Australian English is the set of varieties of the English language native to Australia. It is the country's common language and de facto national language.
+
+'lanyard' -> mini: 'Lanyard' (10 ms, 315 letters)
+    A lanyard is a length of cord, webbing, or strap used for attachment, carrying, restraint, retrieval, activation, or deactivation. Lanyards range from light-duty straps worn around the neck, shoulder, wrist, or belt for carrying items such as keys, identification cards or badges, and small electronic devices, to …
+    words met: ['Rope', 'Webbing', 'Strap', 'Belt (clothing)', 'Key (lock)']
+      followed 'Rope' -> 'Rope' (3 ms)
+          A rope is a group of yarns, plies, fibres, or strands that are twisted or braided together into a larger and stronger form. Ropes have high tensile strength and can be used for dragging and lifting.
+      followed 'Webbing' -> 'Webbing' (6 ms)
+          Webbing is a strong fabric woven as a flat strip or tube of varying width and fibres, often used in place of rope. It is a versatile component used in climbing, slacklining, furniture manufacturing, automobile safety, auto racing, towing, parachuting, military apparel, load securing, and many other fields.
+
+'smartwatch' -> mini: 'Smartwatch' (10 ms, 235 letters)
+    A smartwatch is a wearable computer that resembles a wristwatch. Most modern smartwatches are operated via a touchscreen, and rely on mobile apps that run on a connected device (such as a smartphone) in order to provide core functions.
+    words met: ['Wearable computer', 'Wristwatch', 'Touchscreen', 'Mobile apps', 'Smartphone']
+      followed 'Wearable computer' -> 'Wearable computer' (8 ms)
+          A wearable computer, also known as a body-borne computer or wearable, is a computing device worn on the body. The definition of 'wearable computer' may be narrow or broad, extending to smartphones or even ordinary wristwatches.
+      followed 'Wristwatch' -> nothing new: none (0 ms)
+      followed 'Touchscreen' -> 'Touchscreen' (11 ms)
+          A touchscreen (or touch screen) is a type of display that can detect touch input from a user to do a specific task. It consists of both an input device (a touch panel) and an output device (a visual display).
+
+'e-reader' -> mini: 'E-reader' (5 ms, 166 letters)
+    An e-reader, also called an e reader or e device, is a mobile electronic device that is designed primarily for the purpose of reading digital e-books and periodicals.
+    words met: ['Mobile computing', 'E-book', 'Periodical literature']
+      followed 'Mobile computing' -> 'Mobile computing' (8 ms)
+          Mobile computing is human–computer interaction in which a computer is expected to be transported during normal usage and allow for transmission of data, which can include voice and video transmissions.
+      followed 'E-book' -> 'Ebook' (8 ms)
+          An ebook (short for "electronic book"), also spelled as e-book or eBook, is a book publication made available in electronic form, consisting of text, images, or both, readable on the flat-panel display of computers or other electronic devices.
+
+'hard drive' -> mini: 'Hard disk drive' (17 ms, 257 letters)
+    A hard disk drive (HDD), hard disk, hard drive, or fixed disk is an electro-mechanical computer data storage device that stores and retrieves digital data using magnetic storage with one or more rigid rapidly rotating platters coated with magnetic material.
+    words met: ['Computer data storage', 'Digital data', 'Magnetic storage', 'Hard disk drive platter']
+      followed 'Computer data storage' -> 'Computer data storage' (16 ms)
+          Computer data storage or digital data storage is the retention of digital data via technology consisting of computer components and recording media. Digital data storage is a core function and fundamental component of computers.
+      followed 'Digital data' -> 'Digital data' (12 ms)
+          Digital data or digital information, in information theory and information systems, is data or information represented as a string of discrete symbols, each of which can take on one of only a finite number of values from some alphabet, such as letters or digits.
+
+'memory card' -> mini: 'Memory card' (11 ms, 267 letters)
+    A memory card is an electronic data storage device used for storing digital information, typically using flash memory. These are commonly used in digital portable electronic devices, such as digital cameras as well as in many early games consoles such as the Neo Geo.
+    words met: ['Flash memory', 'Mobile computing', 'Digital camera', 'Neo Geo']
+      followed 'Flash memory' -> 'Flash memory' (15 ms)
+          Flash memory is an electronic non-volatile computer memory storage medium that can be electrically erased and reprogrammed. The two main types of flash memory, NOR flash and NAND flash, are named for the NOR and NAND logic gates.
+      followed 'Mobile computing' -> 'Mobile computing' (2 ms)
+          Mobile computing is human–computer interaction in which a computer is expected to be transported during normal usage and allow for transmission of data, which can include voice and video transmissions.
+
+'barcode scanner' -> mini: 'Barcode reader' (11 ms, 282 letters)
+    A barcode reader or barcode scanner is an optical scanner that can read or scan printed barcodes and send the data they contain to a computer. Like a flatbed scanner, it consists of a light source, a lens, and a light sensor for translating optical impulses into electrical signals.
+    words met: ['Optical scanner', 'Barcode', 'Flatbed scanner']
+      followed 'Optical scanner' -> 'Image scanner' (15 ms)
+          An image scanner (often abbreviated to just scanner) is a device that optically scans images, printed text, handwriting, or an object and converts it to a digital image.
+      followed 'Barcode' -> 'Barcode' (11 ms)
+          A barcode or bar code is a method of representing data in a visual, machine-readable symbolic form. Initially, barcodes represented data by varying the widths, spacings and sizes of parallel lines.
+
+'cash register' -> mini: 'Cash register' (6 ms, 178 letters)
+    A cash register, sometimes called a till or automated money handling system, is a mechanical or electronic device for registering and calculating transactions at a point of sale.
+    words met: ['Point of sale', 'Cash']
+      followed 'Point of sale' -> 'Point of sale' (10 ms)
+          The point of sale (POS), or point of purchase (POP), is the time and place at which a retail transaction is completed. At the point of sale, the merchant calculates the amount owed by the customer, indicates that amount, may prepare an invoice for the customer (which may be a cash register printout), and indicates the …
+      followed 'Cash' -> 'Cash' (4 ms)
+          Cash is money in the tangible form of currency, such as banknotes and coins.
+
+'vending machine' -> mini: 'Vending machine' (11 ms, 247 letters)
+    A vending machine is an automated machine that dispenses items such as snacks, beverages, cigarettes, and lottery tickets to consumers after cash, a credit card, or other forms of payment are inserted into the machine or payment is otherwise made.
+    words met: ['Snacks', 'Beverage', 'Cigarettes', 'Lottery', 'Cash', 'Credit card']
+      followed 'Snacks' -> 'Snack' (6 ms)
+          A snack is a small portion of food generally eaten between meals. Snacks come in a variety of forms including packaged snack foods and other processed foods, as well as items made from fresh ingredients at home.
+      followed 'Beverage' -> 'Drink' (10 ms)
+          A drink or beverage is a liquid intended for human consumption. Water is the common basis for drinks.
+
+'shopping cart' -> mini: 'Shopping cart' (16 ms, 312 letters)
+    A shopping cart (North American English), trolley (British English, Australian English), also known by a variety of other names, is a wheeled cart supplied by a shop or store, especially supermarkets, for use by customers inside the premises for transport of merchandise as they move around the premises, while …
+    words met: ['North American English', 'British English', 'Australian English', 'Cart', 'Retail', 'Supermarket']
+      followed 'North American English' -> 'North American English' (6 ms)
+          North American English (NAmE) encompasses the English language as spoken in both the United States and Canada. Because of their related histories and cultures, plus the similarities between the pronunciations (accents), vocabulary, and grammar of American English and Canadian English, linguists often group the two …
+      followed 'British English' -> 'British English' (7 ms)
+          British English is the set of varieties of the English language native to the United Kingdom, especially Great Britain. More narrowly, it can refer specifically to the English language in England, or, more broadly, to the collective dialects of English throughout the United Kingdom taken as a single umbrella variety …
+
+'faucet' -> mini: 'Tap (valve)' (10 ms, 98 letters)
+    A tap (also spigot or faucet: see usage variations) is a valve controlling the release of a fluid.
+    words met: ['Valve', 'Fluid']
+      followed 'Valve' -> 'Valve' (9 ms)
+          A valve is a device or natural object that regulates, directs or controls the flow of a fluid (gases, liquids, fluidized solids, or slurries) by opening, closing, or partially obstructing various passageways.
+      followed 'Fluid' -> 'Fluid' (9 ms)
+          In physics, a fluid is a liquid, gas, or other material that may continuously move and deform (flow) under an applied shear stress, or external force. They have zero shear modulus, or, in simpler terms, are substances which cannot resist any shear force applied to them.
+
+'showerhead' -> nothing kept: none (1 ms)
+
+'the coffee maker' -> mini: 'Coffeemaker' (7 ms, 248 letters)
+    A coffeemaker, coffee maker or coffee machine is a cooking appliance used to brew coffee. While there are many different types of coffeemakers, the two most common brewing principles use gravity or pressure to move hot water through coffee grounds.
+    words met: ['Small appliance', 'Coffee']
+      followed 'Small appliance' -> 'Small appliance' (5 ms)
+          A small domestic appliance (also known as a small electric appliance or minor appliance or simply a small appliance, small domestic or small electric) is a portable or semi-portable machine, generally used on table-tops, counter-tops or other platforms, to accomplish a household task.
+      followed 'Coffee' -> 'Coffee' (5 ms)
+          Coffee is a beverage brewed from roasted, ground coffee beans. Dark-colored and bitter, coffee has a stimulating effect on humans due to its caffeine content; however decaffeinated coffee is also commercially available.
+
+'my deodorant' -> mini: 'Deodorant' (8 ms, 167 letters)
+    A deodorant is a substance applied to the body to prevent or mask body odor caused by bacterial breakdown of perspiration, such as that in the armpits, groin, or feet.
+    words met: ['Body odor', 'Perspiration', 'Armpit', 'Groin', 'Feet', 'Bacteria']
+      followed 'Body odor' -> 'Body odor' (7 ms)
+          Body odor or body odour (BO) is the unique odor secreted by an animal or produced by microorganisms on an animal's outermost surfaces. It is present in all animals, and its intensity can be influenced by many factors (behavioral patterns, survival strategies).
+      followed 'Perspiration' -> 'Perspiration' (7 ms)
+          Perspiration, also known as sweat, diaphoresis and hidrosis, is the fluid secreted by sweat glands in the skin of mammals.
+
+"sara's lipstick" -> mini: 'Lipstick' (9 ms, 204 letters)
+    Lipstick is a cosmetic product used to apply color and texture to lips, often made of wax and oil. Different pigments are used to produce color, and minerals such as silica may be used to provide texture.
+    words met: ['Cosmetics', 'Lip', 'Wax', 'Oil', 'Pigment', 'Silica']
+      followed 'Cosmetics' -> 'Cosmetics' (4 ms)
+          Cosmetics are substances that are intended for application to the body for cleansing, beautifying, promoting attractiveness, or altering appearance. They are mixtures of chemical compounds derived from either natural sources or created synthetically.
+      followed 'Lip' -> 'Lip' (8 ms)
+          The lips are a horizontal pair of soft appendages attached to the jaws and are the most visible part of the mouth of many animals, including humans. Mammal lips are soft, movable and serve to facilitate the ingestion of food (e.g. suckling and gulping) and the articulation of sound and speech.
+
+'apron' -> mini: 'Apron' (10 ms, 312 letters)
+    An apron is a garment covering the front of the body, over clothing, to protect the clothing underneath. They have several purposes, most commonly to protect clothes and skin from stains and marks, and also worn as a decoration, for hygienic reasons, as part of a uniform, or as protection from acid, allergens …
+    words met: ['Hygienic', 'Allergens']
+      followed 'Hygienic' -> 'Hygiene' (8 ms)
+          Hygiene is a set of practices performed to preserve health. According to the World Health Organization (WHO), "Hygiene refers to conditions and practices that help to maintain health and prevent the spread of diseases."
+      followed 'Allergens' -> 'Allergen' (9 ms)
+          An allergen is an otherwise harmless substance that triggers an allergic reaction in sensitive individuals by stimulating an immune response.
+
+list X: text kept for 37 of 40; with words to follow: 37 of 37; nothing kept: {'none': 2, 'many': 1}; slowest lookup: 17 ms
+
+================ list Q (20 names) ================
+
+'Otto Jahn' -> nothing kept: person (7 ms)
+
+'Hermann Brockhaus' -> nothing kept: person (6 ms)
+
+'Felix Mottl' -> nothing kept: person (6 ms)
+
+'Paul de Lagarde' -> nothing kept: person (6 ms)
+
+'Heinrich von Treitschke' -> nothing kept: person (7 ms)
+
+'Johann Jakob Bachofen' -> nothing kept: person (11 ms)
+
+'Friedrich Theodor Vischer' -> nothing kept: person (4 ms)
+
+'Eduard von Hartmann' -> nothing kept: person (8 ms)
+
+'David Friedrich Strauss' -> nothing kept: person (9 ms)
+
+'Hermann Lotze' -> nothing kept: person (4 ms)
+
+'Kuno Fischer' -> nothing kept: person (8 ms)
+
+'Ulrich von Wilamowitz-Moellendorff' -> nothing kept: person (2 ms)
+
+'Wilhelm Roscher' -> nothing kept: person (2 ms)
+
+'Fritz Koegel' -> nothing kept: none (2 ms)
+
+'Ernst Horneffer' -> nothing kept: none (1 ms)
+
+'Josef Paneth' -> nothing kept: none (2 ms)
+
+'Arthur Seidl' -> nothing kept: person (8 ms)
+
+'Wilhelm Vischer-Bilfinger' -> nothing kept: none (2 ms)
+
+'Hermann Usener' -> nothing kept: person (3 ms)
+
+'Jacob Bernays' -> nothing kept: person (4 ms)
+
+list Q: text kept for 0 of 20; with words to follow: 0 of 0; nothing kept: {'person': 16, 'none': 4}; slowest lookup: 11 ms
+
+words followed that gave a new page: 69

@@ -1,0 +1,9 @@
+His library is open: 7,331,817 pages.
+sampled 300 pages about people and 300 other pages (32 random places in the dump)
+trial names met in the dump and left out: 0
+
+about people: {'person': 293, 'text kept': 5, 'none': 2}
+  text kept: ['James T. Hong', 'Lesya Vorotnyk', 'Ben Hanks III', 'Oliver Yantis', 'Cerro Maravilla murders']
+
+other: {'person': 13, 'text kept': 261, 'none': 24, 'many': 2}
+  person: ['Fences and Windows', 'Give Me Up', 'Assassination of Jamal Khashoggi', 'Idyll XV', 'The Exhibitionist', 'Hallo Spaceboy', 'Spectrum (Muhal Richard Abrams and Roscoe Mitchell album)', 'Hurdy Gurdy Man', 'DE9 Closer to the Edit', 'Stranger Things Have Happened (Clare Maguire album)', 'Ralph de Feugeres', 'Tosan Gung clan', 'Sinpyong Ho clan']

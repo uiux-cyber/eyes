@@ -1868,9 +1868,11 @@ class Library:
     NOT_TEXT = ("file:", "image:", "category:", "media:")
     DROP_TAGS = {"ref", "references", "table", "gallery", "math", "chem", "timeline", "imagemap", "score", "nowiki",
                  "pre", "code", "syntaxhighlight", "templatestyles"}
-    HATNOTE = re.compile(r"\b(?:redirects? here|for other uses|this (?:article|page) is about|\(disambiguation\)|may (?:also )?refer to)", re.I)
+    HATNOTE = re.compile(r"\b(?:redirects? here|for other uses|this (?:article|page) is about|\(disambiguation\))|"
+                         r"^[^.!?]*\bmay (?:also )?refer to", re.I)     # "… may also refer to" in a note's first sentence only
     SHORT = {"Mr", "Mrs", "Ms", "Dr", "St", "Mt", "Jr", "Sr", "vs", "etc", "e.g", "i.e", "c", "ca", "cf", "No", "approx",
              "U.S", "U.K", "Inc", "Ltd", "Co"}
+    NUMBERED = {"no", "nos", "vol", "vols", "op", "pt", "pts"}      # short forms that stand before a number: "no. 406", "Vol. 2"
     HOLE = "￼"          # stands where a template was dropped from a sentence: a sentence with a gap is not kept
     # templates that only wrap words of the sentence, and which of their unnamed parts holds those words
     WORDS = {"ill": 0, "interlanguage link": 0, "lang": 1, "langx": 1, "transl": -1, "transliteration": -1,
@@ -2155,8 +2157,18 @@ class Library:
         ends, whole = [], len(para.rstrip())
         for found in re.finditer(r"[.!?][\"'”’)\]]*(?=\s+[A-Z0-9\"“‘(]|\s*$)", para):
             before = re.search(r"([\w.]+)\.[\"'”’)\]]*$", para[:found.end()])
-            if before and found.end() < whole and (len(before.group(1)) == 1 or before.group(1) in cls.SHORT):
-                continue                     # "St." or "J." does not end a sentence
+            if before and found.end() < whole and (len(before.group(1)) == 1 or before.group(1) in cls.SHORT or
+                                                   (("." in before.group(1) or before.group(1).lower() in cls.NUMBERED)
+                                                    and re.match(r"\s+\d", para[found.end():]))):
+                continue                     # "St." or "J." does not end a sentence, nor "A.D." before "79", nor "no." or "Vol." before a figure
+            depth = para[:found.end()].count("(") - para[:found.end()].count(")")
+            if depth > 0 and found.end() < whole:
+                for mark in para[found.end():]:
+                    depth += (mark == "(") - (mark == ")")
+                    if depth == 0:
+                        break
+                if depth == 0:
+                    continue                 # nor a full stop inside brackets that are closed further on: "(Pub. L. 87–30, 75 Stat. 65)"
             ends.append(found.end())
             if len(ends) >= 2 or found.end() >= 160:
                 break

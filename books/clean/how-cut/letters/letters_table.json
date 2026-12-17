@@ -1,0 +1,3926 @@
+[
+ {
+  "n": 1,
+  "start": 362,
+  "end": 420,
+  "head_lines": [
+   362
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   364
+  ],
+  "date": "Naumburg, March 30, 1856",
+  "year": 1856,
+  "greeting_line": 365,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 2,
+  "start": 423,
+  "end": 494,
+  "head_lines": [
+   423
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   425
+  ],
+  "date": "Pforta,1 November 11, 1859.",
+  "year": 1859,
+  "greeting_line": 427,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 3,
+  "start": 496,
+  "end": 565,
+  "head_lines": [
+   496
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   498
+  ],
+  "date": "Pforta, February, 1862.",
+  "year": 1862,
+  "greeting_line": 499,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 4,
+  "start": 567,
+  "end": 620,
+  "head_lines": [
+   567
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   569
+  ],
+  "date": "Pforta, November 10, 1862.",
+  "year": 1862,
+  "greeting_line": 570,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 5,
+  "start": 622,
+  "end": 685,
+  "head_lines": [
+   622
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   623
+  ],
+  "date": "Thursday Morning, Pforta, April, 1863.",
+  "year": 1863,
+  "greeting_line": 624,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 6,
+  "start": 687,
+  "end": 733,
+  "head_lines": [
+   687
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   689
+  ],
+  "date": "Pforta, May, 1863.",
+  "year": 1863,
+  "greeting_line": 690,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 7,
+  "start": 735,
+  "end": 832,
+  "head_lines": [
+   735
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER AND SISTER.",
+  "to": "his mother and sister",
+  "date_lines": [
+   737
+  ],
+  "date": "Elberfeld, Sept. 27, 1864.",
+  "year": 1864,
+  "greeting_line": 738,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 8,
+  "start": 837,
+  "end": 861,
+  "head_lines": [
+   837
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER AND SISTER.",
+  "to": "his mother and sister",
+  "date_lines": [
+   839
+  ],
+  "date": "Bonn, November 10, 1864.",
+  "year": 1864,
+  "greeting_line": 840,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 9,
+  "start": 863,
+  "end": 969,
+  "head_lines": [
+   863
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER AND SISTER.",
+  "to": "his mother and sister",
+  "date_lines": [
+   865
+  ],
+  "date": "Bonn, End of February, 1865.",
+  "year": 1865,
+  "greeting_line": 868,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 10,
+  "start": 971,
+  "end": 1085,
+  "head_lines": [
+   971
+  ],
+  "kind": "from him",
+  "heading": "To FEEIHEER KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   973
+  ],
+  "date": "Bonn, May 25, 1865.",
+  "year": 1865,
+  "greeting_line": 974,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 11,
+  "start": 1087,
+  "end": 1179,
+  "head_lines": [
+   1087
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   1089
+  ],
+  "date": "Bonn, June 30, 1865.",
+  "year": 1865,
+  "greeting_line": 1092,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 12,
+  "start": 1181,
+  "end": 1337,
+  "head_lines": [
+   1181
+  ],
+  "kind": "from him",
+  "heading": "To FBEIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1183
+  ],
+  "date": "Naumburg, April 7, 1866.",
+  "year": 1866,
+  "greeting_line": 1184,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 13,
+  "start": 1339,
+  "end": 1431,
+  "head_lines": [
+   1339
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1341
+  ],
+  "date": "Leipzig, End of January, 1867.",
+  "year": 1867,
+  "greeting_line": 1342,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 14,
+  "start": 1442,
+  "end": 1485,
+  "head_lines": [
+   1442
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1444
+  ],
+  "date": "Leipzig, February, 1867.",
+  "year": 1867,
+  "greeting_line": 1445,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 15,
+  "start": 1487,
+  "end": 1667,
+  "head_lines": [
+   1487
+  ],
+  "kind": "from him",
+  "heading": "To FEEIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1489
+  ],
+  "date": "Naumburg, April 6, 1867.",
+  "year": 1867,
+  "greeting_line": 1490,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 16,
+  "start": 1672,
+  "end": 1732,
+  "head_lines": [
+   1672
+  ],
+  "kind": "from him",
+  "heading": "To FREIHEER KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1674
+  ],
+  "date": "Naumburg, December 1, 1867.",
+  "year": 1867,
+  "greeting_line": 1675,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 17,
+  "start": 1734,
+  "end": 1878,
+  "head_lines": [
+   1734
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   1736
+  ],
+  "date": "Naumburg, February 1-3, 1868.",
+  "year": 1868,
+  "greeting_line": 1737,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 18,
+  "start": 1880,
+  "end": 1905,
+  "head_lines": [
+   1880
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1882
+  ],
+  "date": "Naumburg, February 16, 1868.",
+  "year": 1868,
+  "greeting_line": 1883,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 19,
+  "start": 1907,
+  "end": 1982,
+  "head_lines": [
+   1907
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   1909
+  ],
+  "date": "Naumburg, June 22, 1868.",
+  "year": 1868,
+  "greeting_line": 1910,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 20,
+  "start": 1984,
+  "end": 2089,
+  "head_lines": [
+   1984
+  ],
+  "kind": "from him",
+  "heading": "To FRAU RITSCHL.",
+  "to": "Frau Ritschl",
+  "date_lines": [
+   1986
+  ],
+  "date": "Wittekind, Beginning of July, 1868.",
+  "year": 1868,
+  "greeting_line": 1987,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 21,
+  "start": 2091,
+  "end": 2131,
+  "head_lines": [
+   2091
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   2093
+  ],
+  "date": "Nauniburg, August 8, 1868.",
+  "year": 1868,
+  "greeting_line": 2094,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 22,
+  "start": 2133,
+  "end": 2173,
+  "head_lines": [
+   2133
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   2135
+  ],
+  "date": "Naumburg, October 8, 1868.",
+  "year": 1868,
+  "greeting_line": 2136,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 23,
+  "start": 2175,
+  "end": 2408,
+  "head_lines": [
+   2175
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   2177
+  ],
+  "date": "Leipzig, November 9, 1868.",
+  "year": 1868,
+  "greeting_line": 2178,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 24,
+  "start": 2410,
+  "end": 2497,
+  "head_lines": [
+   2410
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   2411,
+   2413
+  ],
+  "date": "Leipzig on the Day of Penance, November 20, 1868.",
+  "year": 1868,
+  "greeting_line": 2414,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 25,
+  "start": 2499,
+  "end": 2585,
+  "head_lines": [
+   2499
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   2501
+  ],
+  "date": "Naumburg, April 13, 1869.",
+  "year": 1869,
+  "greeting_line": 2502,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 26,
+  "start": 2587,
+  "end": 2683,
+  "head_lines": [
+   2587
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   2589
+  ],
+  "date": "Badenweiler, August 17, 1869.",
+  "year": 1869,
+  "greeting_line": 2590,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 27,
+  "start": 2686,
+  "end": 2768,
+  "head_lines": [
+   2686
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   2688
+  ],
+  "date": "Bale, Monday Evening, August 30, 1869.",
+  "year": 1869,
+  "greeting_line": 2689,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 28,
+  "start": 2770,
+  "end": 2867,
+  "head_lines": [
+   2770
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   2772
+  ],
+  "date": "Bale, End of January to February 15, 1870.",
+  "year": 1870,
+  "greeting_line": 2773,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 29,
+  "start": 2871,
+  "end": 2913,
+  "head_lines": [
+   2871
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   2873,
+   2874
+  ],
+  "date": "Sulz, near Weissenburg, in the Neighbour hood of Worth, August 28, 1870.",
+  "year": 1870,
+  "greeting_line": 2876,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 30,
+  "start": 2916,
+  "end": 2962,
+  "head_lines": [
+   2916
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   2918
+  ],
+  "date": "Erlangen, September 11, 1870.",
+  "year": 1870,
+  "greeting_line": 2921,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 31,
+  "start": 2964,
+  "end": 3022,
+  "head_lines": [
+   2964
+  ],
+  "kind": "from him",
+  "heading": "TO RlTSCHL.",
+  "to": "Friedrich Ritschl",
+  "date_lines": [
+   2966
+  ],
+  "date": "Naumburg, September 21, 1870.",
+  "year": 1870,
+  "greeting_line": 2967,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 32,
+  "start": 3024,
+  "end": 3139,
+  "head_lines": [
+   3024
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   3026
+  ],
+  "date": "Naumburg, October 20, 1870.",
+  "year": 1870,
+  "greeting_line": 3027,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 33,
+  "start": 3144,
+  "end": 3207,
+  "head_lines": [
+   3144
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   3146
+  ],
+  "date": "Bale, November 7, 1870.",
+  "year": 1870,
+  "greeting_line": 3147,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 34,
+  "start": 3209,
+  "end": 3220,
+  "head_lines": [
+   3209
+  ],
+  "kind": "from him",
+  "heading": "To His MOTHER AND SISTER.",
+  "to": "his mother and sister",
+  "date_lines": [
+   3211
+  ],
+  "date": "Bale, December 12, 1870.",
+  "year": 1870,
+  "greeting_line": 3212,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 35,
+  "start": 3225,
+  "end": 3355,
+  "head_lines": [
+   3225
+  ],
+  "kind": "from him",
+  "heading": "TO ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   3227
+  ],
+  "date": "Bale, December 15, 1870.",
+  "year": 1870,
+  "greeting_line": 3228,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 36,
+  "start": 3358,
+  "end": 3424,
+  "head_lines": [
+   3358
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   3360
+  ],
+  "date": "Bale, January 28, 1872.",
+  "year": 1872,
+  "greeting_line": 3361,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 37,
+  "start": 3429,
+  "end": 3548,
+  "head_lines": [
+   3429
+  ],
+  "kind": "from him",
+  "heading": "TO ROHDB.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   3431
+  ],
+  "date": "Bale, June 18, 1872.",
+  "year": 1872,
+  "greeting_line": 3432,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 38,
+  "start": 3550,
+  "end": 3742,
+  "head_lines": [
+   3550
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   3552,
+   3554
+  ],
+  "date": "Spliigen, Hotel Bodenhaus. Beginning of October, 1872.",
+  "year": 1872,
+  "greeting_line": 3555,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 39,
+  "start": 3744,
+  "end": 3828,
+  "head_lines": [
+   3744
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   3746
+  ],
+  "date": "Bale, November, 1872.",
+  "year": 1872,
+  "greeting_line": 3747,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 40,
+  "start": 3830,
+  "end": 3876,
+  "head_lines": [
+   3830
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To MALVIDA VON MEYSENBUG.",
+  "to": "Malwida von Meysenbug",
+  "date_lines": [
+   3832
+  ],
+  "date": "Bale, April 6, 1873.",
+  "year": 1873,
+  "greeting_line": 3833,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 41,
+  "start": 3879,
+  "end": 3919,
+  "head_lines": [
+   3879
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   3881
+  ],
+  "date": "Bale, September 21, 1873.",
+  "year": 1873,
+  "greeting_line": 3882,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 42,
+  "start": 3921,
+  "end": 3958,
+  "head_lines": [
+   3921
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   3923
+  ],
+  "date": "Bale, October 27, 1873.",
+  "year": 1873,
+  "greeting_line": 3924,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 43,
+  "start": 3960,
+  "end": 4043,
+  "head_lines": [
+   3960
+  ],
+  "kind": "from him",
+  "heading": "To KOIIDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   3962
+  ],
+  "date": "Naumburg, December 31, 1873.",
+  "year": 1873,
+  "greeting_line": 3963,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 44,
+  "start": 4045,
+  "end": 4126,
+  "head_lines": [
+   4045
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   4047
+  ],
+  "date": "Bale, February 15, 1874.",
+  "year": 1874,
+  "greeting_line": 4048,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 45,
+  "start": 4131,
+  "end": 4182,
+  "head_lines": [
+   4131
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFP.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   4133
+  ],
+  "date": "Bale, April 1, 1874.",
+  "year": 1874,
+  "greeting_line": 4134,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 46,
+  "start": 4184,
+  "end": 4232,
+  "head_lines": [
+   4184
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   4186
+  ],
+  "date": "Bale, October 7, 1874.",
+  "year": 1874,
+  "greeting_line": 4187,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 47,
+  "start": 4234,
+  "end": 4316,
+  "head_lines": [
+   4234
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To MALVIDA VON MEYSENBUG.",
+  "to": "Malwida von Meysenbug",
+  "date_lines": [
+   4236
+  ],
+  "date": "Bale, October 25, 1874.",
+  "year": 1874,
+  "greeting_line": 4237,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 48,
+  "start": 4321,
+  "end": 4378,
+  "head_lines": [
+   4321
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   4323
+  ],
+  "date": "Bale, January 22, 1875.",
+  "year": 1875,
+  "greeting_line": 4324,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 49,
+  "start": 4381,
+  "end": 4448,
+  "head_lines": [
+   4381
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   4383
+  ],
+  "date": "Bale, February 28, 1875.",
+  "year": 1875,
+  "greeting_line": 4384,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 50,
+  "start": 4450,
+  "end": 4526,
+  "head_lines": [
+   4450
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   4452
+  ],
+  "date": "Bale, December 8, 1875.",
+  "year": 1875,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 51,
+  "start": 4528,
+  "end": 4644,
+  "head_lines": [
+   4528
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   4530
+  ],
+  "date": "Bale, December 13, 1875.",
+  "year": 1875,
+  "greeting_line": 4531,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 52,
+  "start": 4647,
+  "end": 4665,
+  "head_lines": [
+   4647
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR R. v. SEYDLITZ.",
+  "to": "Reinhart von Seydlitz",
+  "date_lines": [
+   4649
+  ],
+  "date": "Bale, September 24, 1876.",
+  "year": 1876,
+  "greeting_line": 4650,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 53,
+  "start": 4670,
+  "end": 4712,
+  "head_lines": [
+   4670
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERB KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   4672
+  ],
+  "date": "Bale, May 26, 1876.",
+  "year": 1876,
+  "greeting_line": 4673,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 54,
+  "start": 4714,
+  "end": 4766,
+  "head_lines": [
+   4714
+  ],
+  "kind": "from him",
+  "heading": "To MADAME LOUISE O.",
+  "to": "Madame Louise O",
+  "date_lines": [
+   4716
+  ],
+  "date": "Bale, September, 1876.",
+  "year": 1876,
+  "greeting_line": 4717,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 55,
+  "start": 4768,
+  "end": 4860,
+  "head_lines": [
+   4768
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   4770
+  ],
+  "date": "Rosenlauibad, August 28, 1877.",
+  "year": 1877,
+  "greeting_line": 4771,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 56,
+  "start": 4862,
+  "end": 4910,
+  "head_lines": [
+   4862
+  ],
+  "kind": "from him",
+  "heading": "To MADAME LOUISE O.",
+  "to": "Madame Louise O",
+  "date_lines": [
+   4864
+  ],
+  "date": "Eosenlauibad, August 29, 1877.",
+  "year": 1877,
+  "greeting_line": 4865,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 57,
+  "start": 4912,
+  "end": 4943,
+  "head_lines": [
+   4912
+  ],
+  "kind": "from him",
+  "heading": "To SEYDLITZ.",
+  "to": "Reinhart von Seydlitz",
+  "date_lines": [],
+  "date": "Bale, January 4, 1878",
+  "year": 1878,
+  "greeting_line": 4913,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 58,
+  "start": 4945,
+  "end": 4978,
+  "head_lines": [
+   4945
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO MALVIDA VON MEYSENBUG.",
+  "to": "Malwida von Meysenbug",
+  "date_lines": [
+   4947
+  ],
+  "date": "Bale, June 11, 1878.",
+  "year": 1878,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 59,
+  "start": 4981,
+  "end": 5044,
+  "head_lines": [
+   4981
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   4983
+  ],
+  "date": "Bale, March 1, 1879.",
+  "year": 1879,
+  "greeting_line": 4984,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 60,
+  "start": 5049,
+  "end": 5065,
+  "head_lines": [
+   5049
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE To His MOTHER AND SISTER.",
+  "to": "his mother and sister",
+  "date_lines": [
+   5051
+  ],
+  "date": "Bale, April 25, 1879.",
+  "year": 1879,
+  "greeting_line": null,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 61,
+  "start": 5067,
+  "end": 5129,
+  "head_lines": [
+   5067,
+   5069
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO THE PRESIDENT OF THE EDUCATIONAL COUNCIL.",
+  "to": "the President of the Educational Council, Basel",
+  "date_lines": [
+   5071
+  ],
+  "date": "Bale, May 2, 1879.",
+  "year": 1879,
+  "greeting_line": 5072,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 62,
+  "start": 5134,
+  "end": 5144,
+  "head_lines": [
+   5134
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His PUBLISHER.",
+  "to": "his publisher",
+  "date_lines": [
+   5136
+  ],
+  "date": "Bale, Beginning of May, 1879.",
+  "year": 1879,
+  "greeting_line": 5137,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 63,
+  "start": 5182,
+  "end": 5278,
+  "head_lines": [
+   5182
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5183,
+   5185
+  ],
+  "date": "Address, St. Moriz-Dorf, Poste Restante. September 11, 1879.",
+  "year": 1879,
+  "greeting_line": 5186,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 64,
+  "start": 5280,
+  "end": 5380,
+  "head_lines": [
+   5280
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5282
+  ],
+  "date": "Naumburg, October 5, 1879.",
+  "year": 1879,
+  "greeting_line": 5283,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 65,
+  "start": 5383,
+  "end": 5490,
+  "head_lines": [
+   5383
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5385
+  ],
+  "date": "Marienbad, July 18, 1880.",
+  "year": 1880,
+  "greeting_line": 5386,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 66,
+  "start": 5495,
+  "end": 5567,
+  "head_lines": [
+   5495
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5497
+  ],
+  "date": "Marienbad, August 20, 1880.",
+  "year": 1880,
+  "greeting_line": 5498,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 67,
+  "start": 5576,
+  "end": 5627,
+  "head_lines": [
+   5576
+  ],
+  "kind": "from him",
+  "heading": "To HERR OB. REG. R. KRUG.",
+  "to": "Gustav Krug",
+  "date_lines": [
+   5578
+  ],
+  "date": "Genoa, November 16, 1880.",
+  "year": 1880,
+  "greeting_line": 5579,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 68,
+  "start": 5629,
+  "end": 5709,
+  "head_lines": [
+   5629
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   5631
+  ],
+  "date": "Genoa, March 24, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 69,
+  "start": 5711,
+  "end": 5740,
+  "head_lines": [
+   5711
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER OAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5713
+  ],
+  "date": "Genoa, 10-4-81.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 70,
+  "start": 5742,
+  "end": 5759,
+  "head_lines": [
+   5742
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   5744
+  ],
+  "date": "Recoaro, June 19, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 71,
+  "start": 5761,
+  "end": 5848,
+  "head_lines": [
+   5761
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5763
+  ],
+  "date": "Sils-Maria, August 14, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 72,
+  "start": 5853,
+  "end": 5878,
+  "head_lines": [
+   5853
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [],
+  "date": "Sils-Maria, August 24, 1881",
+  "year": 1881,
+  "greeting_line": 5854,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 73,
+  "start": 5880,
+  "end": 5959,
+  "head_lines": [
+   5880
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5882
+  ],
+  "date": "Sils-Maria, end of August, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 74,
+  "start": 5967,
+  "end": 5987,
+  "head_lines": [
+   5967
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5969
+  ],
+  "date": "Genoa, November 28, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 75,
+  "start": 5989,
+  "end": 6020,
+  "head_lines": [
+   5989
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   5991
+  ],
+  "date": "Genoa, December 5, 1881.",
+  "year": 1881,
+  "greeting_line": 5992,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 76,
+  "start": 6022,
+  "end": 6073,
+  "head_lines": [
+   6022
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6024
+  ],
+  "date": "Genoa, January 29, 1882.",
+  "year": 1882,
+  "greeting_line": 6025,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 77,
+  "start": 6075,
+  "end": 6111,
+  "head_lines": [
+   6075
+  ],
+  "kind": "from him",
+  "heading": "To HERR. OB. REG. R. KRUG.",
+  "to": "Gustav Krug",
+  "date_lines": [
+   6077
+  ],
+  "date": "Genoa, February, 1882.",
+  "year": 1882,
+  "greeting_line": 6078,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 78,
+  "start": 6113,
+  "end": 6147,
+  "head_lines": [
+   6113
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   6115
+  ],
+  "date": "Genoa, February 3, 1882.",
+  "year": 1882,
+  "greeting_line": null,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 79,
+  "start": 6149,
+  "end": 6207,
+  "head_lines": [
+   6149
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   6151
+  ],
+  "date": "Tantenberg, July 15, 1882.",
+  "year": 1882,
+  "greeting_line": 6152,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 80,
+  "start": 6216,
+  "end": 6248,
+  "head_lines": [
+   6216
+  ],
+  "kind": "from him",
+  "heading": "To MADAME LOUISE O.",
+  "to": "Madame Louise O",
+  "date_lines": [
+   6218
+  ],
+  "date": "Naumburg, September, 1882.",
+  "year": 1882,
+  "greeting_line": 6219,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 81,
+  "start": 6250,
+  "end": 6303,
+  "head_lines": [
+   6250
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6252
+  ],
+  "date": "Rapallo, February 1, 1883.",
+  "year": 1883,
+  "greeting_line": 6253,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 82,
+  "start": 6308,
+  "end": 6383,
+  "head_lines": [
+   6308
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6310
+  ],
+  "date": "Kapallo, February 19, 1883.",
+  "year": 1883,
+  "greeting_line": 6311,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 83,
+  "start": 6388,
+  "end": 6417,
+  "head_lines": [
+   6388
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6390
+  ],
+  "date": "Genoa, March 22, 1883.",
+  "year": 1883,
+  "greeting_line": 6391,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 84,
+  "start": 6419,
+  "end": 6444,
+  "head_lines": [
+   6419
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6421
+  ],
+  "date": "Genoa, April 27, 1883.",
+  "year": 1883,
+  "greeting_line": 6422,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 85,
+  "start": 6446,
+  "end": 6523,
+  "head_lines": [
+   6446
+  ],
+  "kind": "from him",
+  "heading": "To FREIHERR KARL VON GERSDORFF.",
+  "to": "Karl von Gersdorff",
+  "date_lines": [
+   6448
+  ],
+  "date": "Sils-Maria, June 28, 1883.",
+  "year": 1883,
+  "greeting_line": 6449,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 86,
+  "start": 6525,
+  "end": 6608,
+  "head_lines": [
+   6525
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6526
+  ],
+  "date": "Sils-Maria (The Engadine), July 1, 1883.",
+  "year": 1883,
+  "greeting_line": 6527,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 87,
+  "start": 6610,
+  "end": 6663,
+  "head_lines": [
+   6610
+  ],
+  "kind": "from him",
+  "heading": "To PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6612
+  ],
+  "date": "Sils-Maria, 13 July, 1883.",
+  "year": 1883,
+  "greeting_line": 6613,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 88,
+  "start": 6665,
+  "end": 6691,
+  "head_lines": [
+   6665
+  ],
+  "kind": "from him",
+  "heading": "To PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [],
+  "date": "Sils-Maria, 3rd August, 1883",
+  "year": 1883,
+  "greeting_line": 6666,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 89,
+  "start": 6693,
+  "end": 6745,
+  "head_lines": [
+   6693
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   6695
+  ],
+  "date": "Sils-Maria, August, 1883.",
+  "year": 1883,
+  "greeting_line": 6696,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 90,
+  "start": 6747,
+  "end": 6811,
+  "head_lines": [
+   6747
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6749
+  ],
+  "date": "Sils-Maria, August 16, 1883.",
+  "year": 1883,
+  "greeting_line": 6750,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 91,
+  "start": 6813,
+  "end": 6906,
+  "head_lines": [
+   6813
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   6815
+  ],
+  "date": "Sils-Maria, August 26, 1883.",
+  "year": 1883,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 92,
+  "start": 6919,
+  "end": 7044,
+  "head_lines": [
+   6919
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   6921
+  ],
+  "date": "Sils-Maria, End of August, 1883.",
+  "year": 1883,
+  "greeting_line": 6922,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 93,
+  "start": 7046,
+  "end": 7127,
+  "head_lines": [
+   7046
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   7047
+  ],
+  "date": "Sils-Maria, Monday, September 3, 1883.",
+  "year": 1883,
+  "greeting_line": 7048,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 94,
+  "start": 7130,
+  "end": 7204,
+  "head_lines": [
+   7130
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   7132
+  ],
+  "date": "Genoa, November, 1883.",
+  "year": 1883,
+  "greeting_line": 7133,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 95,
+  "start": 7206,
+  "end": 7288,
+  "head_lines": [
+   7206
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   7208
+  ],
+  "date": "Nice, February 22, 1884.",
+  "year": 1884,
+  "greeting_line": 7209,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 96,
+  "start": 7291,
+  "end": 7384,
+  "head_lines": [
+   7291
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   7293
+  ],
+  "date": "[December 10, 1885]",
+  "year": 1885,
+  "greeting_line": 7296,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 97,
+  "start": 7389,
+  "end": 7437,
+  "head_lines": [
+   7389
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER AND BROTHER-IN-LAW.",
+  "to": "his sister and brother-in-law",
+  "date_lines": [
+   7390
+  ],
+  "date": "Nice, After Christmas, 1885.",
+  "year": 1885,
+  "greeting_line": 7392,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 98,
+  "start": 7439,
+  "end": 7545,
+  "head_lines": [
+   7439
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   7441
+  ],
+  "date": "Nice, February, 1886.",
+  "year": 1886,
+  "greeting_line": 7442,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 99,
+  "start": 7547,
+  "end": 7642,
+  "head_lines": [
+   7547
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   7549
+  ],
+  "date": "Sils-Maria, July 8, 1886.",
+  "year": 1886,
+  "greeting_line": 7550,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 100,
+  "start": 7644,
+  "end": 7693,
+  "head_lines": [
+   7644
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [],
+  "date": "Tuesday, July 20, 1886",
+  "year": 1886,
+  "greeting_line": 7646,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 101,
+  "start": 7698,
+  "end": 7733,
+  "head_lines": [
+   7698
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   7700,
+   7701,
+   7703
+  ],
+  "date": "About 400 metres above the sea, overlooking the street leading across the arch of Portofino. Euta Ligure, October 10, 1886,",
+  "year": 1886,
+  "greeting_line": 7704,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 102,
+  "start": 7738,
+  "end": 7797,
+  "head_lines": [
+   7738
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   7740
+  ],
+  "date": "Nice (France), January 21, 1887,",
+  "year": 1887,
+  "greeting_line": 7743,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 103,
+  "start": 7800,
+  "end": 7901,
+  "head_lines": [
+   7800
+  ],
+  "kind": "from him",
+  "heading": "To SEYDLITZ.",
+  "to": "Reinhart von Seydlitz",
+  "date_lines": [
+   7802
+  ],
+  "date": "Nice, Thursday, February 24, 1887.",
+  "year": 1887,
+  "greeting_line": 7805,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 104,
+  "start": 7904,
+  "end": 8005,
+  "head_lines": [
+   7904
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   7906
+  ],
+  "date": "Nice, Monday, March 7, 1887.",
+  "year": 1887,
+  "greeting_line": 7908,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 105,
+  "start": 8007,
+  "end": 8087,
+  "head_lines": [
+   8007
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   8009
+  ],
+  "date": "Nice, Wednesday, March 23, 1887.",
+  "year": 1887,
+  "greeting_line": 8010,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 106,
+  "start": 8092,
+  "end": 8176,
+  "head_lines": [
+   8092
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   8093,
+   8095
+  ],
+  "date": "Cannobio, Lago Maggiore, Villa Badia, April 20, 1887.",
+  "year": 1887,
+  "greeting_line": 8096,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 107,
+  "start": 8179,
+  "end": 8299,
+  "head_lines": [
+   8179
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO MALVIDA VON MEYSENBUG.",
+  "to": "Malwida von Meysenbug",
+  "date_lines": [
+   8181
+  ],
+  "date": "[May 12, 1887]",
+  "year": 1887,
+  "greeting_line": 8188,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 108,
+  "start": 8302,
+  "end": 8361,
+  "head_lines": [
+   8302
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   8304
+  ],
+  "date": "Chur, May 21, 1887.",
+  "year": 1887,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 109,
+  "start": 8369,
+  "end": 8405,
+  "head_lines": [
+   8369
+  ],
+  "kind": "from him",
+  "heading": "TO ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   8371
+  ],
+  "date": "Chur, May 23, 1887.",
+  "year": 1887,
+  "greeting_line": 8372,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 110,
+  "start": 8410,
+  "end": 8473,
+  "head_lines": [
+   8410
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   8412,
+   8413
+  ],
+  "date": "Nice, Thursday. [November 3, 1887.]",
+  "year": 1887,
+  "greeting_line": 8414,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 111,
+  "start": 8476,
+  "end": 8520,
+  "head_lines": [
+   8476
+  ],
+  "kind": "from him",
+  "heading": "To ROHDE.",
+  "to": "Erwin Rohde",
+  "date_lines": [
+   8478
+  ],
+  "date": "Nice, November 11, 1887.",
+  "year": 1887,
+  "greeting_line": 8479,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 112,
+  "start": 8530,
+  "end": 8605,
+  "head_lines": [
+   8530
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   8532
+  ],
+  "date": "Nice, November 24, 1887.",
+  "year": 1887,
+  "greeting_line": 8534,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 113,
+  "start": 8610,
+  "end": 8671,
+  "head_lines": [
+   8610
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   8612,
+   8613
+  ],
+  "date": "Nice. Pension de Geneve. December 20, 1887.",
+  "year": 1887,
+  "greeting_line": 8614,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 114,
+  "start": 8673,
+  "end": 8765,
+  "head_lines": [
+   8673
+  ],
+  "kind": "from him",
+  "heading": "To KARL Fuces.",
+  "to": "Karl Fuchs",
+  "date_lines": [
+   8675
+  ],
+  "date": "Nice (France), December 14, 1887.",
+  "year": 1887,
+  "greeting_line": 8678,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 115,
+  "start": 8770,
+  "end": 8868,
+  "head_lines": [
+   8770
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   8772
+  ],
+  "date": "Nice, January 25. 1888.",
+  "year": 1888,
+  "greeting_line": 8773,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 116,
+  "start": 8871,
+  "end": 8981,
+  "head_lines": [
+   8871
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [],
+  "date": "Nice, February 1, 1888",
+  "year": 1888,
+  "greeting_line": 8872,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 117,
+  "start": 8983,
+  "end": 9057,
+  "head_lines": [
+   8983
+  ],
+  "kind": "from him",
+  "heading": "To SEYDLITZ.",
+  "to": "Reinhart von Seydlitz",
+  "date_lines": [
+   8985,
+   8986
+  ],
+  "date": "Nice, Pension de Geneve. February 12, 1888.",
+  "year": 1888,
+  "greeting_line": 8987,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 118,
+  "start": 9059,
+  "end": 9207,
+  "head_lines": [
+   9059
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9061
+  ],
+  "date": "Nice, Pension de Geneve, February 26, 1888",
+  "year": 1888,
+  "greeting_line": 9062,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 119,
+  "start": 9209,
+  "end": 9308,
+  "head_lines": [
+   9209
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9211
+  ],
+  "date": "Nice, March 21, 1888.",
+  "year": 1888,
+  "greeting_line": 9213,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 120,
+  "start": 9310,
+  "end": 9419,
+  "head_lines": [
+   9310
+  ],
+  "kind": "from him",
+  "heading": "To SEYDLITZ.",
+  "to": "Reinhart von Seydlitz",
+  "date_lines": [
+   9312,
+   9314
+  ],
+  "date": "(Until June 5) Torino (Italia) ferma in posta. May 13, 1888.",
+  "year": 1888,
+  "greeting_line": 9315,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 121,
+  "start": 9421,
+  "end": 9485,
+  "head_lines": [
+   9421
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9423
+  ],
+  "date": "Turin, Thursday [May 31, 1888].",
+  "year": 1888,
+  "greeting_line": 9424,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 122,
+  "start": 9490,
+  "end": 9549,
+  "head_lines": [
+   9490
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9492
+  ],
+  "date": "Sils-Maria, June 20, 1888.",
+  "year": 1888,
+  "greeting_line": 9493,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 123,
+  "start": 9551,
+  "end": 9644,
+  "head_lines": [
+   9551
+  ],
+  "kind": "from him",
+  "heading": "To KNORTZ.",
+  "to": "Karl Knortz",
+  "date_lines": [
+   9553,
+   9554
+  ],
+  "date": "Sils-Maria, Oberengadine, June 21, 1888,",
+  "year": 1888,
+  "greeting_line": 9556,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 124,
+  "start": 9649,
+  "end": 9681,
+  "head_lines": [
+   9649
+  ],
+  "kind": "from him",
+  "heading": "To KARL FUCHS.",
+  "to": "Karl Fuchs",
+  "date_lines": [
+   9651,
+   9653
+  ],
+  "date": "Sils-Maria, Oberengadine, Switzerland. June 30, 1888.",
+  "year": 1888,
+  "greeting_line": 9654,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 125,
+  "start": 9686,
+  "end": 9756,
+  "head_lines": [
+   9686
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   9688
+  ],
+  "date": "Sils, July 23, 1888.",
+  "year": 1888,
+  "greeting_line": 9690,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 126,
+  "start": 9761,
+  "end": 9793,
+  "head_lines": [
+   9761
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   9763
+  ],
+  "date": "Sils, August 2, 1888.",
+  "year": 1888,
+  "greeting_line": 9764,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 127,
+  "start": 9798,
+  "end": 9822,
+  "head_lines": [
+   9798
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   9800
+  ],
+  "date": "Sils, August 30, 1888.",
+  "year": 1888,
+  "greeting_line": 9801,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 128,
+  "start": 9824,
+  "end": 9876,
+  "head_lines": [
+   9824
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9826
+  ],
+  "date": "Turin, September 27, 1888.",
+  "year": 1888,
+  "greeting_line": 9827,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 129,
+  "start": 9883,
+  "end": 9941,
+  "head_lines": [
+   9883
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO MALVIDA VON MEYSENBUG.",
+  "to": "Malwida von Meysenbug",
+  "date_lines": [
+   9885
+  ],
+  "date": "Turin, October 4, 1888.",
+  "year": 1888,
+  "greeting_line": 9886,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 130,
+  "start": 9943,
+  "end": 10025,
+  "head_lines": [
+   9943
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   9945
+  ],
+  "date": "Turin, Thursday, October 30, 1888.",
+  "year": 1888,
+  "greeting_line": 9946,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 131,
+  "start": 10027,
+  "end": 10133,
+  "head_lines": [
+   10027
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   10028,
+   10030
+  ],
+  "date": "Torino (Italia) via Carlo Alberto. 6. III. End of October, 1888.",
+  "year": 1888,
+  "greeting_line": 10031,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 132,
+  "start": 10140,
+  "end": 10208,
+  "head_lines": [
+   10140
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   10141,
+   10143
+  ],
+  "date": "Turin. Via Carlo Alberto. 6. III. [November 13, 1888.]",
+  "year": 1888,
+  "greeting_line": 10144,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 133,
+  "start": 10210,
+  "end": 10314,
+  "head_lines": [
+   10210
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   10212
+  ],
+  "date": "Turin, November 18, 1888.",
+  "year": 1888,
+  "greeting_line": 10213,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 134,
+  "start": 10316,
+  "end": 10404,
+  "head_lines": [
+   10316
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   10318
+  ],
+  "date": "Turin, Monday, November 26, 1888.",
+  "year": 1888,
+  "greeting_line": 10319,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 135,
+  "start": 10406,
+  "end": 10489,
+  "head_lines": [
+   10406
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His SISTER.",
+  "to": "his sister",
+  "date_lines": [
+   10408
+  ],
+  "date": "Turin, December, 1888.",
+  "year": 1888,
+  "greeting_line": 10409,
+  "sister_edition": true,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 136,
+  "start": 10491,
+  "end": 10568,
+  "head_lines": [
+   10491
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   10493
+  ],
+  "date": "Turin, December 2, 1888.",
+  "year": 1888,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 137,
+  "start": 10570,
+  "end": 10632,
+  "head_lines": [
+   10570
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO His MOTHER.",
+  "to": "his mother",
+  "date_lines": [
+   10571,
+   10572
+  ],
+  "date": "Torino, via Carlo Alberto. 6. III. December 21, 1888.",
+  "year": 1888,
+  "greeting_line": 10573,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 138,
+  "start": 10634,
+  "end": 10694,
+  "head_lines": [
+   10634
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [
+   10636
+  ],
+  "date": "Turin, December 22, 1888.",
+  "year": 1888,
+  "greeting_line": 10637,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 139,
+  "start": 10715,
+  "end": 10725,
+  "head_lines": [
+   10715
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO PETER GAST.",
+  "to": "Peter Gast",
+  "date_lines": [],
+  "date": "postmark Torino, 4. 1. 89",
+  "year": 1889,
+  "greeting_line": 10720,
+  "sister_edition": false,
+  "status": "set aside: dated 4 January 1889, after the agreed cut-off",
+  "note": ""
+ },
+ {
+  "n": 140,
+  "start": 10731,
+  "end": 10801,
+  "head_lines": [
+   10731
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HANS VON BtlLow.1",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   10733
+  ],
+  "date": "Bale, July 20, 1872.",
+  "year": 1872,
+  "greeting_line": 10734,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 141,
+  "start": 10806,
+  "end": 10944,
+  "head_lines": [
+   10806
+  ],
+  "kind": "to him",
+  "heading": "HANS VON BtfLOW TO NIETZSCHE.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   10808
+  ],
+  "date": "Munich, July 24, 1872.",
+  "year": 1872,
+  "greeting_line": 10809,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 142,
+  "start": 10969,
+  "end": 11052,
+  "head_lines": [
+   10969
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HANS VON BULOW.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   10971
+  ],
+  "date": "Bale, October 29, 1872.",
+  "year": 1872,
+  "greeting_line": 10972,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 143,
+  "start": 11085,
+  "end": 11113,
+  "head_lines": [
+   11085
+  ],
+  "kind": "to him",
+  "heading": "HANS VON BILLOW TO NIETZSCHE.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   11087
+  ],
+  "date": "Baden-Baden, August 29, 1873.",
+  "year": 1873,
+  "greeting_line": 11088,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 144,
+  "start": 11126,
+  "end": 11226,
+  "head_lines": [
+   11126
+  ],
+  "kind": "to him",
+  "heading": "HANS VON BULOW TO NIETZSCHE.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   11127
+  ],
+  "date": "London, November 1, 1874.",
+  "year": 1874,
+  "greeting_line": 11129,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 145,
+  "start": 11228,
+  "end": 11304,
+  "head_lines": [
+   11228
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HANS VON BULOW.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   11230
+  ],
+  "date": "Naumburg, 2. 1. 1875.",
+  "year": 1875,
+  "greeting_line": 11231,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 146,
+  "start": 11306,
+  "end": 11366,
+  "head_lines": [
+   11306
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HANS VON BULOW.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   11308
+  ],
+  "date": "[Santa Margherita near Genoa, December, 1882]",
+  "year": 1882,
+  "greeting_line": 11309,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 147,
+  "start": 11371,
+  "end": 11393,
+  "head_lines": [
+   11371
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HANS VON BULOW.",
+  "to": "Hans von Bulow",
+  "date_lines": [
+   11373
+  ],
+  "date": "[Venice, October 22, 1887]",
+  "year": 1887,
+  "greeting_line": 11374,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 148,
+  "start": 11395,
+  "end": 11417,
+  "head_lines": [
+   11395
+  ],
+  "kind": "to him",
+  "heading": "MARIE VON BULOW (NfiE SCHANZER) TO NIETZSCHE.",
+  "to": "Marie von Bulow",
+  "date_lines": [
+   11397
+  ],
+  "date": "Hamburg, October 26, 1887.",
+  "year": 1887,
+  "greeting_line": 11399,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 149,
+  "start": 11419,
+  "end": 11499,
+  "head_lines": [
+   11419
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11421
+  ],
+  "date": "Bale, February 25, 1874.",
+  "year": 1874,
+  "greeting_line": 11422,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 150,
+  "start": 11500,
+  "end": 11547,
+  "head_lines": [
+   11500
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11502
+  ],
+  "date": "Bale, April 5, 1879.",
+  "year": 1879,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 151,
+  "start": 11550,
+  "end": 11590,
+  "head_lines": [
+   11550
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11552
+  ],
+  "date": "Bale, July 20, 1881.",
+  "year": 1881,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 152,
+  "start": 11592,
+  "end": 11626,
+  "head_lines": [
+   11592
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BURCKHARDT.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11593
+  ],
+  "date": "Naumburg on the Saale, August, 1882.",
+  "year": 1882,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 153,
+  "start": 11629,
+  "end": 11684,
+  "head_lines": [
+   11629
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11631
+  ],
+  "date": "Bale, September 13, 1882.",
+  "year": 1882,
+  "greeting_line": 11632,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 154,
+  "start": 11693,
+  "end": 11723,
+  "head_lines": [
+   11693
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BURCKHARDT.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11694,
+   11696
+  ],
+  "date": "Rome, Via Polveriera 4. (Maire 2.) June, 1883.",
+  "year": 1883,
+  "greeting_line": 11697,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 155,
+  "start": 11725,
+  "end": 11764,
+  "head_lines": [
+   11725
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11727
+  ],
+  "date": "Bale, September 10, 1883.",
+  "year": 1883,
+  "greeting_line": 11728,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 156,
+  "start": 11766,
+  "end": 11814,
+  "head_lines": [
+   11766
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BURCKHARDT.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11767
+  ],
+  "date": "Sils-Maria, Oberengadin, September 22, 1886.",
+  "year": 1886,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 157,
+  "start": 11819,
+  "end": 11882,
+  "head_lines": [
+   11819
+  ],
+  "kind": "to him",
+  "heading": "BURCKHARDT TO NIETZSCHE.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11821
+  ],
+  "date": "Bale, September 26, 1886.",
+  "year": 1886,
+  "greeting_line": 11822,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 158,
+  "start": 11884,
+  "end": 11946,
+  "head_lines": [
+   11884
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BURCKHARDT.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11885,
+   11886
+  ],
+  "date": "Nice (France) Pension de Geneve November 14, 1887.",
+  "year": 1887,
+  "greeting_line": 11887,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 159,
+  "start": 11948,
+  "end": 11995,
+  "head_lines": [
+   11948
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BURCKHARDT.",
+  "to": "Jacob Burckhardt",
+  "date_lines": [
+   11950
+  ],
+  "date": "S<ls-Maria, Autumn, 1888.",
+  "year": 1888,
+  "greeting_line": 11951,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 160,
+  "start": 12028,
+  "end": 12069,
+  "head_lines": [
+   12028
+  ],
+  "kind": "to him",
+  "heading": "HIPPOLYTE TAINE TO NIETZSCHE.",
+  "to": "Hippolyte Taine",
+  "date_lines": [
+   12030,
+   12031
+  ],
+  "date": "Meuthin St. Bernard. Hte Savoie. October 17, 1886.",
+  "year": 1886,
+  "greeting_line": 12033,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 161,
+  "start": 12072,
+  "end": 12150,
+  "head_lines": [
+   12072
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HIPPOLYTE TAINE.",
+  "to": "Hippolyte Taine",
+  "date_lines": [
+   12074
+  ],
+  "date": "Sils-Maria, Oberengadin, July 4, 1887.",
+  "year": 1887,
+  "greeting_line": 12075,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 162,
+  "start": 12152,
+  "end": 12183,
+  "head_lines": [
+   12152
+  ],
+  "kind": "to him",
+  "heading": "HIPPOLYTE TAINE TO NIETZSCHE.",
+  "to": "Hippolyte Taine",
+  "date_lines": [
+   12154,
+   12155
+  ],
+  "date": "Hotel Beausejour. Geneva, July 12, 1887.",
+  "year": 1887,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 163,
+  "start": 12185,
+  "end": 12224,
+  "head_lines": [
+   12185
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO HIPPOLYTE TAINE.",
+  "to": "Hippolyte Taine",
+  "date_lines": [
+   12187
+  ],
+  "date": "Turin, November, 1888.",
+  "year": 1888,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 164,
+  "start": 12227,
+  "end": 12265,
+  "head_lines": [
+   12227
+  ],
+  "kind": "to him",
+  "heading": "HIPPOLYTB TAINE TO NIETZSCHE.",
+  "to": "Hippolyte Taine",
+  "date_lines": [
+   12229,
+   12230
+  ],
+  "date": "23 Rue Cassette. Paris. December 14, 1888.",
+  "year": 1888,
+  "greeting_line": 12232,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 165,
+  "start": 12267,
+  "end": 12344,
+  "head_lines": [
+   12267
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12269
+  ],
+  "date": "November, 1888.",
+  "year": 1888,
+  "greeting_line": 12270,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 166,
+  "start": 12347,
+  "end": 12393,
+  "head_lines": [
+   12347
+  ],
+  "kind": "to him",
+  "heading": "STRINDBERG TO NIETZSCHE.",
+  "to": "August Strindberg",
+  "date_lines": [],
+  "date": "(no date in the book; it stands between letters of November and December 1888)",
+  "year": 1888,
+  "greeting_line": 12348,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 167,
+  "start": 12396,
+  "end": 12469,
+  "head_lines": [
+   12396
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [],
+  "date": "(no date in the book; it stands between letters of November and December 1888)",
+  "year": 1888,
+  "greeting_line": 12397,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 168,
+  "start": 12471,
+  "end": 12542,
+  "head_lines": [
+   12471
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12473
+  ],
+  "date": "Torino, Via Carlo Alberto, 6, III. (no date in the book; it stands between letters of November and December 1888)",
+  "year": 1888,
+  "greeting_line": 12474,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 169,
+  "start": 12549,
+  "end": 12636,
+  "head_lines": [
+   12549
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12551,
+   12552
+  ],
+  "date": "Torino, via Carlo Alberto, 6, III. December 7, 1888.",
+  "year": 1888,
+  "greeting_line": 12553,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 170,
+  "start": 12639,
+  "end": 12710,
+  "head_lines": [
+   12639
+  ],
+  "kind": "to him",
+  "heading": "STRINDBERG TO NIETZSCHE.",
+  "to": "August Strindberg",
+  "date_lines": [],
+  "date": "(no date in the book; it stands between letters of November and December 1888)",
+  "year": 1888,
+  "greeting_line": 12641,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 171,
+  "start": 12712,
+  "end": 12733,
+  "head_lines": [
+   12712
+  ],
+  "kind": "to him",
+  "heading": "STRINDBERG TO NIETZSCHE.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12714
+  ],
+  "date": "December 27, 1888.",
+  "year": 1888,
+  "greeting_line": 12715,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 172,
+  "start": 12735,
+  "end": 12753,
+  "head_lines": [
+   12735
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12737
+  ],
+  "date": "Turin, December 31, 1888.",
+  "year": 1888,
+  "greeting_line": 12738,
+  "sister_edition": false,
+  "status": "kept",
+  "note": "Kept by the agreed date rule, but signed 'Nietzsche Caesar' and written as his breakdown began: you may want it out."
+ },
+ {
+  "n": 173,
+  "start": 12755,
+  "end": 12776,
+  "head_lines": [
+   12755
+  ],
+  "kind": "to him",
+  "heading": "STRINDBERG TO NIETZSCHE.",
+  "to": "August Strindberg",
+  "date_lines": [
+   12757
+  ],
+  "date": "December 31, 1888.",
+  "year": 1888,
+  "greeting_line": 12759,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 174,
+  "start": 12778,
+  "end": 12782,
+  "head_lines": [
+   12778
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO STRINDBERG.",
+  "to": "August Strindberg",
+  "date_lines": [],
+  "date": "(no date in the book; signed 'The Crucified', January 1889)",
+  "year": 1889,
+  "greeting_line": 12779,
+  "sister_edition": false,
+  "status": "set aside: signed 'The Crucified', written after the agreed cut-off",
+  "note": ""
+ },
+ {
+  "n": 175,
+  "start": 12895,
+  "end": 12960,
+  "head_lines": [
+   12895
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   12897
+  ],
+  "date": "Copenhagen, November 26, 1887.",
+  "year": 1887,
+  "greeting_line": 12898,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 176,
+  "start": 12965,
+  "end": 13063,
+  "head_lines": [
+   12965
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   12967
+  ],
+  "date": "Nice, December 2, 1887.",
+  "year": 1887,
+  "greeting_line": 12968,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 177,
+  "start": 13066,
+  "end": 13191,
+  "head_lines": [
+   13066
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13068
+  ],
+  "date": "Copenhagen, December 15, 1887.",
+  "year": 1887,
+  "greeting_line": 13069,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 178,
+  "start": 13194,
+  "end": 13270,
+  "head_lines": [
+   13194
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13196
+  ],
+  "date": "Nice, January 8, 1888.",
+  "year": 1888,
+  "greeting_line": 13197,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 179,
+  "start": 13273,
+  "end": 13357,
+  "head_lines": [
+   13273
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13275
+  ],
+  "date": "Copenhagen, January 11, 1888.",
+  "year": 1888,
+  "greeting_line": 13276,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 180,
+  "start": 13362,
+  "end": 13468,
+  "head_lines": [
+   13362
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13364
+  ],
+  "date": "Nice, February 19, 1888.",
+  "year": 1888,
+  "greeting_line": 13365,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 181,
+  "start": 13470,
+  "end": 13607,
+  "head_lines": [
+   13470
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13472
+  ],
+  "date": "Copenhagen, March 7, 1888.",
+  "year": 1888,
+  "greeting_line": 13473,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 182,
+  "start": 13609,
+  "end": 13679,
+  "head_lines": [
+   13609
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13611
+  ],
+  "date": "Nice, March 27, 1888.",
+  "year": 1888,
+  "greeting_line": 13612,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 183,
+  "start": 13681,
+  "end": 13779,
+  "head_lines": [
+   13681
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13683
+  ],
+  "date": "Copenhagen, April 3, 1888.",
+  "year": 1888,
+  "greeting_line": 13684,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 184,
+  "start": 13781,
+  "end": 13982,
+  "head_lines": [
+   13781
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13783,
+   13784
+  ],
+  "date": "Turin, Italy, ferma in posta. April 10, 1888.",
+  "year": 1888,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 185,
+  "start": 13987,
+  "end": 14033,
+  "head_lines": [
+   13987
+  ],
+  "kind": "to him",
+  "heading": "BBANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   13989
+  ],
+  "date": "Copenhagen, April 29th, 1888.",
+  "year": 1888,
+  "greeting_line": 13990,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 186,
+  "start": 14036,
+  "end": 14100,
+  "head_lines": [
+   14036
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14038
+  ],
+  "date": "Turin, May 4th, 1888.",
+  "year": 1888,
+  "greeting_line": 14039,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 187,
+  "start": 14105,
+  "end": 14173,
+  "head_lines": [
+   14105
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14107
+  ],
+  "date": "Turin, May 23rd, 1888.",
+  "year": 1888,
+  "greeting_line": 14108,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 188,
+  "start": 14178,
+  "end": 14249,
+  "head_lines": [
+   14178
+  ],
+  "kind": "to him",
+  "heading": "BBANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14180
+  ],
+  "date": "Copenhagen, May 23rd, 1888.",
+  "year": 1888,
+  "greeting_line": 14181,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 189,
+  "start": 14254,
+  "end": 14272,
+  "head_lines": [
+   14254
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14255,
+   14257
+  ],
+  "date": "(Post-card.) Turin, May 27th, 1888.",
+  "year": 1888,
+  "greeting_line": 14259,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 190,
+  "start": 14275,
+  "end": 14346,
+  "head_lines": [
+   14275
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14277
+  ],
+  "date": "Sils-Maria, September 13, 1888.",
+  "year": 1888,
+  "greeting_line": 14278,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 191,
+  "start": 14348,
+  "end": 14443,
+  "head_lines": [
+   14348
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14350
+  ],
+  "date": "Copenhagen, October 6th, 1888.",
+  "year": 1888,
+  "greeting_line": 14351,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 192,
+  "start": 14445,
+  "end": 14516,
+  "head_lines": [
+   14445
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14447
+  ],
+  "date": "Turin, October 20th, 1888.",
+  "year": 1888,
+  "greeting_line": 14448,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 193,
+  "start": 14518,
+  "end": 14570,
+  "head_lines": [
+   14518
+  ],
+  "kind": "to him",
+  "heading": "BRANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14520
+  ],
+  "date": "Copenhagen, November 16th, 1888.",
+  "year": 1888,
+  "greeting_line": 14521,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 194,
+  "start": 14575,
+  "end": 14649,
+  "head_lines": [
+   14575
+  ],
+  "kind": "from him",
+  "heading": "NIETZSCHE TO BRANDES.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14577,
+   14579
+  ],
+  "date": "Torino, via Carlo Alberta 6, November 20th, 1888.",
+  "year": 1888,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "kept",
+  "note": ""
+ },
+ {
+  "n": 195,
+  "start": 14657,
+  "end": 14767,
+  "head_lines": [
+   14657
+  ],
+  "kind": "to him",
+  "heading": "BEANDES TO NIETZSCHE.",
+  "to": "Georg Brandes",
+  "date_lines": [
+   14659
+  ],
+  "date": "Copenhagen, November 23rd, 1888.",
+  "year": 1888,
+  "greeting_line": 14660,
+  "sister_edition": false,
+  "status": "out: written to him",
+  "note": ""
+ },
+ {
+  "n": 196,
+  "start": 14772,
+  "end": 14778,
+  "head_lines": [
+   14772
+  ],
+  "kind": "from him",
+  "heading": "To THE FRIEND GEORG.",
+  "to": "Georg Brandes",
+  "date_lines": [],
+  "date": "(no date in the book; signed 'The Crucified'; the book says it reached Copenhagen after his collapse)",
+  "year": 1889,
+  "greeting_line": null,
+  "sister_edition": false,
+  "status": "set aside: signed 'The Crucified', written after the agreed cut-off",
+  "note": ""
+ }
+]

@@ -1,0 +1,9 @@
+His library is open: 7,331,817 pages.
+sampled 300 pages about people and 300 other pages (41 random places in the dump)
+trial names met in the dump and left out: 0
+
+about people: {'person': 298, 'text kept': 2}
+  text kept: ['Gary E. Liebl', 'Anthony J. Carpinello']
+
+other: {'text kept': 277, 'none': 13, 'person': 10}
+  person: ['TM and Cult Mania', 'R. Viswanathan (CPI politician)', 'HMS Necker', 'Thomas Lourds', 'Conan the Great', "Comme une symphonie d'amour", 'Syren (clipper)', 'Democratic Party (Spain, 1849)', 'Recado', 'Our Village']

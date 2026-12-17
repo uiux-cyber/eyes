@@ -280,6 +280,34 @@ check("a name inside a wrapping template is kept, and a sentence with words miss
 check("brackets with words missing inside go whole, and a doubt mark leaves no gap",
       lead("A '''microphone''', or '''mic''' (both said: {{IPA|[maɪk]}}), turns [[sound]] into a signal.{{cn}} It is used "
            "in telephones.") == "A microphone, or mic, turns sound into a signal. It is used in telephones.")
+# the four faults the mini English Wikipedia trials found in the parts the Simple English reader shares (2026-12-14)
+check("a short form with dots before a figure does not end the sentence",
+      lead("A '''watering can''' is a container used to water plants by hand. It has been in use since at least A.D. 79 "
+           "and has since seen many improvements.")
+      == "A watering can is a container used to water plants by hand. It has been in use since at least A.D. 79 and has "
+         "since seen many improvements.")
+check("a full stop inside brackets does not end the sentence",
+      lead("The '''Equal Pay Act of 1963''' (Pub. L. 87–30, 75 Stat. 65) is a law of the [[United States]]. It was signed "
+           "in June of that year.")
+      == "The Equal Pay Act of 1963 (Pub. L. 87–30, 75 Stat. 65) is a law of the United States. It was signed in June of "
+         "that year.")
+check("a bracket that is never closed does not swallow the full stops after it",
+      lead("'''Eltmann''' is a town of 5256 residents (in Haßberge, in [[Bavaria]]. It is on the south bank of the river "
+           "Main. It is made up of the town and six villages.")
+      == "Eltmann is a town of 5256 residents (in Haßberge, in Bavaria. It is on the south bank of the river Main.")
+check("\"no.\" or \"Vol.\" before a figure does not end the sentence, and the word \"no\" still does",
+      lead("'''Goftā borūn šodī''' is a ghazal by the Persian poet [[Hafez]]. It is no. 406 in the collection of his poems.")
+      == "Goftā borūn šodī is a ghazal by the Persian poet Hafez. It is no. 406 in the collection of his poems."
+      and lead("'''Hips''' is a song from the year 2006. It came out in the album Oral Fixation Vol. 2 with other songs.")
+      == "Hips is a song from the year 2006. It came out in the album Oral Fixation Vol. 2 with other songs."
+      and lead("A '''veto''' is a way to stop a law. The answer of the king was no. Then the law was dropped.")
+      == "A veto is a way to stop a law. The answer of the king was no.")
+check("\"may also refer to\" after the first sentence does not make an opening a note, and in the first it still does",
+      lead("An '''ingredient''' is a substance that forms part of a mixture. The word may also refer to a part of a plan.")
+      == "An ingredient is a substance that forms part of a mixture. The word may also refer to a part of a plan."
+      and lead("Mercury may also refer to the planet nearest the Sun and to a metal.\n\n'''Mercury''' is a god in Roman "
+               "stories. He carries messages for the other gods.")
+      == "Mercury is a god in Roman stories. He carries messages for the other gods.")
 
 # -- the question he asks when his library holds nothing ----------------------------------------------
 asker = eyes.Mind(None, queue.Queue())

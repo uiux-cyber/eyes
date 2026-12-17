@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eyes</title>
+<style>
+  :root {
+    --bg: #0c0d0f; --panel: #141619; --line: #23262b; --text: #e9eaec; --muted: #8a9097;
+    --new: #ffb020; --known: #3fd9b6;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+    display: flex; flex-direction: column;
+  }
+  header {
+    display: flex; align-items: center; gap: 16px; padding: 14px 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  header h1 { font-size: 16px; font-weight: 650; margin: 0; letter-spacing: 0.01em; }
+  header p { margin: 0; color: var(--muted); }
+  .chips { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip {
+    padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .chip b { color: var(--text); font-weight: 600; }
+  .chip.live::before {
+    content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--known); margin-right: 7px; vertical-align: 1px;
+  }
+  .chip.live.off::before { background: #6b7077; }
+
+  main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
+  .stage { padding: 22px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+  .frame { position: relative; border-radius: 14px; overflow: hidden; background: #000; aspect-ratio: 16 / 9; max-height: calc(100vh - 170px); }
+  canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+  .veil {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 24px; color: var(--muted); font-size: 15px; background: rgba(12, 13, 15, 0.86);
+  }
+  .veil[hidden] { display: none; }
+  .toast {
+    position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); max-width: calc(100% - 32px);
+    padding: 9px 14px; border-radius: 10px; background: rgba(12, 13, 15, 0.92); border: 1px solid var(--line);
+    color: var(--text); text-align: center; pointer-events: none;
+  }
+  .toast[hidden] { display: none; }
+  .legend { display: flex; align-items: center; gap: 22px; color: var(--muted); flex-wrap: wrap; }
+  .legend span[hidden] { display: none; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; }
+  .dot.hollow { background: none; border: 1.5px solid var(--known); }
+  .legend label { margin-left: auto; display: flex; align-items: center; gap: 8px; cursor: pointer; }
+  .legend input { accent-color: var(--known); width: 15px; height: 15px; margin: 0; }
+  .hint { color: var(--muted); margin: 0; }
+  .hint b { color: var(--text); font-weight: 600; }
+
+  aside { border-left: 1px solid var(--line); background: var(--panel); min-height: 0; display: flex; flex-direction: column; }
+  .tabs { display: flex; gap: 6px; padding: 14px 20px 0; border-bottom: 1px solid var(--line); }
+  .tabs[hidden] { display: none; }
+  .tabs button {
+    background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted); font: inherit; font-weight: 600;
+    padding: 6px 4px 10px; margin-right: 14px; cursor: pointer;
+  }
+  .tabs button:hover, .tabs button:focus-visible { color: var(--text); outline: none; }
+  .tabs button.on { color: var(--text); border-bottom-color: var(--known); }
+  .tabs button i { font-style: normal; color: var(--new); margin-left: 6px; }
+  .panel { flex: 1; min-height: 0; overflow-y: auto; padding: 20px; }
+  .panel[hidden] { display: none; }
+  .mind-now { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .mind-now b { display: block; font-weight: 600; }
+  .mind-now span { color: var(--muted); }
+  .mind-now.busy { border-color: rgba(63, 217, 182, 0.55); }
+  .gaps { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .gaps[hidden] { display: none; }
+  .gaps .told-title { margin: 0 0 6px; }
+  .gaps ul { margin: 0; padding: 0 0 0 16px; color: var(--muted); }
+  .gaps li { overflow-wrap: anywhere; }
+  .gaps li b { color: var(--text); font-weight: 600; }
+  .mind-lines { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .mind-lines li { overflow-wrap: anywhere; }
+  .mind-lines time { color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; margin-right: 8px; }
+  .mind-lines .step { color: var(--muted); }
+  .mind-lines .kept { padding: 9px 11px; border-left: 3px solid var(--known); border-radius: 0 10px 10px 0; background: #0c0d0f; }
+  .mind-lines .lost { padding: 9px 11px; border-left: 3px solid var(--new); border-radius: 0 10px 10px 0; background: #0c0d0f; color: var(--muted); }
+  .mind-lines .kept p, .mind-lines .lost p, .mind-lines .step p { margin: 3px 0 0; color: var(--text); }
+  .mind-lines .old { opacity: 0.6; }
+  .mind-lines .me, .mind-lines .him { max-width: 88%; padding: 8px 11px; border-radius: 12px; }
+  .mind-lines .me { align-self: flex-end; background: #1d2126; border-bottom-right-radius: 4px; }
+  .mind-lines .him { align-self: flex-start; background: rgba(63, 217, 182, 0.12); border: 1px solid rgba(63, 217, 182, 0.35); border-bottom-left-radius: 4px; }
+  .mind-lines .me small, .mind-lines .him small { display: block; color: var(--muted); font-size: 11.5px; margin-bottom: 2px; }
+  .mind-lines details { margin-top: 4px; }
+  .mind-lines summary { cursor: pointer; color: var(--muted); }
+  .mind-lines summary:hover { color: var(--text); }
+  .mind-lines pre {
+    margin: 6px 0 0; padding: 9px 10px; background: #0c0d0f; border: 1px solid var(--line); border-radius: 8px;
+    white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--text);
+  }
+  .mind-lines .tag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11.5px; border: 1px solid var(--line); }
+  .mind-lines .tag.yes { color: var(--known); border-color: rgba(63, 217, 182, 0.55); }
+  .mind-lines .tag.no { color: var(--new); border-color: rgba(255, 176, 32, 0.55); }
+  .say { border-top: 1px solid var(--line); padding: 12px 20px 14px; }
+  .say[hidden] { display: none; }
+  .say form { display: flex; gap: 8px; }
+  .say input[type=text] { flex: 1; min-width: 0; margin: 0; }
+  .say p { margin: 0; color: var(--muted); font-size: 13px; }
+  .say p[hidden], .say form[hidden] { display: none; }
+  .say .problem { color: var(--new); margin-top: 6px; }
+  .reads { margin: 0 0 18px; padding: 10px 12px; border-left: 3px solid #6aa7ff; border-radius: 0 10px 10px 0; background: #0c0d0f; }
+  .reads[hidden] { display: none; }
+  .reads .told-title { margin: 0 0 6px; }
+  .reads p { margin: 0 0 6px; overflow-wrap: anywhere; }
+  .reads small { display: block; color: var(--muted); }
+  aside h2 {
+    font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--muted); margin: 0 0 12px; display: flex; justify-content: space-between; gap: 10px;
+  }
+  aside h2[hidden] { display: none; }
+  aside .empty { color: var(--muted); margin: 0 0 26px; }
+  aside .empty[hidden] { display: none; }
+  aside .before-things { margin-bottom: 12px; }
+  .things { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 26px; }
+  .things:empty, .things[hidden] { display: none; }
+  button.more { display: block; width: 100%; margin: 0 0 12px; text-align: left; }
+  button.more[hidden] { display: none; }
+  button.more.closed { margin-bottom: 26px; }
+  .thing {
+    position: relative; border-radius: 9px; overflow: hidden; background: #0c0d0f; padding: 0; border: 0;
+    outline: 1px solid var(--line); opacity: 0.55; transition: opacity .25s, outline-color .25s;
+    cursor: pointer; color: inherit; font: inherit; text-align: left;
+  }
+  .thing.here { opacity: 1; outline: 1.5px solid var(--known); }
+  .thing:hover, .thing:focus-visible { opacity: 1; outline: 1.5px solid #5d646d; }
+  .thing img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .thing span {
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 7px 5px; font-size: 11.5px;
+    display: flex; justify-content: space-between; gap: 6px; font-variant-numeric: tabular-nums;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+  }
+  .thing span b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .thing span i { font-style: normal; color: #b9bdc2; flex: none; }
+  .thing.named span, .thing.asking span { flex-direction: column; gap: 0; }
+  .thing.named span b { color: var(--known); max-width: 100%; }
+  .thing.named span i, .thing.asking span i { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .thing.asking span i { color: var(--new); }
+  .thing em {                 /* marks a name that only the guide model has given */
+    position: absolute; left: 5px; top: 5px; padding: 1px 7px; border-radius: 999px; font-style: normal;
+    font-size: 10.5px; font-weight: 600; color: var(--known); background: rgba(12, 13, 15, 0.82);
+    border: 1px solid rgba(63, 217, 182, 0.55);
+  }
+  .questions { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+  .questions:empty { display: none; }
+  .questions.alone { margin-bottom: 26px; }
+  .question {
+    display: flex; gap: 10px; align-items: center; width: 100%; padding: 8px; border: 0; border-radius: 9px;
+    background: #0c0d0f; outline: 1px solid var(--line); color: inherit; font: inherit; text-align: left; cursor: pointer;
+  }
+  .question:hover, .question:focus-visible { outline: 1.5px solid #5d646d; }
+  .question img { width: 44px; height: 44px; border-radius: 7px; object-fit: cover; flex: none; }
+  .question div { min-width: 0; }
+  .question b { display: block; color: var(--known); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .question span { display: block; overflow-wrap: anywhere; }
+  .diary { list-style: none; margin: 0 0 24px; padding: 0; }
+  .diary li { display: flex; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  .diary time { color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+  button.quiet {
+    background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 8px;
+    padding: 7px 12px; font: inherit; cursor: pointer;
+  }
+  button.quiet:hover, button.quiet:focus-visible { color: var(--text); border-color: #3a3e45; outline: none; }
+
+  dialog {
+    width: min(460px, calc(100vw - 32px)); max-height: calc(100vh - 32px); overflow-y: auto;
+    background: var(--panel); color: var(--text); border: 1px solid #2c3036; border-radius: 16px; padding: 22px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  }
+  dialog::backdrop { background: rgba(6, 7, 8, 0.6); }
+  .about { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
+  .about img { width: 84px; height: 84px; border-radius: 12px; object-fit: cover; background: #0c0d0f; flex: none; }
+  .about h3 { margin: 0 0 3px; font-size: 17px; font-weight: 650; overflow-wrap: anywhere; }
+  .about p { margin: 0; color: var(--muted); }
+  .guide-says { margin: 0 0 18px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); }
+  .guide-says[hidden] { display: none; }
+  .guide-says p { margin: 0; }
+  .guide-says button { margin-top: 9px; }
+  .guide-says button[hidden] { display: none; }
+  .thinks { margin: 0 0 18px; padding: 10px 12px; border-left: 3px solid var(--known); border-radius: 0 10px 10px 0; background: #0c0d0f; }
+  .thinks[hidden] { display: none; }
+  .thinks .told-title { margin: 0 0 6px; }
+  .thinks p { margin: 0; overflow-wrap: anywhere; }
+  .thinks small { display: block; margin-top: 5px; color: var(--muted); }
+  .parts { margin: 0 0 18px; }
+  .parts p { margin: 0 0 8px; color: var(--muted); }
+  .parts div { display: flex; gap: 8px; flex-wrap: wrap; }
+  .parts button { padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: none; cursor: pointer; outline: 1px solid var(--line); opacity: 0.6; }
+  .parts button.picked { outline: 2px solid var(--known); opacity: 1; }
+  .parts img { display: block; width: 48px; height: 48px; object-fit: cover; }
+  form label { display: block; font-weight: 600; margin: 0 0 6px; }
+  form label small { font-weight: 400; color: var(--muted); }
+  form input[type=text], form textarea {
+    width: 100%; background: #0c0d0f; color: var(--text); border: 1px solid #2c3036; border-radius: 9px;
+    padding: 9px 11px; font: inherit; margin-bottom: 6px;
+  }
+  form input[type=text]:focus, form textarea:focus { outline: none; border-color: var(--known); }
+  form textarea { resize: vertical; min-height: 64px; }
+  form .help { color: var(--muted); margin: 0 0 14px; font-size: 13px; }
+  .told { margin: 4px 0 16px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .told li { padding: 7px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  .told li small { display: block; color: var(--muted); }
+  .told-title { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 8px 0 8px; }
+  .asked { margin: 0 0 16px; font-size: 16px; overflow-wrap: anywhere; }
+  .problem { color: var(--new); margin: 0 0 12px; }
+  .problem[hidden] { display: none; }
+  .actions { display: flex; justify-content: flex-end; gap: 8px; }
+  button.go {
+    background: var(--known); color: #05231c; border: 0; border-radius: 8px; padding: 8px 16px;
+    font: inherit; font-weight: 650; cursor: pointer;
+  }
+  button.go:hover, button.go:focus-visible { filter: brightness(1.08); outline: none; }
+
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; }
+    aside { border-left: 0; border-top: 1px solid var(--line); }
+    header p { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Eyes</h1>
+  <p>What he sees, on this laptop only</p>
+  <div class="chips">
+    <span class="chip live off" id="live">Not connected</span>
+    <span class="chip" id="guide-chip" hidden></span>
+    <span class="chip" id="mind-chip" hidden></span>
+    <span class="chip"><b id="things-count">0</b> things known</span>
+    <span class="chip"><b id="named-count">0</b> named</span>
+    <span class="chip"><b id="prints-count">0</b> fingerprints</span>
+  </div>
+</header>
+<main>
+  <section class="stage">
+    <div class="frame">
+      <canvas id="view" width="960" height="540"></canvas>
+      <div class="veil" id="veil">Waiting for his eyes to open&hellip;</div>
+      <div class="toast" id="toast" hidden></div>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background: var(--new)"></i>New: he is looking at it</span>
+      <span><i class="dot" style="background: var(--known)"></i>Known: he has seen it before</span>
+      <span id="legend-guide" hidden><i class="dot hollow"></i>Outlined name: only the guide model has said so</span>
+      <label><input type="checkbox" id="show-known" checked>Show what he already knows</label>
+    </div>
+    <p class="hint" id="hint"><b>You are his guide.</b> Click anything green and tell him what it is.</p>
+  </section>
+  <aside>
+    <div class="tabs" id="tabs" hidden>
+      <button type="button" class="on" id="tab-knows">What he knows</button>
+      <button type="button" id="tab-mind">His mind<i id="mind-fresh" hidden>●</i></button>
+    </div>
+    <div class="panel" id="panel-mind" hidden>
+      <div class="mind-now" id="mind-now"><b id="mind-now-title"></b><span id="mind-now-more"></span></div>
+      <div class="gaps" id="gaps" hidden>
+        <p class="told-title">What he does not know yet</p>
+        <ul id="gaps-list"></ul>
+      </div>
+      <ol class="mind-lines" id="mind-lines"></ol>
+      <p class="empty" id="mind-empty">Nothing yet. This fills as he thinks: what he is handed, what the language model writes, and what he keeps of it.</p>
+    </div>
+    <div class="say" id="say" hidden>
+      <form id="say-form" autocomplete="off" hidden>
+        <input type="text" id="say-text" maxlength="300" placeholder="Say something to him" aria-label="Say something to him">
+        <button type="submit" class="go">Say</button>
+      </form>
+      <p id="say-off" hidden>Talking with him is switched off for now. No language model on this laptop has passed the test for it yet.</p>
+      <p class="problem" id="say-problem" hidden></p>
+    </div>
+    <div class="panel" id="panel-knows">
+    <h2>What he can name <span id="in-view"></span></h2>
+    <p class="empty" id="no-names">Nothing yet. Click something green in his view and tell him what it is.</p>
+    <div class="things" id="named"></div>
+    <h2 id="asking-title" hidden>He wants to know</h2>
+    <div class="questions" id="questions"></div>
+    <p class="empty before-things" id="asking-help" hidden></p>
+    <div class="things" id="asking"></div>
+    <h2 id="unnamed-title" hidden>Seen, but no name yet</h2>
+    <button class="quiet more closed" id="glimpsed-toggle" hidden></button>
+    <div class="things" id="unnamed"></div>
+    <h2>Diary</h2>
+    <ul class="diary" id="diary"></ul>
+    <button class="quiet" id="forget">Forget everything</button>
+    </div>
+  </aside>
+</main>
+
+<dialog id="tell">
+  <div class="about">
+    <img id="tell-thumb" alt="">
+    <div><h3 id="tell-title"></h3><p id="tell-facts"></p></div>
+  </div>
+  <div class="guide-says" id="tell-guide" hidden>
+    <p id="tell-guide-text"></p>
+    <button type="button" class="quiet" id="tell-use-guess" hidden></button>
+  </div>
+  <div class="thinks" id="tell-thinks" hidden>
+    <p class="told-title">What he thinks</p>
+    <p id="tell-thought"></p>
+    <small id="tell-thought-when"></small>
+  </div>
+  <div class="reads" id="tell-reads" hidden>
+    <p class="told-title">What he read about the word</p>
+    <div id="tell-read"></div>
+    <button type="button" class="quiet" id="tell-unread">This is not about it</button>
+  </div>
+  <div class="parts" id="tell-parts" hidden>
+    <p id="tell-parts-text"></p>
+    <div id="tell-parts-list"></div>
+  </div>
+  <form id="tell-form" autocomplete="off">
+    <label for="tell-name">What is this?</label>
+    <input type="text" id="tell-name" maxlength="60" list="tell-names" placeholder="a mug, the window, Sam">
+    <datalist id="tell-names"></datalist>
+    <p class="help">Give two things the same name and he treats them as one.</p>
+    <label for="tell-note">Tell him more <small>(optional)</small></label>
+    <textarea id="tell-note" maxlength="500" placeholder="What it is for, why it is here, who uses it"></textarea>
+    <label for="tell-by">Your name <small>(so he knows who told him)</small></label>
+    <input type="text" id="tell-by" maxlength="40" required>
+    <div id="tell-told-wrap" hidden>
+      <p class="told-title">What he has been told about it</p>
+      <ul class="told" id="tell-told"></ul>
+    </div>
+    <p class="problem" id="tell-problem" hidden></p>
+    <div class="actions">
+      <button type="button" class="quiet" id="tell-cancel">Cancel</button>
+      <button type="submit" class="go">Tell him</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="answer">
+  <div class="about">
+    <img id="answer-thumb" alt="">
+    <div><h3 id="answer-title"></h3><p>He asks you</p></div>
+  </div>
+  <form id="answer-form" autocomplete="off">
+    <p class="asked" id="answer-question"></p>
+    <label for="answer-text">Your answer</label>
+    <textarea id="answer-text" maxlength="500" placeholder="A sentence or two is enough"></textarea>
+    <label for="answer-by">Your name <small>(so he knows who told him)</small></label>
+    <input type="text" id="answer-by" maxlength="40" required>
+    <p class="problem" id="answer-problem" hidden></p>
+    <div class="actions">
+      <button type="button" class="quiet" id="answer-skip" title="He drops this question and does not ask it again">Skip this question</button>
+      <button type="button" class="quiet" id="answer-cancel">Cancel</button>
+      <button type="submit" class="go">Answer</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+const canvas = $('view'), ctx = canvas.getContext('2d');
+const NEW = '#ffb020', KNOWN = '#3fd9b6';
+const RESTART = 'Restart his eyes to use this: press Ctrl+C in the black window, then start him again.';
+let latest = null, painting = false, version = -1, inView = '', lastLook = null;
+let memory = { things: [], concepts: [], diary: [] }, subject = null, toastTimer = 0;
+// What the guide model is doing: 'ready', 'loading', 'failed', 'none', or undefined from an older copy of his eyes.
+let guideState, guideShown = null, showGlimpsed = false, others = [];   // others: nameless things that are not questions
+// His inner voice: 'ready', 'loading', 'failed', 'none' (no language model), 'off', or undefined from an older copy.
+let mindState, asked = null;      // asked: the name whose question is being answered
+const mindChip = { ready: 'Inner voice ready', loading: 'Inner voice loading…', failed: 'Inner voice did not load', none: 'No language model' };
+function showMind() {
+  const chip = $('mind-chip');
+  chip.hidden = !mindChip[mindState];
+  chip.textContent = mindChip[mindState] || '';
+  chip.className = mindState === 'ready' ? 'chip live' : 'chip';
+}
+
+const guideChip = { ready: 'Guide model ready', loading: 'Guide model loading…', failed: 'Guide model did not load', none: 'No guide model' };
+function showGuide() {
+  const marked = memory.concepts.some(c => c.guide_only);
+  const key = guideState + '|' + marked;
+  if (key === guideShown) return;
+  guideShown = key;
+  const chip = $('guide-chip'), helping = guideState === 'ready' || guideState === 'loading';
+  chip.hidden = guideState === undefined;
+  chip.textContent = guideChip[guideState] || '';
+  chip.className = guideState === 'ready' ? 'chip live' : 'chip';
+  $('legend-guide').hidden = !(helping || marked);
+  const lead = document.createElement('b');
+  lead.textContent = helping ? 'The guide model names what it is sure of.' : 'You are his guide.';
+  $('hint').replaceChildren(lead, helping ? ' Click anything green to agree, to correct it, or to name what it could not.'
+                                          : ' Click anything green and tell him what it is.');
+  $('asking-help').textContent = guideState === 'ready'
+    ? 'These stayed in view and the guide model was not sure. Click one to tell him.'
+    : 'These stayed in view. Click one to tell him what it is.';
+}
+
+const veilText = {
+  waking: 'Opening his eyes…',
+  no_camera: 'He cannot reach the camera. Is another app using it?',
+  dark: 'Everything is dark. Is the camera cover closed?',
+  closed: 'His eyes are closed.',
+};
+
+function connect() {
+  const stream = new EventSource('/stream');
+  stream.onmessage = e => { latest = JSON.parse(e.data); if (!painting) paint(); };
+  stream.onerror = () => {
+    $('live').classList.add('off'); $('live').textContent = 'Not connected';
+    $('veil').hidden = false; $('veil').textContent = 'His eyes are closed. Start the program to open them.';
+  };
+}
+
+function decode(jpg) {
+  return new Promise((done, fail) => {
+    const img = new Image();
+    img.onload = () => done(img); img.onerror = fail;
+    img.src = 'data:image/jpeg;base64,' + jpg;
+  });
+}
+
+async function paint() {
+  painting = true;
+  while (latest) {
+    const look = latest; latest = null;
+    const seeing = look.state === 'seeing';
+    $('veil').hidden = seeing;
+    if (!seeing) $('veil').textContent = veilText[look.state] || '';
+    $('live').classList.toggle('off', !seeing);
+    $('live').textContent = seeing ? `Looking ${Math.round(look.rate)} times a second` : 'Not looking';
+    if (seeing) {
+      $('things-count').textContent = look.things.toLocaleString();
+      $('prints-count').textContent = look.prints.toLocaleString();
+      if (look.guide !== guideState) { guideState = look.guide; version = -1; }
+      if (look.mind !== mindState) { mindState = look.mind; showMind(); }
+      showGuide();
+      if (look.version !== version) { version = look.version; loadMemory(); }
+      const here = look.in_view.join(',');
+      if (here !== inView) { inView = here; markInView(); }
+    }
+    if (look.jpg) {
+      try { lastLook = { img: await decode(look.jpg), look }; draw(); } catch (e) {}
+    }
+  }
+  painting = false;
+}
+
+function draw() {
+  if (!lastLook) return;
+  const { img, look } = lastLook;
+  const box = canvas.getBoundingClientRect(), ratio = window.devicePixelRatio || 1;
+  const w = Math.round(box.width * ratio), h = Math.round(box.height * ratio);
+  if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+  ctx.drawImage(img, 0, 0, w, h);
+  if (look.state !== 'seeing') return;
+  const placed = [];
+  if ($('show-known').checked) {
+    // A thing he only glimpsed (lasting === false) gets a faint outline and no tag. An older copy of his eyes
+    // does not say which things lasted, so there every thing keeps its number.
+    const named = look.known.filter(k => k.name), numbered = look.known.filter(k => !k.name);
+    for (const k of numbered) shape(k.polys, w, h, KNOWN, 0.04, 1.25 * ratio, k.lasting === false ? 0.3 : 0.6);
+    for (const k of named) shape(k.polys, w, h, KNOWN, 0.08, 1.75 * ratio, 0.95);
+    for (const k of named) tag(k.at, w, h, ratio, short(k.name), KNOWN, k.guide ? 'guide' : 'named', placed);
+    for (const k of numbered) if (k.lasting !== false) tag(k.at, w, h, ratio, '#' + k.id, KNOWN, 'numbered', placed);
+  }
+  for (const n of look.new) shape(n.polys, w, h, NEW, 0.16, 2 * ratio, 1);
+  for (const n of look.new) tag(n.at, w, h, ratio, 'new', NEW, n.progress, placed);
+}
+
+const short = name => name.length > 24 ? name.slice(0, 23) + '…' : name;
+
+function shape(polys, w, h, color, fill, line, strength) {
+  ctx.beginPath();
+  for (const poly of polys) {
+    poly.forEach(([x, y], i) => i ? ctx.lineTo(x * w, y * h) : ctx.moveTo(x * w, y * h));
+    ctx.closePath();
+  }
+  ctx.globalAlpha = fill; ctx.fillStyle = color; ctx.fill('evenodd');
+  ctx.globalAlpha = strength; ctx.strokeStyle = color; ctx.lineWidth = line; ctx.lineJoin = 'round'; ctx.stroke();
+  ctx.globalAlpha = 1;
+}
+
+// kind is 'named' (solid: a person has said so), 'guide' (outlined: only the guide model has), 'numbered',
+// or a number from 0 to 1: how far he is through looking at a new thing
+function tag(at, w, h, ratio, text, color, kind, placed) {
+  const looking = typeof kind === 'number', solid = looking || kind === 'named';
+  const size = 12 * ratio, pad = 7 * ratio, ring = looking ? 15 * ratio : 0;
+  ctx.font = `600 ${size}px "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif`;
+  const bw = ctx.measureText(text).width + pad * 2 + ring, bh = size + pad * 1.2;
+  let x = Math.min(Math.max(at[0] * w - bw / 2, 4), w - bw - 4);
+  let y = Math.min(Math.max(at[1] * h - bh / 2, 4), h - bh - 4);
+  for (let tries = 0; tries < 6 && placed.some(p => x < p.x + p.w && x + bw > p.x && y < p.y + p.h && y + bh > p.y); tries++) {
+    y = Math.min(y + bh + 2 * ratio, h - bh - 4);
+  }
+  placed.push({ x, y, w: bw, h: bh });
+  ctx.beginPath(); ctx.roundRect(x, y, bw, bh, bh / 2);
+  ctx.fillStyle = solid ? color : 'rgba(12, 13, 15, 0.78)'; ctx.fill();
+  if (!solid) { ctx.strokeStyle = color; ctx.globalAlpha = 0.55; ctx.lineWidth = ratio; ctx.stroke(); ctx.globalAlpha = 1; }
+  ctx.fillStyle = looking ? '#1a1300' : solid ? '#05231c' : color; ctx.textBaseline = 'middle';
+  ctx.fillText(text, x + pad + ring, y + bh / 2 + ratio * 0.5);
+  if (looking) {      // a small ring that fills while he looks at the new thing
+    const cx = x + pad + 4.5 * ratio, cy = y + bh / 2, r = 4.5 * ratio;
+    ctx.lineWidth = 2 * ratio;
+    ctx.strokeStyle = 'rgba(26, 19, 0, 0.25)'; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = '#1a1300'; ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * kind); ctx.stroke();
+  }
+}
+
+const clock = t => new Date(t * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+const day = t => new Date(t * 1000).toLocaleString([], { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+function ago(seconds) {
+  if (seconds < 90) return `${Math.round(seconds)} seconds`;
+  if (seconds < 5400) return `${Math.round(seconds / 60)} minutes`;
+  if (seconds < 129600) return `${Math.round(seconds / 3600)} hours`;
+  return `${Math.round(seconds / 86400)} days`;
+}
+function diaryLine(entry) {
+  switch (entry.event) {
+    case 'first_saw': return `First saw thing #${entry.thing}`;
+    case 'saw_again': return `Saw #${entry.thing} again after ${ago(entry.away)}`;
+    case 'told':
+      if (entry.source === 'guide') return `The guide model named #${entry.thing} “${entry.name}”`;
+      if (entry.confirmed) return `${entry.by} agreed #${entry.thing} is “${entry.name}”`;
+      return entry.renamed ? `${entry.by} told him #${entry.thing} is “${entry.name}”`
+                           : `${entry.by} told him more about “${entry.name}”`;
+    case 'asked': return `He asked about “${entry.name}”: ${entry.question}`;
+    case 'answered': return `${entry.by} answered his question about “${entry.name}”`;
+    case 'skipped_question': return `His question about “${entry.name}” was skipped`;
+    case 'thought': return `He thought about “${entry.name}”: ${entry.text}`;
+    case 'read': return entry.from ? `Reading about “${entry.from}” he looked up “${entry.name}”` : `He read about “${entry.name}” in his library`;
+    case 'unread': return `He was told the page “${entry.title}” is not about “${entry.name}” and let it go`;
+    case 'guide_unsure': return `The guide model was not sure about #${entry.thing}` + (entry.guess ? `. Its guess: “${entry.guess}”` : '');
+    case 'opened_eyes': return 'Opened his eyes';
+    case 'closed_eyes': return 'Closed his eyes';
+    case 'forgot_everything': return 'Forgot everything';
+    case 'memory_full': return 'His memory is full. New things are no longer kept';
+    default: return entry.event;
+  }
+}
+
+const thingById = id => memory.things.find(t => t.id === id);
+const conceptOf = thing => thing && memory.concepts.find(c => c.id === thing.concept);
+const thumb = thing => `/thumb/${thing.id}?v=${Math.round(thing.first_seen)}`;
+// Has only the guide model said what this thing is called?
+function namedByGuide(thing) {
+  const concept = conceptOf(thing);
+  const said = concept ? concept.told.filter(e => e.naming && e.thing === thing.id) : [];
+  return said.length > 0 && said.every(e => e.source === 'guide');
+}
+
+// Cards already on the page are kept and reused, so their pictures are not fetched again at every change.
+let cards = new Map(), cardsInUse = new Map();
+
+// kind: 'named' (a person has said so), 'guide' (only the guide model has), 'asking' (he wants to know), or ''
+function card(thing, name, detail, ids, kind) {
+  const key = JSON.stringify([thing.id, Math.round(thing.first_seen), name, detail, ids, kind]);
+  const kept = cards.get(key) || cardsInUse.get(key);
+  if (kept) { cardsInUse.set(key, kept); return kept; }
+  const button = document.createElement('button');
+  cardsInUse.set(key, button);
+  button.type = 'button'; button.className = 'thing' + (name ? ' named' : '') + (kind === 'asking' ? ' asking' : '');
+  button.dataset.ids = ids.join(',');
+  button.title = kind === 'guide' ? `${name}: named by the guide model. Click to agree or correct it.` : name || `Thing #${thing.id}`;
+  const img = document.createElement('img'); img.src = thumb(thing); img.alt = '';
+  const label = document.createElement('span'), strong = document.createElement('b'), soft = document.createElement('i');
+  strong.textContent = name || '#' + thing.id; soft.textContent = detail;
+  label.append(strong, soft); button.append(img, label);
+  if (kind === 'guide') button.append(Object.assign(document.createElement('em'), { textContent: 'guide' }));
+  button.addEventListener('click', () => openTell(thing.id));
+  return button;
+}
+
+function listGlimpsed(glimpsed) {
+  const old = guideState === undefined, count = glimpsed.length, open = old || showGlimpsed;
+  $('unnamed-title').hidden = !old || count === 0;
+  $('glimpsed-toggle').hidden = old || count === 0;
+  $('glimpsed-toggle').classList.toggle('closed', !open);
+  $('glimpsed-toggle').textContent = `${open ? 'Hide' : 'Show'} the ${count.toLocaleString()} other thing${count === 1 ? '' : 's'} he has seen`;
+  // while they are out of sight their pictures are not loaded
+  $('unnamed').replaceChildren(...(open ? glimpsed.map(t => card(t, null, `seen ${t.times_seen}×`, [t.id], '')) : []));
+}
+
+async function loadMemory() {
+  const fresh = await (await fetch('/memory')).json();
+  fresh.concepts = fresh.concepts || [];          // an older copy of his eyes does not send names
+  memory = fresh;
+  const named = [];
+  for (const concept of memory.concepts) {
+    const parts = concept.things.map(thingById).filter(Boolean);
+    if (parts.length) named.push(card(parts[0], concept.name, parts.length > 1 ? `${parts.length} parts` : `seen ${parts[0].times_seen}×`,
+                                      parts.map(p => p.id), concept.guide_only ? 'guide' : 'named'));
+  }
+  // Nameless things: the ones that stayed or came back are his questions, and the rest are kept out of the way.
+  // With a guide model at work, a thing becomes a question for you only once the model has had its try.
+  // An older copy of his eyes does not say which is which, so there they are all listed as before.
+  const nameless = memory.things.filter(t => !conceptOf(t)), old = guideState === undefined;
+  const helping = guideState === 'ready' || guideState === 'loading';
+  const isQuestion = t => !old && t.lasting && (!helping || t.asks >= 1);
+  const asking = nameless.filter(isQuestion);
+  others = nameless.filter(t => !isQuestion(t));
+  $('named').replaceChildren(...named);
+  $('asking').replaceChildren(...asking.map(t => card(t, null, t.guess && t.guess.name ? `“${t.guess.name}”?` : `seen ${t.times_seen}×`, [t.id], 'asking')));
+  // The questions he asks about things that have a name: one per name, answered or skipped in their own box.
+  const questions = [];
+  for (const concept of memory.concepts) {
+    const open = (concept.questions || []).find(q => q.state === 'open');
+    const part = concept.things.map(thingById).find(Boolean);
+    if (!open || !part) continue;
+    const button = document.createElement('button'), img = document.createElement('img'), text = document.createElement('div');
+    button.type = 'button'; button.className = 'question'; button.title = 'Click to answer, or to skip it';
+    img.src = thumb(part); img.alt = '';
+    text.append(Object.assign(document.createElement('b'), { textContent: concept.name }),
+                Object.assign(document.createElement('span'), { textContent: open.q }));
+    button.append(img, text);
+    button.addEventListener('click', () => openAnswer(concept.id));
+    questions.push(button);
+  }
+  $('questions').replaceChildren(...questions);
+  $('questions').classList.toggle('alone', asking.length === 0);
+  $('asking-title').hidden = asking.length === 0 && questions.length === 0;
+  $('asking-help').hidden = asking.length === 0;
+  listGlimpsed(others);
+  $('no-names').hidden = named.length > 0;
+  $('named-count').textContent = named.length.toLocaleString();
+  cards = cardsInUse; cardsInUse = new Map();     // cards no longer shown are let go
+  showGuide();
+  $('diary').replaceChildren(...memory.diary.slice(0, 40).map(entry => {
+    const li = document.createElement('li'), time = document.createElement('time');
+    time.textContent = clock(entry.t);
+    li.append(time, diaryLine(entry));
+    return li;
+  }));
+  markInView();
+  if ($('tell').open) fillTell(false);
+  if ($('answer').open) fillAnswer();
+}
+
+function markInView() {
+  const here = new Set(inView ? inView.split(',') : []);
+  let count = 0;
+  for (const card of [...$('named').children, ...$('asking').children, ...$('unnamed').children]) {
+    const on = card.dataset.ids.split(',').some(id => here.has(id));
+    card.classList.toggle('here', on);
+    if (on && card.classList.contains('named')) count++;
+  }
+  $('in-view').textContent = count ? `${count} in view` : '';
+}
+
+function toast(text) {
+  $('toast').textContent = text; $('toast').hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { $('toast').hidden = true; }, 4500);
+}
+
+// -- being his guide ---------------------------------------------------------
+canvas.addEventListener('click', async event => {
+  if (!lastLook || lastLook.look.state !== 'seeing') return;
+  const box = canvas.getBoundingClientRect();
+  const x = (event.clientX - box.left) / box.width, y = (event.clientY - box.top) / box.height;
+  let answer;
+  try { answer = await fetch(`/at?x=${x.toFixed(4)}&y=${y.toFixed(4)}`); } catch (e) { return; }
+  if (answer.status === 404) return toast(RESTART);
+  if (!answer.ok) return;
+  const found = await answer.json();
+  if (found.thing !== null) openTell(found.thing);
+  else if (found.new) toast('He is still looking at that. Wait until it turns green.');
+});
+
+function openTell(id) {
+  if (!thingById(id)) return;
+  subject = id;
+  $('tell-by').value = localStorage.getItem('eyes.guide') || '';
+  $('tell-note').value = '';
+  $('tell-problem').hidden = true;
+  fillTell(true);
+  if (!$('tell').open) $('tell').showModal();
+  ($('tell-by').value ? $('tell-name') : $('tell-by')).focus();
+}
+
+function fillTell(resetName) {
+  const thing = thingById(subject);
+  if (!thing) return $('tell').close();
+  const concept = conceptOf(thing);
+  $('tell-thumb').src = thumb(thing);
+  $('tell-title').textContent = concept ? concept.name : `Thing #${thing.id}`;
+  $('tell-facts').textContent = `First seen ${day(thing.first_seen)} · seen ${thing.times_seen}×`;
+  if (resetName) $('tell-name').value = concept ? concept.name : '';
+  // what the guide model made of it, kept apart from what people have said
+  const guess = thing.guess, byGuide = namedByGuide(thing);
+  $('tell-guide').hidden = !(byGuide || (!concept && guess));
+  if (!$('tell-guide').hidden) {
+    const says = [];
+    if (byGuide) says.push(`The guide model named this${guess ? `, ${Math.round(guess.sure * 100)}% sure` : ''}. Press Tell him to agree, or type the right name.`);
+    else says.push(guess.name ? `The guide model was not sure what this is. Its guess: “${guess.name}”.` : 'The guide model could not name this.');
+    if (guess && guess.line) says.push(`It describes it as “${guess.line}”.`);
+    $('tell-guide-text').textContent = says.join(' ');
+    $('tell-use-guess').hidden = byGuide || !guess.name;
+    $('tell-use-guess').textContent = guess && guess.name ? `Use “${guess.name}”` : '';
+  }
+  // his own thought about the name, written by the language model from what people told him
+  const thought = concept && concept.thought;
+  $('tell-thinks').hidden = !thought;
+  if (thought) {
+    const older = (memory.stale || []).includes(concept.id);
+    $('tell-thought').textContent = thought.text;
+    $('tell-thought-when').textContent = `Written ${day(thought.t)}` + (older ? ', before the last thing he was told' : ', from what he was told');
+  }
+  // what his library says under this name, and under the words he met there: about the word, not about this very thing
+  const read = concept && concept.read && concept.read.text ? concept.read : null;
+  $('tell-reads').hidden = !read;
+  if (read) {
+    const pages = [read, ...(read.met || [])].map(page => {
+      const p = document.createElement('p'), small = document.createElement('small');
+      small.textContent = `${WIKI[page.wiki] || 'His library'}, page “${page.title}”` + (page === read ? '' : ', a word he met there');
+      p.append(page.text, small);
+      return p;
+    });
+    $('tell-read').replaceChildren(...pages);
+  }
+  $('tell-names').replaceChildren(...memory.concepts.map(c => Object.assign(document.createElement('option'), { value: c.name })));
+  const parts = concept ? concept.things.map(thingById).filter(Boolean) : [];
+  $('tell-parts').hidden = parts.length < 2;
+  if (parts.length > 1) {
+    $('tell-parts-text').textContent = `He sees this as ${parts.length} parts. A new name moves only the part picked here.`;
+    $('tell-parts-list').replaceChildren(...parts.map(part => {
+      const button = document.createElement('button'), img = document.createElement('img');
+      button.type = 'button'; button.className = part.id === subject ? 'picked' : ''; button.title = `Part #${part.id}`;
+      img.src = thumb(part); img.alt = `Part ${part.id}`; button.append(img);
+      button.addEventListener('click', () => { subject = part.id; fillTell(false); });
+      return button;
+    }));
+  }
+  // what people told him, line by line; what the guide model said about its parts, in one line
+  const told = concept ? concept.told : [];
+  const fromPeople = told.filter(entry => entry.source !== 'guide'), fromGuide = told.filter(entry => entry.source === 'guide');
+  const lines = fromPeople.map(entry => {
+    const li = document.createElement('li'), small = document.createElement('small');
+    small.textContent = `${day(entry.t)} · ${entry.by}` + (entry.q ? ` · when he asked “${entry.q}”` : '');
+    li.append(entry.text, small);
+    return li;
+  });
+  if (fromGuide.length) {
+    const li = document.createElement('li'), small = document.createElement('small');
+    const parts = new Set(fromGuide.map(entry => entry.thing)).size;
+    small.textContent = `${day(fromGuide[fromGuide.length - 1].t)} · the guide model, not a person`;
+    li.append(parts > 1 ? `This is “${concept.name}” (said of ${parts} parts).` : `This is “${concept.name}”.`, small);
+    lines.push(li);
+  }
+  $('tell-told-wrap').hidden = lines.length === 0;
+  $('tell-told').replaceChildren(...lines);
+}
+
+// The page he read is about another meaning of the word, or the name is this thing's own: he lets it go.
+$('tell-unread').addEventListener('click', async () => {
+  const concept = conceptOf(thingById(subject));
+  const problem = text => { $('tell-problem').textContent = text; $('tell-problem').hidden = false; };
+  if (!concept) return;
+  let answer;
+  try {
+    answer = await fetch('/unread', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                                     body: JSON.stringify({ concept: concept.id }) });
+  } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
+  if (answer.status === 404) return problem(RESTART);
+  if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in. Try again.');
+  $('tell-reads').hidden = true;
+});
+
+$('tell-cancel').addEventListener('click', () => $('tell').close());
+$('tell-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const thing = thingById(subject), concept = conceptOf(thing);
+  const name = $('tell-name').value.trim(), note = $('tell-note').value.trim(), by = $('tell-by').value.trim();
+  const problem = text => { $('tell-problem').textContent = text; $('tell-problem').hidden = false; };
+  if (!name) return problem('Give it a name first.');
+  const sameName = concept && concept.name.trim().toLowerCase() === name.toLowerCase();
+  const agreeing = sameName && namedByGuide(thing);       // the same name again is how you agree with the guide model
+  if (sameName && !note && !agreeing) return $('tell').close();
+  localStorage.setItem('eyes.guide', by);
+  let answer;
+  try {
+    answer = await fetch('/tell', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                                   body: JSON.stringify({ thing: subject, name: sameName && !agreeing ? '' : name, note, by }) });
+  } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
+  if (answer.status === 404) return problem(RESTART);
+  if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in. Try again.');
+  $('tell').close();
+});
+
+// -- answering his questions -------------------------------------------------
+function openAnswer(id) {
+  asked = id;
+  $('answer-by').value = localStorage.getItem('eyes.guide') || '';
+  $('answer-text').value = '';
+  $('answer-problem').hidden = true;
+  if (!fillAnswer()) return;
+  if (!$('answer').open) $('answer').showModal();
+  ($('answer-by').value ? $('answer-text') : $('answer-by')).focus();
+}
+
+// False, and the box closes, when the question is no longer waiting (answered, or the thing was renamed).
+function fillAnswer() {
+  const concept = memory.concepts.find(c => c.id === asked);
+  const open = concept && (concept.questions || []).find(q => q.state === 'open');
+  const part = concept && concept.things.map(thingById).find(Boolean);
+  if (!open || !part) { if ($('answer').open) $('answer').close(); return false; }
+  $('answer-thumb').src = thumb(part);
+  $('answer-title').textContent = concept.name;
+  $('answer-question').textContent = open.q;
+  return true;
+}
+
+async function sendAnswer(text) {
+  const by = $('answer-by').value.trim();
+  const problem = said => { $('answer-problem').textContent = said; $('answer-problem').hidden = false; };
+  if (by) localStorage.setItem('eyes.guide', by);
+  let answer;
+  try {
+    answer = await fetch('/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                                     body: JSON.stringify({ concept: asked, text, by }) });
+  } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
+  if (answer.status === 404) return problem(RESTART);
+  if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in. Try again.');
+  $('answer').close();
+}
+
+$('answer-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const text = $('answer-text').value.trim();
+  if (text) return sendAnswer(text);
+  $('answer-problem').textContent = 'Type an answer, or skip the question.'; $('answer-problem').hidden = false;
+});
+$('answer-skip').addEventListener('click', () => sendAnswer(''));
+$('answer-cancel').addEventListener('click', () => $('answer').close());
+
+$('tell-use-guess').addEventListener('click', () => {
+  const thing = thingById(subject);
+  if (thing && thing.guess) { $('tell-name').value = thing.guess.name; $('tell-name').focus(); }
+});
+$('glimpsed-toggle').addEventListener('click', () => {
+  showGlimpsed = !showGlimpsed;
+  listGlimpsed(others);
+  markInView();
+});
+$('show-known').addEventListener('change', draw);
+window.addEventListener('resize', draw);
+$('forget').addEventListener('click', async () => {
+  if (!confirm('Set aside everything he knows and start again from nothing?\n\nHis memory is moved to a dated folder inside memory\\forgotten, not deleted.')) return;
+  await fetch('/forget', { method: 'POST' });
+});
+
+// -- the view into his mind, and talking with him -----------------------------
+// Each line comes from his own program: what the language model was handed, what it wrote, and what became of it.
+const WIKI = { simple: 'Simple English Wikipedia', en: 'English Wikipedia' };
+const whyDropped = { form: 'not in the form asked for', cut: 'cut off before the end', who: 'mixed up who is who',
+                     again: 'all but a question he asked before' };
+let mindLast = 0, mindBorn = null, mindTab = false, mindTimer = 0, mindNow = null, mindSeen = false;
+const el = (tag, props, ...kids) => { const node = Object.assign(document.createElement(tag), props || {}); node.append(...kids); return node; };
+const about = name => name ? ` about “${name}”` : '';
+
+function showTab(mind) {
+  mindTab = mind;
+  $('tab-mind').classList.toggle('on', mind); $('tab-knows').classList.toggle('on', !mind);
+  $('panel-mind').hidden = !mind; $('panel-knows').hidden = mind; $('say').hidden = !mind;
+  if (mind) { $('mind-fresh').hidden = true; $('panel-mind').scrollTop = $('panel-mind').scrollHeight; }
+}
+$('tab-mind').addEventListener('click', () => showTab(true));
+$('tab-knows').addEventListener('click', () => showTab(false));
+
+function folded(summary, text) {
+  return el('details', null, el('summary', { textContent: summary }), el('pre', { textContent: text }));
+}
+
+function mindLine(line) {
+  const li = el('li'), when = el('time', { textContent: line.old ? day(line.t) : clock(line.t) });
+  const job = { thought: 'write a thought', question: 'think of a question', reply: 'answer you' }[line.what];
+  switch (line.kind) {
+    case 'heard':
+      li.className = 'me'; li.append(el('small', { textContent: `${line.by || 'You'} · ${when.textContent}` }), line.text); break;
+    case 'said':
+      li.className = 'him'; li.append(el('small', { textContent: `He · ${when.textContent}` }), line.text); break;
+    case 'handed':
+      li.className = 'step';
+      li.append(when, line.what === 'reply' ? 'He was handed his notes to answer you.' : `He was handed his notes${about(line.name)} to ${job}.`,
+                folded('What he was handed', line.notes));
+      break;
+    case 'wrote':
+      li.className = 'step';
+      li.append(when, 'The language model wrote' + (line.attempt > 1 ? ' on a second try' : ''),
+                el('span', { className: 'tag ' + (line.kept ? 'yes' : 'no'), textContent: line.kept ? 'usable' : 'dropped: ' + (whyDropped[line.why] || 'not usable') }),
+                el('pre', { textContent: line.text }));
+      if (line.what === 'question' && line.kept) li.append(el('small', { textContent: 'Only the QUESTION line is kept. The THOUGHT line above it is scratch work and is thrown away.' }));
+      break;
+    case 'kept':
+      li.className = 'kept';
+      li.append(when, line.what === 'thought' ? `He keeps a thought${about(line.name)}` : `He asks you${about(line.name)}` + (line.set ? ' (his set first question, no language model)' : ''),
+                el('p', { textContent: line.text }));
+      break;
+    case 'lost': {
+      li.className = 'lost';
+      const said = line.why === 'no_voice' ? 'He has no language model running, so he cannot answer.'
+        : line.what === 'reply' ? 'He had no usable answer, so he says nothing rather than make something up.'
+        : line.why === 'told_more' ? `He was told more${about(line.name)} in the meantime, so this ${line.what} is dropped.`
+        : line.what === 'thought' ? `He keeps no thought${about(line.name)} this time.` : `He found no usable question${about(line.name)}.`;
+      li.append(when, said); break;
+    }
+    case 'read':
+      li.className = 'kept';
+      li.append(when, line.from ? `Reading about “${line.from}” he met “${line.name}” and looked it up`
+                                : `He read about “${line.name}” in his library`,
+                el('p', { textContent: line.text }),
+                el('small', { className: 'step', textContent: `${WIKI[line.wiki] || 'His library'}, page “${line.title}”` }));
+      break;
+    case 'sought':
+      li.className = 'lost';
+      li.append(when, line.why === 'many' ? `His library has many meanings for “${line.name}”, so he read none of them.`
+        : line.why === 'name' ? `He does not look up “${line.name}”: the guide model sees a person there, so he takes it for someone's name.`
+        : line.why === 'pet' ? `He does not look up “${line.name}”: the guide model sees an animal there, so he takes it for the animal's own name.`
+        : line.why === 'wrong' ? `You told him the page he read was not about “${line.name}”, so he let it go.`
+        : line.why === 'person' ? `His library's page for “${line.name}” is about a person, so he left it alone.`
+        : `He found nothing about “${line.name}” in his library.`);
+      break;
+    case 'voice':
+      li.className = 'step'; li.append(when, line.state === 'ready' ? 'His inner voice is ready.' : 'His inner voice did not load.'); break;
+    case 'library':
+      li.className = 'step'; li.append(when, line.state === 'ready' ? `His library is open: ${Number(line.pages || 0).toLocaleString()} pages.` : 'His library could not be opened.'); break;
+    default:
+      return null;
+  }
+  if (line.old) li.classList.add('old');
+  return li;
+}
+
+function showMindNow() {
+  const view = mindNow, box = $('mind-now');
+  if (!view) return;
+  const doing = view.doing, wait = doing ? Math.max(0, Math.round(Date.now() / 1000 - doing.since)) : 0;
+  const idle = { loading: 'His inner voice is loading…', failed: 'His inner voice did not load', none: 'He has no language model',
+                 off: 'His inner voice is switched off' }[view.state];
+  box.classList.toggle('busy', !!doing);
+  if (doing) {
+    $('mind-now-title').textContent = doing.what === 'reply' ? 'Working on his answer to you…'
+      : doing.what === 'thought' ? `Writing a thought about “${doing.name}”…` : `Thinking of a question about “${doing.name}”…`;
+    $('mind-now-more').textContent = `${wait} s so far. The language model is writing.`;
+  } else {
+    $('mind-now-title').textContent = idle || 'Quiet right now';
+    $('mind-now-more').textContent = idle ? 'He asks only his set first question about each name and writes no thoughts.'
+      : view.unanswered ? 'He heard you and answers as soon as he can.'
+      : view.open >= view.open_most ? `${view.open} of his questions wait for you. He asks no more until one is answered or skipped.`
+      : view.rest > 0 ? `He may ask his next question in ${view.rest} s, about something you named that is in view.`
+      : 'He thinks when you tell him something, and asks about things you named when they are in view.';
+  }
+}
+
+// What he does not know yet, counted by his program straight from his memory. No language model has a hand in it.
+let gapsShown = '';
+function showGaps(gaps) {
+  const key = JSON.stringify(gaps || null);
+  if (key === gapsShown) return;
+  gapsShown = key;
+  const lines = [], names = list => list.map(name => el('b', { textContent: `“${name}”` })).flatMap((b, i) => i ? [', ', b] : [b]);
+  const say = (before, list, after) => { if (list && list.length) lines.push(el('li', null, before, ...names(list), after)); };
+  if (gaps) {
+    say('He waits for your answer about ', gaps.waiting, '.');
+    say('He has a name and nothing more for ', gaps.nothing, '.');
+    say('His library has too many meanings to choose from for ', gaps.many, '.');
+    if (gaps.guessed) lines.push(el('li', null, `${gaps.guessed} name${gaps.guessed === 1 ? ' comes' : 's come'} only from the guide model. He asks and reads nothing about ${gaps.guessed === 1 ? 'it' : 'those'} until you agree.`));
+    if (gaps.nameless) lines.push(el('li', null, `${gaps.nameless} thing${gaps.nameless === 1 ? '' : 's'} he keeps seeing ${gaps.nameless === 1 ? 'has' : 'have'} no name yet.`));
+  }
+  $('gaps').hidden = lines.length === 0;
+  $('gaps-list').replaceChildren(...lines);
+}
+
+async function pollMind() {
+  clearTimeout(mindTimer);
+  try {
+    const answer = await fetch('/mind?after=' + mindLast);
+    if (answer.status === 404) return;                      // an older copy of his eyes has no view into his mind
+    if (answer.ok) {
+      const view = await answer.json();
+      if (!mindSeen) { mindSeen = true; $('tabs').hidden = false; }
+      if (view.born !== mindBorn || view.last < mindLast) {      // he forgot everything, or was started again: nothing of before stays on the page
+        const shown = mindLast > 0;
+        mindBorn = view.born; mindLast = 0; $('mind-lines').replaceChildren(); $('mind-fresh').hidden = true;
+        if (shown) return pollMind();
+      }
+      const panel = $('panel-mind'), atEnd = panel.scrollHeight - panel.scrollTop - panel.clientHeight < 60;
+      const fresh = view.lines.map(mindLine).filter(Boolean);
+      $('mind-lines').append(...fresh);
+      while ($('mind-lines').children.length > 200) $('mind-lines').firstChild.remove();
+      if (fresh.length && mindLast && !mindTab && view.lines.some(line => !line.old)) $('mind-fresh').hidden = false;
+      mindLast = view.last;
+      $('mind-empty').hidden = $('mind-lines').children.length > 0;
+      if (fresh.length && mindTab && atEnd) panel.scrollTop = panel.scrollHeight;
+      mindNow = view; showMindNow(); showGaps(view.gaps);
+      $('say-form').hidden = !view.talk; $('say-off').hidden = !!view.talk;
+    }
+  } catch (e) {}
+  mindTimer = setTimeout(pollMind, 1000);
+}
+
+$('say-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const text = $('say-text').value.trim();
+  const problem = said => { $('say-problem').textContent = said; $('say-problem').hidden = !said; };
+  if (!text) return;
+  let answer;
+  try {
+    answer = await fetch('/say', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+                                  body: JSON.stringify({ text, by: localStorage.getItem('eyes.guide') || '' }) });
+  } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
+  if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in just now. Wait for his answer, then try again.');
+  problem(''); $('say-text').value = '';
+  pollMind();
+});
+
+connect();
+pollMind();
+</script>
+</body>
+</html>

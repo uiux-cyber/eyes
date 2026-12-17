@@ -176,6 +176,174 @@ lists its titles too (the list grows from 33 MB to about 1.8 GB), and set `LIBRA
 `eyes.py`. It has not passed a reading trial, so try it first with `tests\library_pilot.py`, on names he has not read
 before.
 
+**The mini English Wikipedia: tried four times (10 and 11 December 2026), failed each time, switched off.** Kiwix's "mini" English Wikipedia
+(`library\wikipedia\wikipedia_en_all_mini_2026-09.zim`, 14.4 GB) holds the opening of every English page, already turned
+into finished text by Wikipedia itself. The template gaps that switched the English Wikipedia off are not in it. The
+file is whole: it has the exact size listed, and the checksum stored inside it passed. A reader for it was built in a
+scratch copy of `eyes.py` and tried once on 60 names it had never read, with the rules written down first. All of it
+is in `tests\mini_wikipedia_trial.md`.
+- **Things (40 names): read well, but the line on broken text failed on Wikipedia's own misprints.** Text was kept
+  for 35. None was wrong, and the reader broke none. Two blemishes are in Wikipedia's own pages: "the maillard
+  reaction" in lower case, and an odd dash on the page on tape measures. The rule written before the trial counts
+  those as failures too. The 61 pages reached by following linked words were all clean. Each lookup took 20 ms at
+  most.
+- **People (20 names): failed.** 19 were held back as people, but "Erwin Rohde", one of Nietzsche's friends, was read
+  as if it were a word: "Erwin Rohde was one of the great German classical scholars of the 19th century." The fault
+  is in the new reader: the bracket with his years also held a pronunciation, and was dropped before the years were
+  looked for. On 300 random pages about people, it held back 284 and let 8 through: about 1 in 37 of the pages it found.
+- The frozen reader of that first trial is kept in `tests\mini-dev\`. It is not the program, and nothing starts it.
+
+**The second trial (11 December 2026): failed on one sentence cut short; everything else passed.**
+- **The rules.** Asked whether Wikipedia's own misprints should fail a trial, you left it to the advisor and me. The
+  rules chosen:
+  - text the reader breaks fails the trial at zero;
+  - Wikipedia's own blemishes are each quoted and allowed up to 1 text in 18, twice the rate he already reads;
+  - people are judged on a fresh random sample of 300 (at most 1 in 100 may get through), with 20 lesser-known
+    people beside it, who must all be held back.
+
+  All of it is in `tests\mini_wikipedia_trial2.md`. The mended reader is kept in `tests\mini-dev2\`.
+- **The person check now holds.** None of 20 people from Nietzsche's circle got through, and 2 of 300 random people
+  did.
+- **Things: 37 of 40 kept.** One was wrong: "sponge" gave the sea animal. There was one blemish of Wikipedia's own
+  among 97 texts.
+- **What failed is older than the mini file:** the program's own sentence cutter. "Watering can" came out as "It has
+  been in use since at least A.D.", because the full stop in "A.D." was taken for the end of the sentence (Wikipedia
+  goes on: "79 and has since seen many improvements"). A second old fault took the opening of the page on
+  ingredients for a "see also" note, because it says "may also refer to". Both parts were in your `eyes.py` as well,
+  so the Simple English Wikipedia he reads could show them too. Both were mended in the program on 14 December 2026
+  (see "The reading fixes" below).
+- **So nothing changed in what he reads:** the Simple English Wikipedia only. Your `eyes.py` was left untouched.
+
+**The third trial (11 December 2026): failed on people in a random sample, and on one text that lost its sense.** Same rules, new names.
+All of it is in `tests\mini_wikipedia_trial3.md`; the reader tried is kept in `tests\mini-dev3\`.
+- **Before it, a check by machine.** `tests\mini_text_check.py` looked at about 820 texts already spent on earlier
+  checks. It asks of each whether it is the page's opening, whether it stops at a true sentence end, and whether stray
+  marks are left in it. Besides the two faults above, it found four more kinds, all mended in the trial copy:
+  - a full stop inside brackets ending the text ("(Pub. L. 87–30, 75 Stat." …);
+  - a pronunciation written out in square brackets;
+  - a formula dropped without a trace ("symbolically expressed as where …");
+  - openings that begin with a name in quotation marks, as songs and episodes do, which were skipped for a later
+    paragraph.
+- **Things: 37 of 40 kept, none wrong, none broken.** But one followed text lost its sense: "Thermal energy" says
+  only that the term "is often used ambiguously", because the reader stopped before the list that says what it
+  means. Counted the strict way, that fails the rule on the reader's own faults. Five blemishes are Wikipedia's own,
+  exactly the most the rule allows.
+- **People of Nietzsche's world: 0 of 20 got through.**
+- **Failed: 5 of 298 random people got through, where at most 2 may.** A filmmaker, a ballerina, a football player,
+  an outlaw whose years are written with a long dash, and a page about two activists' murders. The person check works
+  from a list of trades, and no list is long enough: over the last two random samples it let through 7 of 598.
+- **A next try would add a list of people's page titles.** It would be taken once from the categories of the large
+  English Wikipedia file on the disk, the way the Simple English reader decides today. The list would sit on top of
+  today's check, not replace it. The categories miss some people (an archbishop, a ruler, a politician, a knight and
+  a nun among the pages checked) whom today's check does catch. That needs your go-ahead.
+
+**The fourth trial (11 December 2026): failed on people of legend in a random sample, and on Wikipedia's own
+grammar.** Same rules, new names, and one change: a page also counts as about a person if a careful read says so. All
+of it is in `tests\mini_wikipedia_trial4.md`; the reader tried is kept in `tests\mini-dev4\`.
+- **What was added.** A list of the titles of 2.1 million pages about people, taken once from the categories of the
+  large English Wikipedia file (`library\build_people.py`, 17 minutes). The reader holds back every page on it, on top
+  of today's check, and does not open the mini file at all if the list is missing. Also new: a text that stops before
+  a list without saying what the thing is gives nothing, and brackets that only spell out how a word sounds or point
+  at a picture are dropped.
+- **Things: 38 of 40 kept, none wrong, no fault of the reader's.** But 10 of 107 texts carry Wikipedia's own grammar
+  slips (7 of them clear, such as "worn in or over the ears … and provide hearing protection"), where the rule allows
+  5. The reader cannot mend those. A second reader, counting blind, found the same 10, and 13 in the third trial's
+  texts when read as strictly: this rule measures Wikipedia's writing more than the reader.
+- **People of Nietzsche's world: 0 of 20 got through.**
+- **Random sample: no page the categories call a person got through (0 of 300).** But a careful read of the 274
+  other pages kept found a real medieval prior, two figures of legend (Borghild, wife of Sigmund; Laomedon, king of
+  Troy) and two of Freyr's servants from the Norse myths. Their pages have no birth or death categories. Counted the
+  strict way that is 3.7 in 100, where at most 1 may get through; the one real man alone would have passed.
+- **Found on the way, and in your `eyes.py` at the time:** the sentence cutter took "no." in "It is no. 406" for
+  the end of a sentence, so the Simple English Wikipedia he reads could show it too. Mended in the program on
+  14 December 2026 (see "The reading fixes" below).
+- **New files, kept out of git:** the list (52 MB) and the scan it was made from (725 MB, needed only to make the
+  list again), in `library\wikipedia\`.
+
+**The reading fixes, brought into the program (14 December 2026).** The mini English Wikipedia stays switched off.
+But its four trials found faults in parts of the reader that the Simple English Wikipedia goes through too. Asked
+"Bring the reading fixes into his real program next?", you said "Yes, bring them in". Four things are mended in
+`eyes.py`, and nothing made for the mini file came along:
+
+- **A short form with dots before a figure no longer ends a sentence.** "… in use since at least A.D. 79 and has
+  since seen many improvements."
+- **A full stop inside brackets no longer ends the text, where the bracket is closed further on.** "Warner Bros.
+  Discovery Latin America (doing business as Warner Bros. Discovery Americas) is a company …" Where Wikipedia opens
+  a bracket and never closes it, a full stop ends the sentence as it always did. This mend was not one of the three
+  faults named to you when you said yes; it came from the same trials and was brought in with them.
+- **"may also refer to" makes an opening a "see also" note only in its first sentence.** "Missile" used to begin
+  "For example, cruise missiles have carried …", a later paragraph. It now begins "In military terminology, a
+  missile is a guided air weapon …".
+- **"no.", "Vol.", "Op." and "Pt." before a figure no longer end a sentence.** "It is no. 406 in the collection",
+  "her album Oral Fixation Vol. 2". You were told of "no." only; a search of the pages showed its relatives cutting more
+  texts than "no." itself, so the same rule covers them. It also means pages on pieces of music ("Symphony No. 9 in
+  D minor, Op. 125, is a symphony …") now go on to a second sentence, where he used to stop after the first.
+
+How it was checked:
+
+- **Every Simple English article was read both ways.** All 286,945, with the program as it was and with the
+  program as it is now. The old one gives a text for 190,426 pages, the new one for 190,428.
+- **284 texts differ, and all 284 were read.**
+  - 276 are better: 8 give their opening where nothing was read, 9 give their true opening where a later paragraph
+    was read, and 259 are whole where they were cut or go on to a second whole sentence.
+  - 2 are no better and no worse.
+  - 6 go from a cut piece to nothing ("… Park (est.", "The Op.", "Furth im Wald (in Czech Brod nad Lesy, resp.").
+    In 4 of them the true first sentence has words left out where the page uses a template, and in 2 it never ends
+    and runs into a list; he keeps neither kind of sentence, by older rules. One of the six pieces did say
+    something: "The 1939 Erzincan earthquake hit the city of Erzincan in eastern Turkey on 27
+    December at 1:57:23 a.m. local time (11:57:23 p.m.". So 1 text is lost counted the strict way, none without
+    that close call.
+- **It took two builds, and the first was in your program for an hour.** The first build was checked on the pages
+  picked as likely to show a change (185 texts changed, all read), passed every test and was put in place at 12:53.
+  A pass over every article, run afterwards, showed what the picked pages had missed: where Wikipedia opens a
+  bracket and never closes it, the first build read on past its two sentences: to the length limit in 26 texts
+  ("Metallurgy" and "Emoji" among them), by a sentence or more in 21, and in 1 it lost a whole text ("Eltmann").
+  The bracket mend was tightened in a second copy, which went through the same checks and long runs and was put in
+  place at 13:52. All 48 texts read as they did before. No copy of the program was running at any check in that
+  hour, and his memory files still carry their date of 8 December, so nothing was read into his memory.
+- **No mend joins two sentences.** Two texts are one sentence longer than meant ("Bologna F.C. 1909", "Hips Don't
+  Lie"), through an older rule that the mends uncovered: a single letter or figure before a full stop does not end
+  a sentence ("Serie A.", "Vol. 2."). Both texts are whole and true to their pages.
+- **Nothing he already knows changes.** His memory holds 14 names and nothing he has read. Those names, and the
+  words their pages lead on to (130 look-ups), read the same as before. This was done on a copy of his memory.
+- **The usual road into the program, twice:** each build was made in a copy; the copy passed the four quick checks
+  and the three long runs; it was then put in place unchanged (its fingerprint was compared) and the quick checks
+  were run again. See "For testing". The full record, with every count and both builds, is
+  `tests\reader_fixes_2026-12-14.md`. The texts were read and judged by Claude, who also wrote the mends. Nobody
+  else has checked them.
+
+## His books and letters: the book finder
+
+Built and tested on 10 December 2026. **His program does not use it yet**: nothing hands him a passage.
+
+- **What it does.** Given a question, it finds the passages of his own books and letters that come closest to it, and
+  says where each comes from: the work (for example "Twilight of the Idols", or "Notes on the Eternal Recurrence (not
+  published by him)"), or the letter's addressee and date.
+- **What it searches.** The clean copies only: one copy of each of his English books (15 files) and the 166 letters
+  from `books\clean\letters\`, cut into 7,694 passages (median 140 words; 9 in 10 between 85 and 247).
+  The search model reads only the first 380 words or so of a passage, which leaves the ends of 10 long ones unsearched. Volumes that hold several works are cut
+  into their works first, so no passage runs from one work into the next.
+- **What it leaves out unless asked.** The Will to Power, which others put together after his death, and the 19
+  letters that come only through his sister's edition (see `books\LIST.md`). Both are in the index, marked.
+- **How it works.** A small search model, multilingual-e5-small (`models\multilingual-e5-small`, 470 MB, downloaded
+  from Hugging Face on 10 December 2026; its fingerprint matches the one published there), turns each passage and each
+  question into numbers, and the closest numbers win. It runs on the processor, offline, and never on the graphics card,
+  so it does not take memory from his vision and language models. Loading takes about 10 seconds; a search takes
+  under 0.1 second.
+- **The trial.** 21 questions, which works should answer each, and the pass lines were written down before the index
+  was built (`tests\book_finder_trial.md`). A right work came in the first 3 for 18 of the 21 (17 needed); The Will to
+  Power and the sister's letters never appeared; every passage carried its source; the slowest search took 0.03
+  seconds. All four pass lines passed. Missed: "why I am so wise" (Ecce Homo did not come up), Wagner as decadence (The
+  Case of Wagner came 4th, after an essay from when he still admired Wagner), and the eternal recurrence, where his
+  unpublished notes on it came first and the list had not named them. In 2 of the 18 the work was right but the passage
+  did not answer the question. A short saying is joined with its neighbours into one passage, so a single maxim (such
+  as "what does not kill him makes him stronger") is easily missed. The questions were written by Claude, who knows the
+  books and built the finder, so this is not a blind test.
+
+To build it again (about 12 minutes): `.venv\Scripts\python.exe library\build_book_finder.py`. It writes
+`library\books.sqlite` and `library\books-vectors.npy` (25 MB together). The trial: `.venv\Scripts\python.exe
+tests\book_finder_trial.py tests\book-finder-trial.log`.
+
 ## Curiosity and reflection
 
 What is built is the part that needs no language model:
@@ -387,9 +555,10 @@ until it is rebuilt around the character.
 - **He knows his life in outline in the text and the rest from the model.** The text names the people, places, books
   and dates; Claude Opus already knows far more about him. No model knows anything 100 percent: exact quotations and
   letters are where it would slip. So he may quote himself only from passages of his own books handed to him with a
-  message, and otherwise speaks in his own words. His books are now on the laptop, with clean copies that hold
-  only his own words in `books\clean\` (introductions and notes by others, one by his sister, cut out and checked; see
-  `books\LIST.md`). Nothing hands passages to him yet.
+  message, and otherwise speaks in his own words. His books and 166 of his letters are now on the laptop, with clean
+  copies that hold only his own words in `books\clean\` (introductions and notes by others, some by his sister, cut out
+  and checked; see `books\LIST.md`), and a book finder can find the passages closest to a question (see "His books and
+  letters: the book finder"). Nothing hands passages to him yet.
 - **Some lines are suggestions, not your decisions:** that he speaks of his last years as told, not remembered; that he
   is courteous in person and hard on the page; that he speaks English with a German word now and then; and that he
   wonders at no longer having a body. Any of it can change.
@@ -432,17 +601,17 @@ so it cannot tell that an object is absent.
 | `viewer.html` | The page that shows what he sees |
 | `start.bat` | Double-click to start |
 | `memory\` | What he has seen and been told: `fingerprints.npz`, `things.json`, `diary.jsonl`, `pages\` (one page per name), and `thumbs\` (small pictures, which can include people in view) |
-| `models\` | The vision model (84 MB), the guide model (1.5 GB) and, in `models\mind`, the language model that writes his questions and thoughts (1.5 GB). With the vision model in place he stays offline. If the vision model is missing when he starts, he downloads it again from Hugging Face. The guide model and the language model are never downloaded by the program: without the guide model he asks only you, and without the language model he asks only his fixed first question and writes no thoughts. `models\qwen-trial` holds the larger model that was tried for his thoughts and not used (2.6 GB). Safe to delete |
-| `library\` | His library. `wikipedia\` holds the two Wikipedias as downloaded on 8 December 2026 (the copies of 1 December): Simple English (0.4 GB, in use) and English (27 GB, switched off). `titles.sqlite` is the list of titles he looks names up in (33 MB). `fetch_wikipedia.bat` downloads the files and `build_library.py` writes the list. Deleting `wikipedia\enwiki-…` frees 27 GB and changes nothing he does today |
+| `models\` | The vision model (84 MB), the guide model (1.5 GB) and, in `models\mind`, the language model that writes his questions and thoughts (1.5 GB). With the vision model in place he stays offline. If the vision model is missing when he starts, he downloads it again from Hugging Face. The guide model and the language model are never downloaded by the program: without the guide model he asks only you, and without the language model he asks only his fixed first question and writes no thoughts. `models\qwen-trial` holds the larger model that was tried for his thoughts and not used (2.6 GB). Safe to delete. `models\multilingual-e5-small` is the book finder's search model (470 MB, downloaded 10 December 2026); his program does not load it |
+| `library\` | His library. `wikipedia\` holds the two Wikipedias as downloaded on 8 December 2026 (the copies of 1 December): Simple English (0.4 GB, in use) and English (27 GB, switched off). `titles.sqlite` is the list of titles he looks names up in (33 MB). `fetch_wikipedia.bat` downloads the files and `build_library.py` writes the list. Deleting `wikipedia\enwiki-…` frees 27 GB and changes nothing he does today. `wikipedia\wikipedia_en_all_mini_2026-09.zim` is Kiwix's mini English Wikipedia of September 2026 (14.4 GB, downloaded 10 December 2026, checksum passed); it failed its four reading trials and nothing reads it (see "The mini English Wikipedia" under "His library"). Deleting it frees 14.4 GB and changes nothing he does today. `wikipedia\people-en.sqlite` (52 MB) is the list of pages about people tried in the fourth trial, made by `build_people.py` from `wikipedia\people-en.work.sqlite` (725 MB, the scan of the English file; `people-simple.work.sqlite`, 7 MB, is the same for Simple English); nothing reads them, and deleting them changes nothing he does today. The book finder is `book_finder.py`, built by `build_book_finder.py` into `books.sqlite` and `books-vectors.npy` (25 MB); see "His books and letters: the book finder" |
 | `.venv\` | The Python environment (PyTorch GPU build, OpenCV, timm, transformers, llama-cpp-python, mwparserfromhell, and `anthropic`, installed for the Opus test's first plan and not used so far) |
 | `tools\ant\` | Anthropic's sign-in tool for the Console (version 2.17.0, 54 MB). Downloaded for the Opus test's first plan and not used: nobody signed in with it. Keep it if route B of `PLAN-opus-route.md` is chosen; otherwise safe to delete |
 | `PLAN-opus-route.md` | The plan, written on 9 December 2026, for letting him reflect with Claude Opus 5.5: what would leave the laptop, the two routes (Claude Code on your plan, or the Anthropic API), the defaults, and the checks before anything is switched on. Nothing in it is built |
-| `books\` | His own books as plain text, downloaded from Project Gutenberg on 10 December 2026 (32 files, about 12 MB): 25 English translations from the early 1900s in `english\` and 7 in his German in `german\`, and copies cut down to his own words in `clean\english\` and `clean\german\` (31 files; made 10 December 2026; how they were cut is in `clean\how-cut\`). Only the clean copies may ever be handed to him, and The Will to Power (three of them) never as a book of his, because others put it together after his death. Nothing reads them yet. `LIST.md` says what each file is, which parts others wrote, and why *The Will to Power* is not a book of his. Safe to delete |
+| `books\` | His own books as plain text, downloaded from Project Gutenberg on 10 December 2026 (32 files, about 12 MB): 25 English translations from the early 1900s in `english\` and 7 in his German in `german\`, and copies cut down to his own words in `clean\english\` and `clean\german\` (31 files; made 10 December 2026; how they were cut is in `clean\how-cut\`). Only the clean copies may ever be handed to him, and The Will to Power (three of them) never as a book of his, because others put it together after his death. Nothing reads them yet. `LIST.md` says what each file is, which parts others wrote, and why *The Will to Power* is not a book of his. `letters\` holds the *Selected Letters* of 1921 as archive.org read it from the scanned pages (0.7 MB, downloaded 10 December 2026), and `clean\letters\` the 166 letters he wrote, cut down to his own words (how: `clean\how-cut\letters\`). `nietzsche-source-request.md` is a draft, for you to send if you want, asking Nietzsche Source for permission to keep the German letters. Safe to delete |
 | `character\nietzsche.md` | Draft 3 of his character (9 and 10 December 2026): the text his mind would be given before every message so that he answers as Nietzsche, who knows his own life up to his death in 1900, remembers it clearly up to January 1889, and learns the rest by reading and asking. Nothing reads it and it has not been tested. See "His character (draft)" |
 | `test-pictures\` | Three stock pictures for testing without the camera (1.6 MB), and in `people\` one stock photo of a skier (0.1 MB). Safe to delete |
 | `docs\` | `Eyes-story-so-far-2026-12-10.pdf`: everything that happened from 7 to 10 December 2026, in plain language, and `story-so-far.html`, the page it was printed from |
 | `LICENSE`, `.gitignore`, `.gitattributes` | The MIT licence, the list of what stays out of the repository, and the setting that keeps every file byte for byte |
-| `tests\` | The checks run after each change to the program, and the trials that measure the language model's thoughts and questions (`mind_trial.py`), his answers (`talk_trial.py`, `talk_room.py`), his reflections (`reflect_trial.py`) and his reading (`library_pilot.py`). They use the stock pictures and a throwaway memory, never the camera or his real memory. Safe to delete |
+| `tests\` | The checks run after each change to the program, and the trials that measure the language model's thoughts and questions (`mind_trial.py`), his answers (`talk_trial.py`, `talk_room.py`), his reflections (`reflect_trial.py`), his reading (`library_pilot.py`; for the mini English Wikipedia `mini_wikipedia_trial.py`, `mini_wikipedia_trial2.py`, `mini_wikipedia_trial3.py`, `mini_wikipedia_trial4.py`, `mini_person_gate.py`, `mini_text_check.py`, `mini_trial_grade.py` and `people_list_check.py`, with the rules and results in `mini_wikipedia_trial.md` to `mini_wikipedia_trial4.md`, and the readers that were tried in `mini-dev\` to `mini-dev4\`, copies of the program kept as they were tried; nothing starts them; the record of the reading fixes brought into the program is `reader_fixes_2026-12-14.md`) and the book finder (`book_finder_trial.py`, with its questions and results in `book_finder_trial.md`). They use the stock pictures and a throwaway memory, never the camera or his real memory. Safe to delete |
 
 ## The repository
 
@@ -455,6 +624,10 @@ and as the page it was printed from.
 - `memory\`, his real memory, which can include small pictures of people. It never goes into the repository.
 - `models\`, `.venv\` and `tools\`: downloaded models and software.
 - `library\wikipedia\` and `library\titles.sqlite`: the Wikipedia files and the list built from them.
+- The book finder's index (`library\books.sqlite`, `library\books-vectors.npy`) and its trial's output, which hold
+  or quote the text of his books and letters.
+- His letters: `books\letters\` and `books\clean\letters\`. They can be downloaded again (`books\LIST.md`) and cut
+  again with `books\clean\how-cut\letters\`.
 - The book texts: `books\english\`, `books\german\`, `books\clean\english\` and `books\clean\german\`. They can be
   downloaded again (`books\LIST.md`) and cut again with `books\clean\how-cut\`, whose line ranges fit only files with
   the fingerprints in `how-cut\source-sha256.txt`.
@@ -487,9 +660,11 @@ So the repository is not a backup of him.
 - Whether a name is someone's own rests on the guide model's look. When it sees a person or an animal, any name but its own word for the thing is taken for a name and not looked up, so "tabby" or "labrador" on a pet is not read either. When it sees neither, or guesses wrong, a person's name is looked up like any word: of 30 such names tried, 13 picked up a page about something else.
 - Many everyday words have several meanings in Wikipedia, and for those he reads nothing: "table", "cup", "fan", "keyboard", "printer", "monitor", "speaker", "charger". His first question about them is the usual one.
 - He reads only the first paragraph of a page. Where a page puts what the thing is in a list (the page on kettles), he keeps the next paragraph or nothing. A misprint in Wikipedia stays a misprint ("Imade of wax").
+- What he keeps of a page can still end too soon at a short form the mends of 14 December 2026 do not reach: a month ("On Sept." where Wikipedia goes on "15 …"), "Super Mario Bros." before "2", and "AD." written without its dots. In the whole Simple English Wikipedia 8 texts end this way before a figure; "Bros." before a word ("Warner Bros. Discovery") is cut too and was not counted. A first sentence with words left out where the page uses a template, or one that runs into a list, gives nothing for the page. A single letter or figure before a full stop does not end a sentence, so two texts are known to run one sentence long. And two sentences would be read as one if the first ended in the word "no." and the next began with a figure (none was found).
 - A pointer in Wikipedia can lead to the wrong sense: "blinds" was found under "blind" and gave the page on blindness.
 - The words he follows are the ones linked in the first sentences, in the order they come. They can be beside the point: from the page on sticky notes he would follow "Arthur Fry", its inventor.
 - The whole English Wikipedia is on the disk and switched off, because one of its texts came out with words missing in the second reading trial. That fault was mended afterwards, but the English Wikipedia has not been tried again. Its file has the size Wikimedia lists for it; no checksum was compared.
+- The mini English Wikipedia is on the disk too, and switched off: it read things well in both its trials. The first failed on two blemishes in Wikipedia's own text and one page about a person; the second failed on a sentence the program's own cutter ended too soon; the third failed on people in a random sample and on one text that stopped before a list (see "The mini English Wikipedia" under "His library").
 - His reading has been tried on lists of words and in test runs on the stock pictures. No test has used the camera. Claude read and judged the texts alone.
 - The "His mind" tab is not saved: it starts empty each time he is started.
 - He cannot be talked to. See "Talking with him".
@@ -498,8 +673,8 @@ So the repository is not a backup of him.
 
 ## Not built yet
 
-His persona (a first draft of his character is written, see "His character (draft)"; nothing uses it) and his own
-books, reflection written by a language model (measured on 9 December 2026: not passed by the
+His persona (a first draft of his character is written, see "His character (draft)"; nothing uses it) and handing him
+passages of his own books and letters (the book finder is built and tested; nothing uses it), reflection written by a language model (measured on 9 December 2026: not passed by the
 two models on this laptop, every stage passed at the limit by Claude Opus 5.5 in one of two ways of asking, through Claude Code, which his program cannot reach
 by itself; see "Reflection: measured, not built" and the part after it; thinking across names has not been measured
 at all), moving eyes, and voice. Talking
@@ -524,19 +699,21 @@ The checks in `tests\`, each run on a copy of the program before it is put in pl
 | `guard_test.py` | The page's addresses answer only this computer | 10 of 10 |
 | `tell_test.py` | Naming, renaming and joining things | all pass |
 | `mind_test.py` | His questions and thoughts, with the language model's text pinned to what was measured | 69 of 69 |
-| `mind_view_test.py` | The mind tab, the switch on talking, his library's bookkeeping, whose name it is, how he picks the first sentences | 70 of 70 |
+| `mind_view_test.py` | The mind tab, the switch on talking, his library's bookkeeping, whose name it is, how he picks the first sentences (with the reading fixes of 14 December) | 75 of 75 |
 | `library_drive.py` | A run on the stock pictures with the library open and the network blocked: what he reads, what he asks when his library has nothing or too much, "This is not about it", a cat's own name, nothing typed to him taken in, forgetting | 27 of 27 |
 | `mind_people.py` | A run on the photo with a person in it, read as text only: his thought and question about "Omar", no description of a person passed on, the name not looked up | 8 of 8 |
 | `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 39 of 39 |
 
-These results are from the evening of 8 December 2026, on the program as it is installed. The three long runs were made
-on a copy, which was then put in place unchanged (its fingerprint was compared), and the four quick checks were run
-again on the installed program. In the long run, with all three models loaded and the library open, he looked 6 times a
-second in the middle; 1 of 163 seconds fell under 4 looks (to 3), and the graphics chip was at 3,933 of 6,141 MiB at
-most. The lines written down before the run were 5 looks or more in the middle, fewer than 1 second in 10 under 4, and
-at most 5,000 MiB.
+These results are from 14 December 2026, on the program as it is installed since the reading fixes of that day (the
+second build). The three long runs were made on a copy, which was then put in place unchanged (its fingerprint was
+compared), and the four quick checks were run again on the installed program. In the long run, with all three models
+loaded and the library open, he looked 6 times a second in the middle; 1 of 166 seconds fell under 4 looks (the
+lowest had 2), and the graphics chip was at 3,951 of 6,141 MiB at most. The lines written down before the run were
+5 looks or more in the middle, fewer than 1 second in 10 under 4, and at most 5,000 MiB. (The runs before: the first
+build, the same day, 6 in the middle, none of 165 seconds under 4, 3,905 MiB; on 8 December, 6 in the middle, 1 of
+163 seconds under 4, 3,933 MiB.)
 
-The page was also opened in a browser on the stock pictures: the mind tab filled in as he worked, "Forget everything"
+On 8 December 2026 the page was also opened in a browser on the stock pictures: the mind tab filled in as he worked, "Forget everything"
 emptied it (the "are you sure?" box was answered by the test), and "This is not about it" took the page he had read
 off the name's box and said so in the mind tab and the diary. Last, the installed program was started once as
 `start.bat` starts it, but on the stock pictures and a throwaway copy of his memory: it opened his library by itself and
