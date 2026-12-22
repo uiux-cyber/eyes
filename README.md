@@ -15,6 +15,11 @@ Double-click `start.bat`. It opens his eyes and shows what he sees at http://127
 Press Ctrl+C in the black window to close his eyes and switch the camera off. Closing the window
 also works, but he can lose the last 5 seconds of what he saw, and the diary gets no "closed his eyes" line.
 
+If another program (a backup, a virus scanner, an editor) has one of his memory files open just when he wants to write
+it, he keeps looking, holds everything in mind and tries again every 5 seconds. When that goes on, the black window
+says which file it is, and says so again once everything is written down. When he closes his eyes he keeps trying for
+10 seconds; if the file is still shut, the black window says that not everything could be written down.
+
 The guide model and his inner voice load in the background after his eyes open. Two chips at the top of the page say
 "Guide model loading…" and "Inner voice loading…", and then "ready". The first start is the slowest, up to about a minute.
 
@@ -655,7 +660,7 @@ So the repository is not a backup of him.
 - His thoughts were measured on 18 made-up pages of the kind an office guide might type: 12 for the bar and 6 more with up to six things told. On real notes there are only the two thoughts described under "His thoughts". There is no way yet to remove a wrong thought, other than telling him more so that he writes a new one.
 - The check that keeps a person's looks from the language model only searches the guide model's description for people words. A description without one, such as "red jacket and striped beanie", would be passed on if you gave that part a person's name.
 - His questions and thoughts have been tested on the stock pictures only (the car and cats in full, the skier once, read as text). No test has used the camera. The tests ran with 4 seconds between questions; the 45 seconds he really waits has not been run.
-- He looks a little slower while the guide model or the language model is answering. On the stock pictures with all three models loaded and his library open he usually looked 6 times a second. In the last full test run, 1 of 163 seconds dropped below 4 looks, to 3 (the run before: 3 of 161, the lowest 2). That passes the line written down before the run (fewer than 1 second in 10 under 4), but he does still dip. With all three loaded he uses about 3.9 GB of the graphics chip's 6 GB; his library adds nothing to that.
+- He looks a little slower while the guide model or the language model is answering. On the stock pictures with all three models loaded and his library open he usually looked 6 times a second. In the last two full test runs (22 December), 1 of 167 and 5 of 165 seconds dropped below 4 looks, the lowest 2. That passes the line written down before the run (fewer than 1 second in 10 under 4), but he does still dip. With all three loaded he uses about 3.9 GB of the graphics chip's 6 GB; his library adds nothing to that.
 - What he reads is about the word, not about the thing in front of him. Name your cat "Tiger" and, if the guide model did not see an animal there, he reads about tigers. The button "This is not about it" takes a page back; nothing takes it back for you.
 - Whether a name is someone's own rests on the guide model's look. When it sees a person or an animal, any name but its own word for the thing is taken for a name and not looked up, so "tabby" or "labrador" on a pet is not read either. When it sees neither, or guesses wrong, a person's name is looked up like any word: of 30 such names tried, 13 picked up a page about something else.
 - Many everyday words have several meanings in Wikipedia, and for those he reads nothing: "table", "cup", "fan", "keyboard", "printer", "monitor", "speaker", "charger". His first question about them is the usual one.
@@ -669,6 +674,8 @@ So the repository is not a backup of him.
 - The "His mind" tab is not saved: it starts empty each time he is started.
 - He cannot be talked to. See "Talking with him".
 - He cuts people into parts (face, body) and keeps new views as they move, so in a busy room the count of things keeps rising.
+- "Forget everything" is not guarded against a file that another program has open: at that moment he can still close. What he knows is then written down again as he closes, so he has not forgotten it.
+- That he could not write his memory down is said only in the black window, not on the page.
 - His memory holds 150,000 fingerprints. When it is full he stops keeping new things and says so in the diary. There is no forgetting rule yet.
 
 ## Not built yet
@@ -700,18 +707,30 @@ The checks in `tests\`, each run on a copy of the program before it is put in pl
 | `tell_test.py` | Naming, renaming and joining things | all pass |
 | `mind_test.py` | His questions and thoughts, with the language model's text pinned to what was measured | 69 of 69 |
 | `mind_view_test.py` | The mind tab, the switch on talking, his library's bookkeeping, whose name it is, how he picks the first sentences (with the reading fixes of 14 December) | 75 of 75 |
+| `save_test.py` | Saving while another program has a file of his open: he stays awake, loses nothing, and never leaves files behind that disagree | 53 of 53 |
 | `library_drive.py` | A run on the stock pictures with the library open and the network blocked: what he reads, what he asks when his library has nothing or too much, "This is not about it", a cat's own name, nothing typed to him taken in, forgetting | 27 of 27 |
 | `mind_people.py` | A run on the photo with a person in it, read as text only: his thought and question about "Omar", no description of a person passed on, the name not looked up | 8 of 8 |
-| `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 39 of 39 |
+| `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 38 of 39: see below |
 
-These results are from 14 December 2026, on the program as it is installed since the reading fixes of that day (the
-second build). The three long runs were made on a copy, which was then put in place unchanged (its fingerprint was
-compared), and the four quick checks were run again on the installed program. In the long run, with all three models
-loaded and the library open, he looked 6 times a second in the middle; 1 of 166 seconds fell under 4 looks (the
-lowest had 2), and the graphics chip was at 3,951 of 6,141 MiB at most. The lines written down before the run were
-5 looks or more in the middle, fewer than 1 second in 10 under 4, and at most 5,000 MiB. (The runs before: the first
-build, the same day, 6 in the middle, none of 165 seconds under 4, 3,905 MiB; on 8 December, 6 in the middle, 1 of
-163 seconds under 4, 3,933 MiB.)
+These results are from 22 December 2026, on the program as it is installed since the change to his saving that day.
+Before it, he closed when another program had a memory file open just as he wrote it, and could leave two files behind
+that disagreed; he then stumbled when he next saw the newest thing. Now he goes on (see "Start"), and files that
+disagree are put right when he opens. The three long runs were made on a copy, which was then put in place unchanged
+(its fingerprint was compared), and the five quick checks were run again on the installed program. On the same copy,
+two runs on the stock pictures with only his eyes (no guide model, inner voice or library) had `things.json` held open,
+once for 12 seconds in the middle and once until he had closed: he did not stumble, and he opened again from what was
+left.
+
+**The long run missed one of its 39 checks.** With all three models loaded and the library open, he looked 6 times a
+second in the middle and 1 of 167 seconds fell under 4 looks (the lowest had 3); but the graphics card was at 5,240 of
+6,141 MiB at most, over the line of 5,000 written down before the run. That check counts the whole card, so the run was
+repeated with the use of each program written down: his own share was 3,933 MB at most, as before, and a video editor
+that was open took up to 1,683 MB (5,602 for the card). In the first run nobody wrote down what else was open. In the
+repeat he looked 7 times a second in the middle, and 5 of 165 seconds fell under 4 (the lowest had 2). So the check
+stays recorded as missed. It also shows that such a program beside him leaves the card nearly full. The other lines
+were 5 looks or more in the middle and fewer than 1 second in 10 under 4, and both runs kept to them. (The runs before:
+on 14 December, 6 in the middle, 1 of 166 seconds under 4, 3,951 MiB; on 8 December, 6 in the middle, 1 of 163 seconds
+under 4, 3,933 MiB.)
 
 On 8 December 2026 the page was also opened in a browser on the stock pictures: the mind tab filled in as he worked, "Forget everything"
 emptied it (the "are you sure?" box was answered by the test), and "This is not about it" took the page he had read

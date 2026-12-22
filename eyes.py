@@ -77,6 +77,7 @@ STEADY_LOOKS = 5          # a known thing must be in view this many looks in a r
 MAX_PRINTS_PER_THING = 1500
 MAX_PRINTS = 150_000
 SAVE_EVERY = 5.0          # seconds between writes of his memory to disk
+SAVE_LAST = 10.0          # when he closes his eyes and a file of his is shut by another program: how long he keeps trying
 OUTLINE_SCALE = 8         # outlines are drawn at 8x the patch grid, then smoothed
 
 # What he asks about. Most of what he keeps is a passing scrap: only a thing that stays, or comes back,
@@ -204,6 +205,8 @@ class Memory:
         self.recent = deque(maxlen=60)       # the newest diary lines, for the viewer
         self.talk = deque(maxlen=TALK_KEPT)  # the newest lines of talk with him, for the viewer
         self.version = 0                     # goes up whenever the list of things changes
+        self.failed = 0                      # how many saves in a row did not go through
+        self.trouble = ""                    # why the last one did not
         self._blank()
         self.load()
 
@@ -217,6 +220,7 @@ class Memory:
         self.next_id = 1
         self.next_concept = 1
         self.written: dict[str, str] = {}        # page file name -> the text last written to it
+        self.unwritten: dict[str, list[str]] = {}    # file name -> lines that could not be added to it yet
         self.dirty = False
         self.saved_at = time.time()
 
@@ -232,6 +236,7 @@ class Memory:
             self.next_id = int(saved["next_id"])
             self.concepts = {int(c["id"]): c for c in saved.get("concepts", [])}
             self.next_concept = int(saved.get("next_concept", 1))
+            self._agree()
             for thing_id in self.things:
                 self._refresh_proto(thing_id)
         pages = self.folder / "pages"
@@ -258,34 +263,98 @@ class Memory:
                 except json.JSONDecodeError:
                     pass
 
+    def _agree(self):
+        """Makes the two files agree. A save cut short can leave fingerprints of a thing that is not on the list:
+        those are let go, or he would stumble over them the moment he sees that thing."""
+        listed = torch.tensor(sorted(self.things), device=self.device, dtype=torch.long)
+        known = torch.isin(self.owner, listed)
+        if not bool(known.all()):
+            self.bank, self.owner = self.bank[known], self.owner[known]
+            self.dirty = True
+        kept = torch.bincount(self.owner, minlength=max(self.things, default=0) + 1).tolist()
+        for thing_id, thing in self.things.items():
+            if thing["prints"] != kept[thing_id]:
+                thing["prints"] = kept[thing_id]
+                self.dirty = True
+
     def said(self, who: str, text: str, now: float, by: str = ""):
         """Keeps one line of a talk with him ("guide" spoke, or "him"), in a file of its own.
 
         Talk is kept apart from what he was told about a name: it is no part of any page, and no thought rests on it.
         """
         line = {"t": now, "who": who, "text": text, **({"by": by} if by else {})}
-        self.folder.mkdir(parents=True, exist_ok=True)
-        with open(self.folder / "talk.jsonl", "a", encoding="utf-8") as f:
-            f.write(json.dumps(line) + "\n")
+        self._add_line("talk.jsonl", line)
         with self.lock:
             self.talk.append(line)
 
-    def save(self):
-        self.folder.mkdir(parents=True, exist_ok=True)
-        tmp = self.folder / "fingerprints.tmp.npz"
-        np.savez(tmp, bank=self.bank.cpu().numpy().astype(np.float16),
-                 owner=self.owner.cpu().numpy().astype(np.int32))
-        os.replace(tmp, self.folder / "fingerprints.npz")
-        tmp = self.folder / "things.tmp.json"
+    def _add_line(self, file: str, line: dict):
+        """Adds one line to the end of a file of his. While another program keeps that file shut, the line waits."""
+        self.unwritten.setdefault(file, []).append(json.dumps(line) + "\n")
+        try:
+            self._write_lines(file)
+        except OSError:
+            self.dirty = True                    # it goes in with the next save
+
+    def _write_lines(self, file: str):
+        if self.unwritten.get(file):
+            self.folder.mkdir(parents=True, exist_ok=True)
+            with open(self.folder / file, "a", encoding="utf-8") as f:
+                f.write("".join(self.unwritten[file]))
+            self.unwritten[file].clear()
+
+    def save(self) -> bool:
+        """Writes down what he knows. When a file cannot be written (another program has it open, or the disk is full)
+        he keeps everything in mind, goes on looking and tries again at the next save. Gives back whether all went through."""
         with self.lock:
             text = json.dumps({"next_id": self.next_id, "things": list(self.things.values()),
                                "next_concept": self.next_concept, "concepts": list(self.concepts.values())}, indent=1)
             pages = self._pages()
-        tmp.write_text(text, encoding="utf-8")
-        os.replace(tmp, self.folder / "things.json")
-        self._write_pages(pages)
-        self.dirty = False
+        problem = None
+        for write in (lambda: self._write_memory(text), lambda: self._write_pages(pages),
+                      lambda: self._write_lines("diary.jsonl"), lambda: self._write_lines("talk.jsonl")):
+            try:                                 # each on its own: a page that is open elsewhere must not hold up the rest
+                write()
+            except OSError as error:
+                problem = problem or error
+        self.dirty = problem is not None
         self.saved_at = time.time()
+        if problem:
+            self.failed += 1
+            name = Path(str(problem.filename2 or problem.filename or self.folder)).name
+            self.trouble = (f"another program seems to have {name} open" if isinstance(problem, PermissionError)
+                            else f"{problem.strerror or problem}: {name}")
+            if self.failed == 2:                 # the first time may be a virus scanner passing by: gone in a moment
+                print(f"He cannot write everything down at the moment: {self.trouble}. He keeps it in mind and tries "
+                      f"again every {SAVE_EVERY:.0f} seconds.", flush=True)
+        else:
+            if self.failed >= 2:
+                print("Everything is written down again.", flush=True)
+            self.failed, self.trouble = 0, ""
+        return problem is None
+
+    def save_at_last(self) -> bool:
+        """The save when he closes his eyes. There is no next one, so he keeps trying for a while."""
+        until = time.time() + SAVE_LAST
+        try:
+            while not self.save():
+                if time.time() > until:
+                    return False
+                time.sleep(0.5)
+        except KeyboardInterrupt:                # you do not want to wait
+            self.trouble = self.trouble or "he was stopped while writing"
+            return False
+        return True
+
+    def _write_memory(self, text: str):
+        """Both files are written in full beside the old ones and then put in their place, the list of things first:
+        a thing without fingerprints does no harm, but fingerprints of a thing that is not on the list would."""
+        self.folder.mkdir(parents=True, exist_ok=True)
+        prints, things = self.folder / "fingerprints.tmp.npz", self.folder / "things.tmp.json"
+        np.savez(prints, bank=self.bank.cpu().numpy().astype(np.float16),
+                 owner=self.owner.cpu().numpy().astype(np.int32))
+        things.write_text(text, encoding="utf-8")
+        os.replace(things, self.folder / "things.json")
+        os.replace(prints, self.folder / "fingerprints.npz")
 
     # -- concept pages: one small file per name he has been told -----------------
     def _pages(self) -> dict[str, str]:
@@ -340,18 +409,29 @@ class Memory:
 
     def _write_pages(self, pages: dict[str, str]):
         folder = self.folder / "pages"
+        problem, still_there = None, set()
         # First remove pages he wrote whose name is no longer used. Doing this before writing matters on
         # Windows, where "A b.md" and "a b.md" are one file.
         for name in set(self.written) - set(pages):
-            (folder / name).unlink(missing_ok=True)
-            del self.written[name]
+            try:
+                (folder / name).unlink(missing_ok=True)
+                del self.written[name]
+            except OSError as error:             # open in another program: it goes at the next save
+                problem = problem or error
+                still_there.add(name.casefold())
         if pages:
             folder.mkdir(parents=True, exist_ok=True)
         for name, text in pages.items():
             path = folder / name
-            if self.written.get(name) != text and path.resolve().parent == folder.resolve():
-                path.write_text(text, encoding="utf-8")
-                self.written[name] = text
+            if (self.written.get(name) != text and name.casefold() not in still_there
+                    and path.resolve().parent == folder.resolve()):
+                try:
+                    path.write_text(text, encoding="utf-8")
+                    self.written[name] = text
+                except OSError as error:
+                    problem = problem or error
+        if problem:
+            raise problem
 
     def save_if_due(self):
         if self.dirty and time.time() - self.saved_at > SAVE_EVERY:
@@ -360,9 +440,7 @@ class Memory:
     def note(self, event: str, **details):
         """Adds one line to his diary."""
         line = {"t": time.time(), "event": event, **details}
-        self.folder.mkdir(parents=True, exist_ok=True)
-        with open(self.folder / "diary.jsonl", "a", encoding="utf-8") as f:
-            f.write(json.dumps(line) + "\n")
+        self._add_line("diary.jsonl", line)
         with self.lock:
             self.recent.append(line)
             self.version += 1
@@ -2605,10 +2683,14 @@ def main():
     finally:
         camera.close()
         memory.note("closed_eyes")
-        memory.save()
+        kept = memory.save_at_last()
         hub.publish({"state": "closed"})
         server.shutdown()
-        print("His eyes are closed. What he has seen is kept in the memory folder.", flush=True)
+        if kept:
+            print("His eyes are closed. What he has seen is kept in the memory folder.", flush=True)
+        else:
+            print(f"His eyes are closed, but not everything could be written down: {memory.trouble}. "
+                  "What he took in since the last save that went through may be missing.", flush=True)
 
 
 if __name__ == "__main__":
