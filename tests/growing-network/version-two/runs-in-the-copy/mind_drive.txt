@@ -1,0 +1,100 @@
+started 18:25:00
+[   49s] PASS  the guide model named a "car" and a "cat" on its own
+[   57s] PASS  he asks nothing about names only the guide model has given
+[   57s] PASS  a person agrees it is a car
+[   57s] PASS  a person agrees it is a cat, and tells him more
+[   59s] PASS  told about the cat, he writes a thought: 'The cat is called Mimi. She sleeps most of the day.'
+[   59s] PASS  with only a name, he has no thought about the car
+[   70s] PASS  with only a name he asks his set first question: 'What should I know about "car"?'
+[   70s] PASS  the answer is taken
+[   72s] PASS  the answer gives him a thought about the car: "The car is my guide's old car. My guide drives it to the office every day."
+[   76s] PASS  then the language model writes the next one: "What is the car's color?"
+[   76s] PASS  skipping it is taken
+[   81s] PASS  after a skip he asks something else: 'What happens when this car is not at the office?'
+[   82s] PASS  a second answer gives him a newer thought: "The car is my guide's old car. My guide drives it to the office every day."
+[  116s] PASS  a fourth question, using the new answer or not: 'What does this car smell like?'
+[  116s] PASS  told more at once, the cat gets a written question straight away: 'What does Mimi do when she is not sleeping?'
+[  116s] PASS  an answer with no question waiting is refused
+[  116s] PASS  an answer from another site is refused
+[  116s] PASS  an unreadable answer is refused
+[  171s] PASS  he stops at 4 questions about the car
+[  171s] PASS  still nothing asked about the guide model's own names
+[  171s] PASS  questions waiting at the end: 1 (the cat's)
+[  171s] PASS  his diary has the asking and the answering
+[  171s] PASS  he has thoughts about the two names a person told him about, and no others: ['car', 'cat']
+[  171s] PASS  his diary has 3 thoughts: one for the cat and two for the car
+[  171s] PASS  no thought is waiting to be rewritten
+---- pages\car.md, without the picture lines ----
+# car
+*Written by his eyes. To change it, tell him on the viewer page. Edits made here are overwritten.*
+## What he was told
+- 2026-12-22 18:25, by Tester: Yes, this is "car".
+- 2026-12-22 18:26, he asked: What should I know about "car"? Tester answered: It is my old car. I drive it to the office every day.
+- 2026-12-22 18:26, he asked: What happens when this car is not at the office? Tester answered: It is blue. My father bought it in 1998.
+## What the guide model said
+- 2026-12-22 18:25, about thing #11: This is "car".
+- 2026-12-22 18:25, about thing #12: This is "car".
+- 2026-12-22 18:25, about thing #20: This is "car".
+## What he has seen
+- Thing #11: first seen 2026-12-22 18:25, seen 4 times, 149 fingerprints kept. The guide model describes it as "turquoise Volkswagen Beetle".
+- Thing #12: first seen 2026-12-22 18:25, seen 4 times, 192 fingerprints kept. The guide model describes it as "turquoise Volkswagen Beetle".
+- Thing #20: first seen 2026-12-22 18:25, seen 4 times, 81 fingerprints kept. The guide model describes it as "wheel".
+## What he thinks
+The car is my guide's old car. My guide drives it to the office every day.
+*Written 2026-12-22 18:26.*
+## What he read about the word
+A car, or an automobile, is a motor vehicle with wheels. Most definitions of cars state that they run primarily on roads.
+*Simple English Wikipedia, page "Automobile".*
+A word he met there, "motor vehicle": A vehicle is a machine to move people and things. A vehicle is not alive.
+*Simple English Wikipedia, page "Vehicle".*
+A word he met there, "wheel": A wheel is a disc or circle-shaped mechanical device. Its main purpose is to allow things to roll; in other words, the wheel spins, and object on the wheels moves more easily along the ground.
+*Simple English Wikipedia, page "Wheel".*
+----
+[  177s] PASS  the car's page holds both answers with their questions
+[  177s] PASS  and his newest thought, with when it was written
+[  177s] PASS  he read about both names in his library: 'Automobile', 'Cat'
+[  177s] PASS  and nothing about the names only the guide model gave
+[  177s] PASS  the view into his mind has what he was handed, what the model wrote, what he kept and what he read
+[  177s] PASS  nothing he read is in anything the language model was handed
+[  177s] PASS  talking is switched off: what is typed to him is refused and kept nowhere
+[  177s] PASS  the view cannot be read from another site
+[  178s] PASS  forget everything clears names, questions and the view into his mind
+[  391s] PASS  no outgoing connection was tried
+[  391s] PASS  nothing went wrong in his own output
+looks per second with all three models loaded, over 165 s: lowest 2, middle 6, highest 9; seconds under 4: 1; graphics memory highest 3933 MiB
+[  391s] PASS  speed: the middle second has 6 looks (line: 5 or more)
+[  391s] PASS  speed: 1 of 165 seconds had under 4 looks (line: fewer than 1 in 10)
+[  391s] PASS  room: the graphics memory in use peaked at 3933 MiB (line: 5000 or less)
+---- what the language model wrote ----
+mind: told about 'cat': 'Notes about "cat"\n\nWhat my guide said:\n- My guide named it "cat".\n- My guide said: "She is called Mimi. She sleeps most of the day."'
+mind: thought about 'cat': 'THOUGHT: The cat is called Mimi. She sleeps most of the day.' -> kept
+mind: told about 'car': 'Notes about "car"\n\nWhat my guide said:\n- My guide named it "car".\n- I asked: "What should I know about \'car\'?" My guide said: "It is my guide\'s old car. My guide drive it to the office every day."'
+mind: thought about 'car': "THOUGHT: The car is my guide's old car. My guide drives it to the office every day." -> kept
+mind: notes about 'car': 'Notes about "car"\n\nWhat my guide said:\n- My guide named it "car".\n- I asked: "What should I know about \'car\'?" My guide said: "It is my old car. I drive it to the office every day."\n\nWhat the guide model guessed:\n- Its guess for the name was "car".\n- It described what it saw as: "turquoise Volkswagen Beetle"; "wheel".\n\nWhat I have seen:\n- First seen today. Seen 6 times, for 51 seconds in all.\n\nQuestions I have already asked (do not ask these again):\n- What should I know about \'car\'?'
+mind: about 'car', try 1: 'THOUGHT: My guide named it "car" and said it is their old car. They drive it to the office daily.\nQUESTION: What is the car\'s color?' -> kept
+mind: notes about 'car': 'Notes about "car"\n\nWhat my guide said:\n- My guide named it "car".\n- I asked: "What should I know about \'car\'?" My guide said: "It is my old car. I drive it to the office every day."\n\nWhat the guide model guessed:\n- Its guess for the name was "car".\n- It described what it saw as: "turquoise Volkswagen Beetle"; "wheel".\n\nWhat I have seen:\n- First seen today. Seen 6 times, for 67 seconds in all.\n\nQuestions I have already asked (do not ask these again):\n- What should I know about \'car\'?\n- What is the car\'s color?'
+mind: about 'car', try 1: 'THOUGHT: My guide named it "car" and said it is their old car. They drive it to the office daily.\nQUESTION: What happens when this car is not at the office?' -> kept
+mind: told about 'car': 'Notes about "car"\n\nWhat my guide said:\n- My guide named it "car".\n- I asked: "What should I know about \'car\'?" My guide said: "It is my guide\'s old car. My guide drive it to the office every day."\n- I asked: "What happens when this car is not at the office?" My guide said: "It is blue. My guide\'s father bought it in 1998."'
+mind: thought about 'car': "THOUGHT: The car is my guide's old car. My guide drives it to the office every day." -> kept
+mind: notes about 'cat': 'Notes about "cat"\n\nWhat my guide said:\n- My guide named it "cat".\n- My guide said: "She is called Mimi. She sleeps most of the day."\n\nWhat the guide model guessed:\n- Its guess for the name was "cat".\n- It described what it saw as: "A tabby cat sleeping on a pink blanket with a remote control in the background"; "A cat lying on a pink blanket with a remote control in its mouth"; "A tabby cat sleeping on a pink blanket".\n\nWhat I have seen:\n- First seen today. Seen 8 times, for 52 seconds in all.'
+mind: about 'cat', try 1: 'THOUGHT: My guide named the cat "Mimi". She sleeps most of the day.\nQUESTION: What does Mimi do when she is not sleeping?' -> kept
+mind: notes about 'car': 'Notes about "car"\n\nWhat my guide said:\n- My guide named it "car".\n- I asked: "What should I know about \'car\'?" My guide said: "It is my old car. I drive it to the office every day."\n- I asked: "What happens when this car is not at the office?" My guide said: "It is blue. My father bought it in 1998."\n\nWhat the guide model guessed:\n- Its guess for the name was "car".\n- It described what it saw as: "turquoise Volkswagen Beetle"; "wheel".\n\nWhat I have seen:\n- First seen today. Seen 9 times, for 82 seconds in all.\n\nQuestions I have already asked (do not ask these again):\n- What should I know about \'car\'?\n- What is the car\'s color?\n- What happens when this car is not at the office?'
+mind: about 'car', try 1: 'THOUGHT: My guide named the car "car". It is my old car driven to the office daily.\nQUESTION: What does this car smell like?' -> kept
+---- his own output, without the guide and mind lines ----
+network blocked; rest between his questions set to 4.0 s
+Viewer page: http://127.0.0.1:8767
+Opening his eyes on NVIDIA GeForce RTX 4050 Laptop GPU ...
+He is looking, and already knows 0 things. Press Ctrl+C to close his eyes.
+Loading the guide model in the background. Until it is ready he asks you.
+Loading his inner voice in the background.
+His own network has 0 cells.
+Opening his library in the background.
+His library is open: 403,159 pages.
+His inner voice is ready.
+The guide model is ready.
+His eyes are closed. What he has seen is kept in the memory folder.
+END OF RUN: no line above starting with BLOCKED means no outgoing connection was tried
+
+39 of 39 checks passed
+exit 0 18:31:31
+all done

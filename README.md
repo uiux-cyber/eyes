@@ -5,6 +5,7 @@ When a thing stays or comes back, he asks what it is. A guide model on this lapt
 and you correct it or answer the rest.
 Once a thing has a name from you, he asks you about it and keeps your answers.
 From what you tell him about a name he writes one short thought of his own.
+With the days he learns what is usually in view, and says so when something is missing, has moved, or is there at an odd time.
 He looks each name you give him up in a copy of Wikipedia kept on this laptop, and a tab called "His mind" shows
 what goes on in him step by step.
 Everything runs on this laptop. Nothing is sent anywhere, and no account is needed.
@@ -13,7 +14,9 @@ Everything runs on this laptop. Nothing is sent anywhere, and no account is need
 
 Double-click `start.bat`. It opens his eyes and shows what he sees at http://127.0.0.1:8765.
 Press Ctrl+C in the black window to close his eyes and switch the camera off. Closing the window
-also works, but he can lose the last 5 seconds of what he saw, and the diary gets no "closed his eyes" line.
+also works, but he can lose the last 5 seconds of what he saw and the last minute of what his network learned (see
+"What he expects"), and the diary gets no "closed his eyes" line. If his eyes are already open in another window, a
+second start is refused and says so.
 
 If another program (a backup, a virus scanner, an editor) has one of his memory files open just when he wants to write
 it, he keeps looking, holds everything in mind and tries again every 5 seconds. When that goes on, the black window
@@ -32,7 +35,7 @@ The guide model and his inner voice load in the background after his eyes open. 
 - **Green outline, solid name**: a person has said what this is.
 - **Side panel, tab "What he knows"**: what he can name, then "He wants to know" (his questions about the names you gave, then the things that have no name), then a closed list of the other things he has seen. A card lights up when its thing is in view.
 - **Side panel, tab "His mind"**: what is going on in him right now and what led to it (see "His mind"). A dot on the tab means something new happened there while you were on the other tab.
-- **Diary**: when he first saw each thing, when he saw it again, what the guide model named, what he was told, what he asked, whether you answered or skipped, what he thought, and what he read.
+- **Diary**: when he first saw each thing, when he saw it again, what the guide model named, what he was told, what he asked, whether you answered or skipped, what he thought, what he read, and what he noticed had changed.
 - **Forget everything**: moves his memory into `memory\forgotten\<date>` and starts again from nothing.
 
 ## The guide model
@@ -76,6 +79,7 @@ He asks about a name only once a person has given it or agreed with it. Names th
 - **To answer**, click the question under "He wants to know", type, and press "Answer". Your answer is kept on the name's page with his question, your name and the time, and he uses it for his next question.
 - **"Skip this question"** drops it for good. He does not ask it again.
 - **He does not nag.** He asks at most 4 questions about one name, ever, skipped ones included. At most 3 questions wait at a time, he leaves 45 seconds between two questions, and he asks only about things that are in view.
+- **When something has changed** he can ask about that as well, also about a thing that is no longer in view. Those questions do not count towards the 4 (see "What he expects").
 - **He can go quiet about a name.** If you skip his first question and have told him nothing else, or if three tries give him no question that differs enough from the earlier ones, he asks nothing more about it until you tell him something new.
 
 Those numbers are settings near the top of `eyes.py`: `MIND_PER_NAME`, `MIND_OPEN_AT_ONCE` and `MIND_REST_SECONDS`.
@@ -137,6 +141,34 @@ written for show: each line is put down by the program at the moment it does the
   - "He read about “car” in his library", with the text and the page it came from, and the words he met there and looked up.
   - In orange, what came to nothing: no usable question, a thought dropped because you told him more in the meantime, nothing in his library, too many meanings, a name he takes for someone's own.
 - **It is not saved.** The tab holds the last 200 lines since he was started. What matters from it is kept elsewhere: thoughts, questions and what he read are on the name's page and in the diary. "Forget everything" empties the tab too.
+
+## What he expects
+
+With the days he learns what is usually in view, and is surprised when something is different. For this he has a small
+network of his own (`experience.py`). It is not a language model, and nothing from outside is in it: it starts empty and
+grows a cell for each thing that lasts. Links between the cells, and from the time of day, say how strongly he expects
+each thing when he sees the others.
+
+- **What he notices.** A thing he expected is not there, a thing is not in its usual place, or a thing is there at a time when it never is. The diary gets a line, such as `He noticed: "chair" is not in its usual place`. About a thing a person has named he also asks: `"chair" is not in its usual place. Why was it moved?` These lines are fixed, not written by a model. When almost everything is different, as when the camera is turned, he says that in one line and asks nothing.
+- **He does not nag.** He notices at most 3 things a day. His questions about them wait their turn with the others. If you skip two of them in a row about the same thing, he only writes it down from then on.
+- **It takes days.** He expects nothing of a thing he has not seen on 3 different days, and it takes him about 6 days to know that a thing is always there. So in the first days you see nothing of it.
+- **When he learns.** A little every minute, and the rest when he closes his eyes or a new day begins. Then he goes through moments from all the days he keeps, so that a new day does not wipe out the older ones.
+- **People get no cell.** Neither does what is part of a person or worn by one, nor a thing for which the guide model has no word. Otherwise he would keep a record of who is in the room and when. A rare word for a person can slip through.
+- **Where it is kept.** In `memory\network.npz`: which things were in view at which minute (at most 60 minutes of a day, for the last 60 days he had his eyes open), and the links. He writes it every minute. If another program has the file open when he starts, he leaves it as it is and tries again every minute. If it is damaged, it is put aside as `network.damaged.npz` and he starts afresh.
+
+To run without it, start him with `.venv\Scripts\python.exe eyes.py --open --no-network`.
+
+**How this was measured.** In 20 made-up rooms that nobody had looked at before, run once on 22 December 2026, with eight
+pass marks written down first. He met all eight; a first version had met 5. He noticed 170 of 196 planted changes within
+15 minutes and was wrongly surprised once in 43 hours of looking. A simple way that only counts how often each thing is
+there noticed 108 and was wrong once in 41 hours. What this does not show:
+
+- **A real day.** The rooms were made up. He has not yet lived through a day in front of the camera with it.
+- **Harsher rooms,** in which he recognises things less steadily. There he noticed 78 in 100 and was wrong once in 22 hours, which misses two of the marks.
+- **Short days.** With his eyes open for 45 to 90 minutes a day, in practice rooms, he noticed 66 in 100 changes, and only 24 in 100 of the things that were there at an odd time.
+- **A lamp that stays off.** When a thing with hours of its own does not come at all on a day, he does not remark on it. That is the price of few false surprises.
+
+The whole record is in `tests\growing-network\version-two\network_trial_2.md`.
 
 ## His library
 
@@ -582,6 +614,7 @@ until it is rebuilt around the character.
 7. Whenever what people have told him about a name changes, in view or not, the language model is asked for a thought about it. Only its first, steadiest answer is used. It is dropped if it is cut off, if it is not one line, or if it still uses "I", "my" or "we" for anyone but him.
 8. A name a person has given is looked up in his library, on a thread of its own. Wikipedia's files are packed in small pieces of about 100 pages each. A list of titles (`library\titles.sqlite`) says which piece holds a page, so only that piece is unpacked, in well under a second. The page's markup is cleaned to plain text and the first sentences are kept.
 9. Every step of 6, 7 and 8 leaves a line in a list kept in memory, which the "His mind" tab reads once a second.
+10. Once a minute his network is told which things were steadily in view and where, and says whether that surprises it. It runs on the processor.
 
 The thresholds sit at the top of `eyes.py`. The seeing thresholds were measured on this laptop's camera: patches he had
 already seen scored 0.84 or more against his memory, and pictures he had never seen scored 0.30 to 0.60.
@@ -603,9 +636,10 @@ so it cannot tell that an object is absent.
 | File | What it is |
 |---|---|
 | `eyes.py` | The whole program: camera, vision model, guide model, his questions and thoughts, his library, memory, and the page server |
+| `experience.py` | His network: what he has come to expect. `eyes.py` does not start without it |
 | `viewer.html` | The page that shows what he sees |
 | `start.bat` | Double-click to start |
-| `memory\` | What he has seen and been told: `fingerprints.npz`, `things.json`, `diary.jsonl`, `pages\` (one page per name), and `thumbs\` (small pictures, which can include people in view) |
+| `memory\` | What he has seen and been told: `fingerprints.npz`, `things.json`, `diary.jsonl`, `network.npz` (his network), `pages\` (one page per name), and `thumbs\` (small pictures, which can include people in view) |
 | `models\` | The vision model (84 MB), the guide model (1.5 GB) and, in `models\mind`, the language model that writes his questions and thoughts (1.5 GB). With the vision model in place he stays offline. If the vision model is missing when he starts, he downloads it again from Hugging Face. The guide model and the language model are never downloaded by the program: without the guide model he asks only you, and without the language model he asks only his fixed first question and writes no thoughts. `models\qwen-trial` holds the larger model that was tried for his thoughts and not used (2.6 GB). Safe to delete. `models\multilingual-e5-small` is the book finder's search model (470 MB, downloaded 10 December 2026); his program does not load it |
 | `library\` | His library. `wikipedia\` holds the two Wikipedias as downloaded on 8 December 2026 (the copies of 1 December): Simple English (0.4 GB, in use) and English (27 GB, switched off). `titles.sqlite` is the list of titles he looks names up in (33 MB). `fetch_wikipedia.bat` downloads the files and `build_library.py` writes the list. Deleting `wikipedia\enwiki-…` frees 27 GB and changes nothing he does today. `wikipedia\wikipedia_en_all_mini_2026-09.zim` is Kiwix's mini English Wikipedia of September 2026 (14.4 GB, downloaded 10 December 2026, checksum passed); it failed its four reading trials and nothing reads it (see "The mini English Wikipedia" under "His library"). Deleting it frees 14.4 GB and changes nothing he does today. `wikipedia\people-en.sqlite` (52 MB) is the list of pages about people tried in the fourth trial, made by `build_people.py` from `wikipedia\people-en.work.sqlite` (725 MB, the scan of the English file; `people-simple.work.sqlite`, 7 MB, is the same for Simple English); nothing reads them, and deleting them changes nothing he does today. The book finder is `book_finder.py`, built by `build_book_finder.py` into `books.sqlite` and `books-vectors.npy` (25 MB); see "His books and letters: the book finder" |
 | `.venv\` | The Python environment (PyTorch GPU build, OpenCV, timm, transformers, llama-cpp-python, mwparserfromhell, and `anthropic`, installed for the Opus test's first plan and not used so far) |
@@ -676,6 +710,7 @@ So the repository is not a backup of him.
 - He cuts people into parts (face, body) and keeps new views as they move, so in a busy room the count of things keeps rising.
 - "Forget everything" is not guarded against a file that another program has open: at that moment he can still close. What he knows is then written down again as he closes, so he has not forgotten it.
 - That he could not write his memory down is said only in the black window, not on the page.
+- What he has come to expect has been tested on made-up days only, not on a real one (see "What he expects").
 - His memory holds 150,000 fingerprints. When it is full he stops keeping new things and says so in the diary. There is no forgetting rule yet.
 
 ## Not built yet
@@ -708,20 +743,27 @@ The checks in `tests\`, each run on a copy of the program before it is put in pl
 | `mind_test.py` | His questions and thoughts, with the language model's text pinned to what was measured | 69 of 69 |
 | `mind_view_test.py` | The mind tab, the switch on talking, his library's bookkeeping, whose name it is, how he picks the first sentences (with the reading fixes of 14 December) | 75 of 75 |
 | `save_test.py` | Saving while another program has a file of his open: he stays awake, loses nothing, and never leaves files behind that disagree | 53 of 53 |
+| `notice_test.py` | His network inside the program: who gets a cell, what he says and asks when something has changed, a file that is open elsewhere or damaged, being cut off, days on which nobody closes him, being started twice | 42 of 42 |
 | `library_drive.py` | A run on the stock pictures with the library open and the network blocked: what he reads, what he asks when his library has nothing or too much, "This is not about it", a cat's own name, nothing typed to him taken in, forgetting | 27 of 27 |
 | `mind_people.py` | A run on the photo with a person in it, read as text only: his thought and question about "Omar", no description of a person passed on, the name not looked up | 8 of 8 |
-| `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 38 of 39: see below |
+| `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 39 of 39: 6 looks a second in the middle, 1 of 165 seconds under 4, 3,933 MiB at most |
 
-These results are from 22 December 2026, on the program as it is installed since the change to his saving that day.
-Before it, he closed when another program had a memory file open just as he wrote it, and could leave two files behind
+These results are from the evening of 22 December 2026, on the program as it is installed since then, with his network.
+The three long runs were made on a copy, which was then put in place unchanged (its fingerprint was compared), and the
+six quick checks were run again on the installed program. In those runs he had no days behind him, so his network had
+nothing to say in them; what it notices is covered by `notice_test.py` and by the made-up rooms. Two faults came up on
+the way and were mended before it was put in place. His network could have been lost when another program had its file
+open at the start. And he could be started twice without a word; whichever window was closed last then wrote its memory
+over the other's, so that something told to him in the first could be lost.
+
+**The change to his saving,** earlier that day. Before it, he closed when another program had a memory file open just as he wrote it, and could leave two files behind
 that disagreed; he then stumbled when he next saw the newest thing. Now he goes on (see "Start"), and files that
-disagree are put right when he opens. The three long runs were made on a copy, which was then put in place unchanged
-(its fingerprint was compared), and the five quick checks were run again on the installed program. On the same copy,
+disagree are put right when he opens. On a copy with that change,
 two runs on the stock pictures with only his eyes (no guide model, inner voice or library) had `things.json` held open,
 once for 12 seconds in the middle and once until he had closed: he did not stumble, and he opened again from what was
 left.
 
-**The long run missed one of its 39 checks.** With all three models loaded and the library open, he looked 6 times a
+**The long run after that change missed one of its 39 checks.** With all three models loaded and the library open, he looked 6 times a
 second in the middle and 1 of 167 seconds fell under 4 looks (the lowest had 3); but the graphics card was at 5,240 of
 6,141 MiB at most, over the line of 5,000 written down before the run. That check counts the whole card, so the run was
 repeated with the use of each program written down: his own share was 3,933 MB at most, as before, and a video editor

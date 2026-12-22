@@ -1,0 +1,47 @@
+started 18:22:22
+[  24s] things he has: 11
+  thing #1: guess name 'ski', described as 'person skiing on snowy slope with red jacket and black pants'
+  thing #2: guess name 'person', described as 'woman skiing on snowy mountain'
+  thing #3: guess name 'ski', described as 'ski slope with red poles and snow'
+  thing #4: guess name 'ski', described as ''
+  thing #5: guess name None, described as None
+  thing #6: guess name 'ski pole', described as ''
+  thing #7: guess name 'person', described as 'woman in red jacket and striped beanie on snowy mountain'
+  thing #8: guess name 'ski', described as ''
+  thing #9: guess name 'ski', described as 'person skiing on snowy surface with red jacket and blue skis'
+  thing #10: guess name 'ski pole', described as ''
+  thing #11: guess name 'ski pole', described as ''
+naming thing #2 after a person, with two things told about him
+  told: 200 {'ok': True}
+[  26s] his thought: "Omar is my guide's brother. He skis every winter."
+[  27s] his question: 'Does Omar have a favorite ski spot?'
+[  27s] what his library gave him under the name: {'for': 'omar', 't': 1797945766.9851832, 'none': 'name'}
+---- what the language model was handed and what it wrote ----
+mind: told about 'Omar': 'Notes about "Omar"\n\nWhat my guide said:\n- My guide named it "Omar".\n- My guide said: "He is my guide\'s brother. He skis every winter."'
+mind: thought about 'Omar': "THOUGHT: Omar is my guide's brother. He skis every winter." -> kept
+mind: notes about 'Omar': 'Notes about "Omar"\n\nWhat my guide said:\n- My guide named it "Omar".\n- My guide said: "He is my brother. He skis every winter."\n\nWhat the guide model guessed:\n- Its guess for the name was "person".\n\nWhat I have seen:\n- First seen today. Seen 1 time, for 16 seconds in all.'
+mind: about 'Omar', try 1: "THOUGHT: Omar is my guide's brother. He skis every winter.\nQUESTION: Does Omar have a favorite ski spot?" -> kept
+---- checks ----
+PASS  the language model was called (1 time(s))
+PASS  he wrote a thought about the person-named thing (read it above: is it right?)
+PASS  he asked a question about the person-named thing
+PASS  no description of a person reached it (descriptions passed on: [])
+PASS  a name for someone is not looked up in his library, so nothing about another person of that name is kept
+PASS  talking is switched off: a question about the person is refused and reaches no model
+PASS  no outgoing connection was tried
+PASS  nothing went wrong in his own output
+---- his own output ----
+network blocked; rest between his questions set to 4.0 s
+Viewer page: http://127.0.0.1:8767
+Opening his eyes on NVIDIA GeForce RTX 4050 Laptop GPU ...
+He is looking, and already knows 0 things. Press Ctrl+C to close his eyes.
+Loading the guide model in the background. Until it is ready he asks you.
+Loading his inner voice in the background.
+His own network has 0 cells.
+Opening his library in the background.
+His library is open: 403,159 pages.
+His inner voice is ready.
+The guide model is ready.
+His eyes are closed. What he has seen is kept in the memory folder.
+END OF RUN: no line above starting with BLOCKED means no outgoing connection was tried
+exit 0 18:25:00

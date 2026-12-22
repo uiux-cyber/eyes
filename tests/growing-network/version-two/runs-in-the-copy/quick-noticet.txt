@@ -1,0 +1,44 @@
+PASS  cells for the chair, the lamp and the cup, and for nothing else: ['c1', 'c2', 'c7']
+PASS  no cell for a person, a hand, a tie, Omar, Sara, a thing without a word, one that only passed by, Bilal of whom nothing else is known, a skier, a rider, or a chair with a man on it
+PASS  a thing with only a guess gets a cell of its own
+PASS  it is given a name: the same cell goes on under the name
+PASS  the chair is renamed: still one cell
+PASS  a second part is given the same name: one cell for both
+PASS  the cup turns out to be part of a person: its cell is gone
+PASS  and no old moment still speaks of it
+PASS  six ordinary days: nothing to say
+PASS  closing and opening every day, he still has his four cells
+PASS  the chair is gone: one line in his diary: ['"chair" is not here, although he expected it']
+PASS  and one question: [('chair', 'I expected "chair" to be here now, but it is not. Where is it?')]
+PASS  the answer goes on the chair's page with his question
+PASS  the lamp, named only by the guide model, is gone: a line in his diary, no question
+PASS  a person stands in front of the cup: he cannot tell, and says nothing
+PASS  the book stands somewhere else: [('book', '"book" is not in its usual place. Why was it moved?')]
+PASS  three questions are waiting already: he writes down what he noticed and keeps the question back
+PASS  one is answered: now it is his turn
+PASS  a question that waited longer than 15 minutes is let go
+PASS  set aside twice: he notes it and asks no more
+PASS  what he noticed does not use up his own questions: he still asks his first one about the cup
+PASS  he is started without his inner voice: he writes down what he noticed and asks nothing
+PASS  the camera is turned: one line in his diary for all of it, and no question: ['Almost nothing is where he expects it']
+PASS  he is cut off before he could sleep on it (59 moments): he does so when he is opened again
+PASS  nobody closes him for a week: he goes through each day when the next one begins, and misses the chair all the same: ['"chair" is not here, although he expected it']
+PASS  something goes wrong inside the network: he says so once, and goes on looking
+PASS  another program has the network's file open: he goes on, and keeps it in mind
+PASS  and writes it down the next time
+PASS  he writes it down every minute: if the window is closed on him, no more than the last one is lost
+PASS  Ctrl+C is pressed again while he goes through the day: he closes at once, and the day is kept to be gone through later
+PASS  something goes wrong while he goes through the day: he closes all the same, and the day is kept to be gone through later
+PASS  when he closes his eyes, his memory is written down before he goes through the day
+PASS  another program has the file open when he opens his eyes: he says so once, and leaves the file as it is
+PASS  it is free again: he has all of it back, and says so: His network is open now: 4 cells.
+PASS  something goes wrong while he goes through the day at opening: he keeps what he had, and the file stays where it is
+PASS  the same when a day is over: he goes on with the next one
+PASS  the file is damaged (nonsense): he puts it aside, starts afresh and says so
+PASS  the file is damaged (cut short): he puts it aside, starts afresh and says so
+PASS  the file is damaged (empty): he puts it aside, starts afresh and says so
+PASS  he forgets everything: the network too, and the damaged one
+PASS  and goes on from nothing
+PASS  he is started a second time while he is open: refused
+
+42 of 42 passed

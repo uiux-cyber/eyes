@@ -1,0 +1,12 @@
+PASS  a failure while looking for something to ask does not reach the looking loop (None)
+PASS  it is said once, not at every look: ['His inner voice could not think of a question (ValueError: made to fail by the test).']
+PASS  the same with his own code running against a broken memory (None)
+PASS  a failure while taking in a question does not reach the looking loop (None)
+PASS  it is said once: ['His inner voice could not ask its question (RuntimeError: memory.ask is broken).']
+PASS  and he is free to ask again afterwards
+PASS  a failure while looking for something to think about does not reach the looking loop (None)
+PASS  a failure while taking in a thought does not reach the looking loop (None)
+PASS  it is said once: ['His inner voice could not keep its thought (RuntimeError: memory.think is broken).']
+PASS  and he is free to think again afterwards
+
+10 of 10 checks passed

@@ -1,0 +1,2 @@
+1 time(s) a day: false in 8 hours 0.56 (later days 0.84), noticed 67 of 78, times about a lasting change {1: 14, 0: 2}, error 0.190, first day back 0.203
+3 time(s) a day: false in 8 hours 0.62 (later days 0.82), noticed 63 of 78, times about a lasting change {1: 14, 0: 2}, error 0.189, first day back 0.203

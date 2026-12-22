@@ -1,0 +1,48 @@
+practice rooms 3001 to 3040, 295 s
+---- the rooms the pass marks are held against ----
+PASS  1. expecting: error 0.2065, A 0.3826 (ratio 0.54, at most 0.80), B 0.3429
+PASS  2. noticing: all 81%, missing 73%, missing/always 80%, missing/hours 65%, missing/together 74%, moved 99%, moved/always 100%, moved/hours 98%, moved/together 100%, odd 73%, odd/hours 73% | A 53%, B 66%
+MISS  3. false surprises in 8 hours: 0.16 (A 0.15, B 0.25); on the later ordinary days 0.17 (A 0.15, B 0.18)
+PASS  4. getting used to it: {1: 80} (times about one lasting change: how many of them), after day 4: []
+PASS  5. not forgetting: error 0.2062 before, 0.2211 on the first day back (ratio 1.07, at most 1.25); noticed 32 of 40
+MISS  6. growing and settling: 2 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 30 to 46
+PASS  7. cost: {'ms a moment': 0.24, 'longest sleep s': 0.69, 'MB': 0.056, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.16 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 47, 'missing always, covered': 13, 'missing hours, flicker': 9, 'odd now and then, there': 8, 'missing together, flicker': 8, 'missing hours, covered': 4, 'odd hours, there': 3, 'odd together, there': 2, 'missing hours, not there': 2, 'missing together, not there': 1}
+6 of 8 pass marks met
+practice rooms 3041 to 3060, 236 s
+---- the harsher rooms ----
+PASS  1. expecting: error 0.2247, A 0.4012 (ratio 0.56, at most 0.80), B 0.3628
+MISS  2. noticing: all 76%, missing 67%, missing/always 55%, missing/hours 65%, missing/together 76%, moved 98%, moved/always 95%, moved/hours 100%, moved/together 100%, odd 65%, odd/hours 65% | A 51%, B 62%
+MISS  3. false surprises in 8 hours: 0.28 (A 0.22, B 0.32); on the later ordinary days 0.36 (A 0.20, B 0.21)
+PASS  4. getting used to it: {1: 40} (times about one lasting change: how many of them), after day 4: []
+MISS  5. not forgetting: error 0.2215 before, 0.2311 on the first day back (ratio 1.04, at most 1.25); noticed 9 of 20
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 32 to 42
+MISS  7. cost: {'ms a moment': 0.649, 'longest sleep s': 11.27, 'MB': 0.057, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.28 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 49, 'missing together, flicker': 12, 'missing hours, flicker': 11, 'missing always, covered': 8, 'odd now and then, there': 5, 'missing hours, covered': 2, 'odd together, there': 1, 'odd hours, there': 1}
+4 of 8 pass marks met
+---- open 45 to 90 minutes a day
+network, rooms 3061 to 3084, easier, 108 s, error 0.2695
+  false 0.45 (always 0.29, rest 0.16; later 0.33) | noticed 66: missing 75 (always 79 hours 67 together 78), moved 100, odd 24 | changes with a late or third surprise 0 of 48, never noticed 0 | back 22 of 24 | no cell 6, growth 0.3%
+  {'missing always, flicker': 24, 'missing hours, not there': 7, 'odd hours, there': 3, 'odd now and then, there': 2, 'missing always, covered': 1, 'missing hours, did not come today': 1, 'missing hours, flicker': 1}
+A        []
+  false 0.57 (always 0.27, rest 0.30; later 0.72) | noticed 42: missing 27 (always 83 hours 17 together 0), moved 100, odd 8
+  {'missing always, flicker': 22, 'missing hours, not there': 12, 'odd together, there': 9, 'odd now and then, there': 2, 'odd hours, there': 1, 'missing always, covered': 1, 'missing hours, did not come today': 1, 'missing hours, flicker': 1}
+B        []
+  false 0.64 (always 0.27, rest 0.37; later 1.02) | noticed 50: missing 39 (always 75 hours 67 together 2), moved 100, odd 17
+  {'missing always, flicker': 22, 'odd together, there': 16, 'missing hours, not there': 9, 'odd hours, there': 3, 'odd now and then, there': 2, 'missing always, covered': 1, 'missing hours, did not come today': 1, 'missing hours, flicker': 1}
+22 s
+---- three times a day
+network, rooms 3001 to 3016, 3 time(s) a day, error 0.213
+  false 0.13 (always 0.08, rest 0.05; later 0.15) | noticed 76: missing 68 (always 50 hours 62 together 80), moved 98, odd 67 | changes with a late or third surprise 0 of 32, never noticed 2 | back 13 of 16 | no cell 0, growth 0.0%
+  {'missing always, flicker': 17, 'odd now and then, there': 4, 'missing always, covered': 3, 'missing together, flicker': 3, 'odd hours, there': 2, 'odd together, there': 1, 'missing hours, not there': 1, 'missing hours, flicker': 1}
+A, rooms 3001 to 3016, 3 time(s) a day, error 0.384
+  false 0.12 (always 0.08, rest 0.04; later 0.08) | noticed 50: missing 13 (always 50 hours 0 together 0), moved 98, odd 54
+  {'missing always, flicker': 17, 'odd now and then, there': 5, 'odd together, there': 3, 'missing hours, not there': 1, 'odd hours, there': 1, 'missing always, covered': 1}
+B, rooms 3001 to 3016, 3 time(s) a day, error 0.346
+  false 0.19 (always 0.07, rest 0.12; later 0.13) | noticed 60: missing 27 (always 50 hours 56 together 0), moved 98, odd 67
+  {'odd together, there': 21, 'missing always, flicker': 16, 'odd now and then, there': 5, 'missing hours, not there': 1, 'missing always, covered': 1, 'missing together, not there': 1}
+all done

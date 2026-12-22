@@ -1,0 +1,27 @@
+practice rooms 61 to 100, 491 s
+---- the rooms the pass marks are held against ----
+PASS  1. expecting: error 0.2161, A 0.3907 (ratio 0.55, at most 0.80), B 0.3562
+PASS  2. noticing: all 83%, missing 76%, missing/always 80%, missing/hours 80%, missing/together 70%, moved 97%, moved/always 95%, moved/hours 100%, moved/together 97%, odd 79%, odd/hours 79% | A 56%, B 70%
+PASS  3. false surprises in 8 hours: 0.16 (A 0.17, B 0.33); on the later ordinary days 0.24 (A 0.18, B 0.22)
+PASS  4. getting used to it: {1: 80} (times about one lasting change: how many of them), after day 4: []
+PASS  5. not forgetting: error 0.2151 before, 0.2217 on the first day back (ratio 1.03, at most 1.25); noticed 37 of 40
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 28 to 43
+PASS  7. cost: {'ms a moment': 0.528, 'longest sleep s': 1.94, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.16 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 63, 'missing always, covered': 9, 'missing hours, flicker': 8, 'odd now and then, there': 7, 'missing together, not there': 4, 'odd hours, there': 3, 'missing together, flicker': 2, 'odd together, there': 2, 'missing fickle, not there': 1}
+8 of 8 pass marks met
+practice rooms 1001 to 1020, 168 s
+---- the rooms the pass marks are held against ----
+PASS  1. expecting: error 0.2186, A 0.3887 (ratio 0.56, at most 0.80), B 0.3515
+PASS  2. noticing: all 88%, missing 88%, missing/always 95%, missing/hours 70%, missing/together 97%, moved 100%, moved/always 100%, moved/hours 100%, moved/together 100%, odd 75%, odd/hours 75% | A 55%, B 72%
+PASS  3. false surprises in 8 hours: 0.10 (A 0.15, B 0.21); on the later ordinary days 0.18 (A 0.14, B 0.15)
+PASS  4. getting used to it: {1: 40} (times about one lasting change: how many of them), after day 4: []
+PASS  5. not forgetting: error 0.2125 before, 0.2163 on the first day back (ratio 1.02, at most 1.25); noticed 14 of 20
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 31 to 42
+PASS  7. cost: {'ms a moment': 0.547, 'longest sleep s': 2.26, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.10 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 20, 'missing always, covered': 4, 'missing hours, flicker': 3, 'missing together, flicker': 2, 'odd now and then, there': 2, 'missing hours, covered': 1}
+8 of 8 pass marks met
+done

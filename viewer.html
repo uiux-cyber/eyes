@@ -534,6 +534,7 @@ function diaryLine(entry) {
     case 'read': return entry.from ? `Reading about “${entry.from}” he looked up “${entry.name}”` : `He read about “${entry.name}” in his library`;
     case 'unread': return `He was told the page “${entry.title}” is not about “${entry.name}” and let it go`;
     case 'guide_unsure': return `The guide model was not sure about #${entry.thing}` + (entry.guess ? `. Its guess: “${entry.guess}”` : '');
+    case 'noticed': return `He noticed: ${entry.text}`;
     case 'opened_eyes': return 'Opened his eyes';
     case 'closed_eyes': return 'Closed his eyes';
     case 'forgot_everything': return 'Forgot everything';

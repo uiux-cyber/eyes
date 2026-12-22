@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import base64
 import bz2
+import copy
 import hashlib
 import html
 import json
@@ -25,6 +26,7 @@ import queue
 import re
 import shutil
 import sqlite3
+import sys
 import threading
 import time
 import webbrowser
@@ -52,6 +54,9 @@ import numpy as np  # noqa: E402
 import timm  # noqa: E402
 import torch  # noqa: E402
 import torch.nn.functional as F  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from experience import FIELDS, FIELDS_X, FIELDS_Y, MOMENT, Experience, apart, day_of  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # Settings
@@ -104,6 +109,27 @@ SOMEONE_WORDS = PEOPLE_WORDS - {"he", "she", "his", "her"}
 ANIMAL_WORDS = {"animal", "pet", "cat", "dog", "bird", "fish", "horse", "rabbit", "hamster", "parrot", "turtle", "tortoise",
                 "kitten", "puppy", "cow", "sheep", "goat", "duck", "chicken", "pig", "monkey", "lizard", "snake", "frog",
                 "squirrel", "pigeon"}
+
+# What he expects (see Noticer). Parts of a person, and what a person wears, count as that person.
+WORN_WORDS = {"hand", "hands", "face", "head", "hair", "arm", "arms", "finger", "fingers", "thumb", "wrist", "elbow", "leg", "legs",
+              "knee", "foot", "feet", "ear", "ears", "eye", "eyes", "nose", "mouth", "chin", "forehead", "neck", "shoulder",
+              "shoulders", "body", "skin", "beard", "tie", "shirt", "sleeve", "collar", "jacket", "sweater", "hoodie", "coat",
+              "dress", "skirt", "trousers", "pants", "jeans", "shorts", "suit", "uniform", "clothing", "clothes", "hat", "cap",
+              "scarf", "glove", "gloves", "glasses", "sunglasses", "eyeglasses", "necklace", "bracelet", "earring", "earrings"}
+# Other words for someone. The list cannot be complete: a word that is missing here would get a cell.
+ROLE_WORDS = {"skier", "player", "driver", "rider", "worker", "runner", "swimmer", "dancer", "singer", "student", "teacher",
+              "doctor", "nurse", "actor", "actress", "artist", "athlete", "soldier", "officer", "pilot", "chef", "waiter",
+              "waitress", "farmer", "cyclist", "surfer", "skater", "snowboarder", "hiker", "climber", "pedestrian", "tourist",
+              "bride", "groom", "couple", "crowd", "family", "friend", "friends", "adult", "teenager", "toddler", "infant",
+              "someone", "somebody", "male", "female", "mother", "father", "brother", "sister", "son", "daughter", "wife",
+              "husband", "colleague", "colleagues", "boss", "figure", "model", "portrait", "selfie"}
+SEEN_SHARE = 0.25         # a thing counts for a minute when it was steadily in view for this share of it
+HIDDEN_SHARE = 0.4        # someone, or something new, fills this share of a part of the view: he cannot tell what is behind
+QUESTION_WAITS = 900.0    # a question about something he noticed waits this long for its turn, and then he lets it go
+PATCH_X = np.tile((np.arange(GRID_W) + 0.5) / GRID_W, GRID_H)
+PATCH_Y = np.repeat((np.arange(GRID_H) + 0.5) / GRID_H, GRID_W)
+PATCH_FIELD = (PATCH_X * FIELDS_X).astype(int) + FIELDS_X * (PATCH_Y * FIELDS_Y).astype(int)
+FIELD_SIZE = np.bincount(PATCH_FIELD, minlength=FIELDS)
 
 # His questions. Once a person has named a thing he asks about it: first a set question, then questions that a small
 # language model on this laptop writes from his notes. Your answers go on the thing's page.
@@ -450,7 +476,8 @@ class Memory:
         if self.folder.exists():
             keep = self.folder / "forgotten" / datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
             keep.mkdir(parents=True, exist_ok=True)
-            for name in ("fingerprints.npz", "things.json", "diary.jsonl", "talk.jsonl", "thumbs", "pages"):
+            for name in ("fingerprints.npz", "things.json", "diary.jsonl", "talk.jsonl", "network.npz", "network.damaged.npz", "thumbs",
+                         "pages"):
                 if (self.folder / name).exists():
                     shutil.move(str(self.folder / name), str(keep / name))
         with self.lock:
@@ -622,8 +649,9 @@ class Memory:
         people = sum(1 for entry in concept["told"] if entry.get("source") != "guide")
         return f"{fold(concept['name'])}|{people}"
 
-    def ask(self, concept_id: int, question: str, signature: str | None, now: float) -> bool:
-        """He asks his guide a question about a name. Only one question per name waits at a time."""
+    def ask(self, concept_id: int, question: str, signature: str | None, now: float, noticed: bool = False) -> bool:
+        """He asks his guide a question about a name. Only one question per name waits at a time.
+        `noticed`: it is about something that surprised him, and does not count towards the questions he has for each name."""
         question = clean(question, 160)
         with self.lock:
             concept = self.concepts.get(concept_id)
@@ -634,7 +662,7 @@ class Memory:
             questions = concept.setdefault("questions", [])
             if any(q["state"] == "open" for q in questions):
                 return False
-            questions.append({"t": now, "q": question, "state": "open"})
+            questions.append({"t": now, "q": question, "state": "open", **({"noticed": True} if noticed else {})})
             name = concept["name"]
             self.dirty = True
         self.note("asked", name=name, question=question)
@@ -811,6 +839,7 @@ class Looker:
         self.eye, self.memory = eye, memory
         self.guide: Guide | None = None      # the guide model, if there is one
         self.mind: Mind | None = None        # his inner voice, which asks about the things that have a name
+        self.noticer: Noticer | None = None  # what he has come to expect
         self.epoch = 0                       # goes up when he forgets everything, so late answers are dropped
         self.reset()
 
@@ -978,6 +1007,8 @@ class Looker:
                 del self.streak[thing_id]
         if self.mind:                        # he may think about what he was told, or ask about a named thing steadily in view
             self.mind.wonder(memory, [i for i in in_view if self.streak[i] >= STEADY_LOOKS], now, self.epoch)
+        if self.noticer:                     # once a minute his network learns what was there, and may be surprised
+            self.noticer.look(memory, [i for i in in_view if self.streak[i] >= STEADY_LOOKS], known_owner, new, now, self.mind)
         shown_known = []
         for group in groups.values():
             polys, at = outline(group.pop("mask"))
@@ -1020,6 +1051,248 @@ class Looker:
             around = around[around >= 0]
             thing_id = int(np.bincount(around).argmax()) if around.size else -1
         return {"thing": thing_id if thing_id >= 0 else None, "new": bool(new[row, col])}
+
+
+# ---------------------------------------------------------------------------
+# What he expects: a small network of his own that grows from what he sees (experience.py)
+# ---------------------------------------------------------------------------
+class Noticer:
+    """Tells his network once a minute what was in view and where, and turns what surprises it into a line in his diary
+    and, about a thing a person has named, a question.
+
+    People get no cell, and neither does what is part of them or worn by them: he would otherwise keep a record of who
+    is in the room and when. For the same reason a thing gets none until the guide model has said what kind of thing it
+    is, also when a person has given it a name, and none when its description mentions a person. People, and what may be
+    one, count only as something that stands in front of a part of the view.
+    It works on the looking thread. Whatever goes wrong in here, his eyes stay open and his memory is written down.
+    """
+
+    def __init__(self, memory: Memory):
+        self.folder = memory.folder
+        self.net = Experience()
+        self.failed = ""
+        self.shut = False                    # his network's file cannot be opened at the moment: nothing is written over it
+        self.last = self.tried = 0.0
+        self._clear()
+        self._open()
+
+    def _open(self):
+        """Opens what he has come to expect. While another program has the file open he notices nothing, leaves the file
+        as it is and tries again every minute. A file that cannot be read is put aside, and he starts afresh."""
+        waited, self.shut, useless = self.shut, True, False
+        try:
+            self.net = Experience.load(self.folder)
+            self.shut = False
+        except OSError as error:
+            self._complain("cannot be opened just now. He notices nothing and tries again every minute", error)
+        except Exception as error:  # noqa: BLE001
+            self._complain("could not be read and is put aside. He starts afresh", error)
+            useless = True
+        if useless:                          # not until here: before this the file is still in his own hands
+            try:
+                os.replace(self.folder / "network.npz", self.folder / "network.damaged.npz")
+                self.shut = False
+            except OSError:
+                pass                         # he tries again in a minute
+        elif waited and not self.shut:
+            print(f"His network is open now: {len(self.net.cells)} cells.", flush=True)
+        if self.net.unslept:                 # he was closed before he could sleep on it
+            self._sleep()
+
+    def _sleep(self):
+        """He goes through the day once more. When something goes wrong in that, he goes on as he was before it."""
+        before = copy.deepcopy(self.net)
+        try:
+            self.net.sleep()
+        except Exception as error:  # noqa: BLE001
+            self.net = before
+            self._complain("could not go through the day", error)
+
+    def _clear(self):
+        self.began = self.sampled = 0.0
+        self.samples = 0
+        self.spots: dict[int, list] = {}     # thing id -> [samples it was steadily in view, sum of x, sum of y]
+        self.hidden = np.zeros(FIELDS)       # samples in which someone, or something new, filled this part of the view
+        self.words: dict[int, str | None] = {}       # thing id -> its key in this minute, None for what gets no cell
+        self.pending: tuple | None = None    # a question that waits for its turn: (concept id, question, since)
+
+    def reset(self):
+        """He forgets everything, this too. The file itself is moved away with the rest of his memory."""
+        self.net, self.shut = Experience(), False
+        self._clear()
+
+    def _complain(self, what: str, error: Exception):
+        if what != self.failed:
+            self.failed = what
+            print(f"His network {what}: {type(error).__name__}: {error}", flush=True)
+
+    # -- which things count -----------------------------------------------------
+    @staticmethod
+    def _someone(memory: Memory, thing: dict) -> bool:
+        """Is this a person, part of one, or worn by one? In doubt, yes."""
+        concept = memory.concepts.get(thing.get("concept"))
+        things = [memory.things[i] for i in concept["things"] if i in memory.things] if concept else [thing]
+        guesses = [g for g in ((each.get("guess") or {}).get("name") or "" for each in things) if g]
+        words = set(re.findall(r"[a-z]+", " ".join(guesses + ([concept["name"]] if concept else [])).lower()))
+        if not guesses:                      # the guide model has not said what kind of thing it is: "Omar" may be someone
+            return True
+        if words & (PEOPLE_WORDS | WORN_WORDS | ROLE_WORDS) or any(word.endswith(("man", "woman", "men", "person")) for word in words):
+            return True
+        return any(mentions_person((each.get("guess") or {}).get("line") or "") for each in things)
+
+    def _key(self, memory: Memory, thing_id: int) -> str | None:
+        thing = memory.things.get(thing_id)
+        if thing is None or not thing.get("lasting") or self._someone(memory, thing):
+            return None
+        if thing.get("concept") in memory.concepts:
+            return f"c{thing['concept']}"
+        return f"t{thing_id}" if (thing.get("guess") or {}).get("name") else None
+
+    def _follow(self, memory: Memory):
+        """Names are given, parts are joined under one name, and a thing may turn out to be a person: the cells follow."""
+        for key in list(self.net.at):
+            number = int(key[1:])
+            if key[0] == "t":
+                now = self._key(memory, number)
+                if now is None:
+                    self.net.drop(key)
+                elif now != key:
+                    self.net.join(key, now)
+            elif number not in memory.concepts or not any(self._key(memory, i) for i in memory.concepts[number]["things"]):
+                self.net.drop(key)
+
+    # -- once a second, and once a minute -----------------------------------------
+    def look(self, memory: Memory, steady: list[int], owner: np.ndarray, new: np.ndarray, now: float, mind: "Mind | None"):
+        if now - self.sampled < 1.0 and now >= self.sampled:
+            return
+        if self.shut:
+            if not 0 <= now - self.tried < MOMENT:
+                self.tried = now
+                self._open()
+            return
+        try:
+            self._look(memory, steady, owner, new, now, mind)
+        except Exception as error:  # noqa: BLE001
+            self._complain("stumbled and skips this minute", error)
+            self._clear()
+
+    def _look(self, memory, steady, owner, new, now, mind):
+        if not 0 <= now - self.last < 3 * MOMENT:        # his eyes were shut, or the clock was set: nothing is 'lately'
+            self.net.awake()
+            self._clear()
+        self.last = self.sampled = now
+        self.began = self.began or now
+        self.samples += 1
+        for thing_id in steady:
+            if thing_id not in self.words:
+                self.words[thing_id] = self._key(memory, thing_id)
+        someone = [i for i in steady if self.words[i] is None and i in memory.things and self._someone(memory, memory.things[i])]
+        blocked = (new | np.isin(owner, someone)).ravel()
+        self.hidden += np.bincount(PATCH_FIELD, weights=blocked, minlength=FIELDS) >= HIDDEN_SHARE * FIELD_SIZE
+        flat = owner.ravel()
+        known = flat >= 0
+        if known.any():
+            count = np.bincount(flat[known])
+            across, down = (np.bincount(flat[known], weights=at[known]) for at in (PATCH_X, PATCH_Y))
+            for thing_id in steady:
+                if self.words[thing_id] and thing_id < len(count) and count[thing_id]:
+                    spot = self.spots.setdefault(thing_id, [0, 0.0, 0.0])
+                    spot[0] += 1
+                    spot[1] += across[thing_id] / count[thing_id]
+                    spot[2] += down[thing_id] / count[thing_id]
+        if self.pending:
+            self._ask(memory, mind, now)
+        if now - self.began >= MOMENT:
+            self._minute(memory, now)
+
+    def _minute(self, memory: Memory, now: float):
+        if self.net.unslept and self.net.days[-1] != day_of(now):
+            self._sleep()                    # a day is over and nobody closed him: he goes through it now, just as if
+            self.net.awake()                 # he had been closed at the end of it and opened again
+        self._follow(memory)
+        places: dict[str, list[int]] = {}
+        for thing_id, (count, x, y) in self.spots.items():
+            key = self._key(memory, thing_id)
+            if key and count >= SEEN_SHARE * self.samples:
+                places.setdefault(key, []).append(int(x / count * FIELDS_X) + FIELDS_X * int(y / count * FIELDS_Y))
+        seen = {}
+        for key, fields in places.items():   # of several parts with one name, the one nearest to where it usually is
+            home = self.net.cells[self.net.at[key]].home if key in self.net.at else -1
+            seen[key] = min(fields, key=lambda f: (apart(f, home) if home >= 0 else 0, f))
+        covered = {int(f) for f in np.flatnonzero(self.hidden >= 0.5 * self.samples)}
+        pending = self.pending
+        self._clear()
+        self.pending, self.began, self.sampled = pending, now, now
+        surprise = self.net.moment(now, seen, covered)
+        if surprise:
+            self._noticed(memory, surprise, now)
+        self.save()                          # every minute: closing the window gives him no time to do it at the end
+
+    # -- what he makes of a surprise ------------------------------------------------
+    def _noticed(self, memory: Memory, surprise, now: float):
+        if surprise.kind == "everything":
+            memory.note("noticed", what="everything", text="Almost nothing is where he expects it")
+            return
+        number = int(surprise.key[1:])
+        concept = memory.concepts.get(number) if surprise.key[0] == "c" else None
+        name = concept["name"] if concept else (memory.things[number].get("guess") or {}).get("name") or ""
+        text = {"missing": f'"{name}" is not here, although he expected it',
+                "moved": f'"{name}" is not in its usual place',
+                "odd": f'"{name}" is here, although it never is at this time'}[surprise.kind]
+        memory.note("noticed", what=surprise.kind, name=name, text=text, expected=round(surprise.expected, 2))
+        if concept is None or concept.get("guide_only"):
+            return                           # he asks only about what a person has named
+        before = [q["state"] for q in concept.get("questions", []) if q.get("noticed")]
+        if before[-2:] == ["skipped", "skipped"]:
+            return                           # twice set aside: his guide does not want to be asked this
+        question = {"missing": f'I expected "{name}" to be here now, but it is not. Where is it?',
+                    "moved": f'"{name}" is not in its usual place. Why was it moved?',
+                    "odd": f'"{name}" is never here at this time, but now it is. Why?'}[surprise.kind]
+        self.pending = (number, question, now)
+
+    def _ask(self, memory: Memory, mind: "Mind | None", now: float):
+        concept_id, question, since = self.pending
+        concept = memory.concepts.get(concept_id)
+        if mind is None or concept is None or concept.get("guide_only") or now - since > QUESTION_WAITS:
+            self.pending = None              # it no longer matters, or he was started with --no-mind and asks nothing
+            return
+        waiting = sum(1 for each in memory.concepts.values() if any(q["state"] == "open" for q in each.get("questions", [])))
+        if waiting >= MIND_OPEN_AT_ONCE or now - mind.asked < MIND_REST_SECONDS:
+            return                           # its turn has not come: the same limits as for his other questions
+        if memory.ask(concept_id, question, None, now, noticed=True):
+            self.pending = None
+            mind.asked = now
+            mind.mark("kept", what="question", name=concept["name"], text=question, set=True)
+
+    # -- disk -------------------------------------------------------------------
+    def save(self) -> bool:
+        if self.shut:
+            return False
+        try:
+            self.folder.mkdir(parents=True, exist_ok=True)
+            self.net.save(self.folder)
+            return True
+        except OSError as error:             # another program has the file open: he tries again at the next save
+            self._complain("could not be written down just now", error)
+            return False
+
+    def close(self, memory: Memory):
+        """He closes his eyes and goes through the day once more. The day is written down before that too: when he is cut
+        off in the middle, or something goes wrong, that is what he finds, and he goes through it when he is opened again."""
+        if self.shut:
+            return
+        try:
+            self._follow(memory)
+            self.save()
+            self._sleep()
+            for _ in range(5):
+                if self.save():
+                    return
+                time.sleep(0.5)
+        except KeyboardInterrupt:            # you do not want to wait
+            pass
+        except Exception as error:  # noqa: BLE001
+            self._complain("could not go through the day", error)
 
 
 # ---------------------------------------------------------------------------
@@ -1463,7 +1736,7 @@ class Mind:
                     here[concept["id"]] = concept
             best = None
             for concept in here.values():
-                asked = len(concept.get("questions", []))
+                asked = sum(1 for q in concept.get("questions", []) if not q.get("noticed"))
                 told = any(entry.get("source") != "guide" and not entry.get("naming") for entry in concept["told"])
                 if waiting(concept) or asked >= MIND_PER_NAME:
                     continue
@@ -2563,6 +2836,12 @@ def make_handler(hub: Hub, port: int):
 # ---------------------------------------------------------------------------
 # Run
 # ---------------------------------------------------------------------------
+class PageServer(ThreadingHTTPServer):
+    """The page server. As it comes, Windows lets a second copy of him start on the same address without a word, and the
+    copy that is closed last then writes its memory over the other's. This way the second one is refused."""
+    allow_reuse_address = False
+
+
 def main():
     parser = argparse.ArgumentParser(description="He looks through the camera and tags what is new and what is known.")
     parser.add_argument("--camera", type=int, default=0, help="which camera to use (0 is the laptop's own)")
@@ -2575,13 +2854,14 @@ def main():
     parser.add_argument("--guide-log", action="store_true", help="print every answer the guide model gives")
     parser.add_argument("--no-mind", action="store_true", help="he asks no questions and writes no thoughts about the things you have named")
     parser.add_argument("--mind-log", action="store_true", help="print everything the language model writes")
+    parser.add_argument("--no-network", action="store_true", help="he keeps no network of what he expects, and notices no changes")
     parser.add_argument("--library", type=Path, default=LIBRARY_DIR, help="folder that holds his library")
     parser.add_argument("--no-library", action="store_true", help="he looks nothing up in his library")
     args = parser.parse_args()
 
     hub = Hub()
     try:
-        server = ThreadingHTTPServer((HOST, args.port), make_handler(hub, args.port))
+        server = PageServer((HOST, args.port), make_handler(hub, args.port))
     except OSError:
         raise SystemExit(f"Port {args.port} is already in use. Are his eyes already open in another window?")
     server.daemon_threads = True
@@ -2618,6 +2898,10 @@ def main():
                   "and writes no thoughts.", flush=True)
         looker.mind = hub.mind = Mind(mind_file, hub.told, args.mind_log)
         looker.mind.recall(memory)
+    if not args.no_network:
+        looker.noticer = Noticer(memory)
+        if not looker.noticer.shut:
+            print(f"His own network has {len(looker.noticer.net.cells)} cells.", flush=True)
     library_folder = None if args.no_library else Library.find(args.library)
     if library_folder:
         print("Opening his library in the background.", flush=True)
@@ -2638,6 +2922,8 @@ def main():
                 looker.reset()
                 if looker.mind:
                     looker.mind.reset()
+                if looker.noticer:
+                    looker.noticer.reset()
                 memory.note("forgot_everything")
             while not hub.told.empty():
                 telling = hub.told.get_nowait()
@@ -2684,6 +2970,8 @@ def main():
         camera.close()
         memory.note("closed_eyes")
         kept = memory.save_at_last()
+        if looker.noticer:                   # last, because it takes a moment: his memory is safe by now
+            looker.noticer.close(memory)
         hub.publish({"state": "closed"})
         server.shutdown()
         if kept:

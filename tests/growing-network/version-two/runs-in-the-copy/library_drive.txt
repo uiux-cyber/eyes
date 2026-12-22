@@ -1,0 +1,31 @@
+started 18:20:06
+[   45s] PASS  the guide model named a car and a cat, and his library is open
+[   53s] PASS  he reads nothing about names only the guide model has given
+    what he kept: {'for': 'car', 't': 1797945660.1146362, 'title': 'Automobile', 'wiki': 'simple', 'text': 'A car, or an automobile, is a motor vehicle with wheels. Most definitions of cars state that they run primarily on roads.', 'links': ['motor vehicle', 'wheel', 'road'], 'tried': 0, 'met': []}
+[   54s] PASS  a person agrees it is a car, and he reads about the word in his library
+[   60s] PASS  then he looks up a word he met on that page: 'motor vehicle' -> 'A vehicle is a machine to move people and things. A vehicle is not alive.'
+[   60s] PASS  he still writes his thought from what he was told: "The car is my guide's old car. My guide drives it to the office every day."
+[   74s] PASS  reading changed nothing his thought rests on: one thought, and it is not marked as older
+[   74s] PASS  his diary has what he read
+[   74s] PASS  he stops at 2 words met (at most 2)
+[   74s] PASS  there are two more things to name
+[   75s] PASS  a made-up name: his library holds nothing, and he keeps that
+[   76s] PASS  so his first question says so: 'My library has nothing about "zorblat". What is it?'
+[   81s] PASS  a word with many meanings: he reads none of them
+[  112s] PASS  and asks his usual first question: 'What should I know about "keyboard"?'
+[  112s] PASS  the view into his mind shows what he was handed, what the model wrote and what he kept
+[  112s] PASS  and what he read, and where his library had nothing or too much
+[  112s] PASS  nothing he read is in what the language model was handed for his thought
+[  112s] PASS  the page says talking is switched off
+[  115s] PASS  something typed to him is refused
+[  115s] PASS  and leaves no trace: no line in his mind, no talk kept, nothing for the language model
+[  121s] PASS  the car's page has what he read, apart from what he was told
+[  123s] PASS  "This is not about it": he lets the page he read go, shows that he was told so, and it is off the car's page
+[  133s] PASS  and he does not look the car up again
+[  133s] PASS  the cat's own name is not looked up: the guide model sees an animal there
+[  134s] PASS  forget everything clears the view into his mind as well
+[  134s] PASS  and tells an open page to clear what it still shows
+[  136s] PASS  no outgoing connection was tried
+[  136s] PASS  nothing went wrong in his own output
+27 of 27 passed
+exit 0 18:22:22

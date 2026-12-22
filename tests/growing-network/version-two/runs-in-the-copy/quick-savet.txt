@@ -1,0 +1,55 @@
+PASS  things.json open elsewhere: the save does not go through, and he does not stumble (False)
+PASS  things.json open elsewhere: a single miss is not announced
+PASS  things.json open elsewhere: it stays marked as still to be written
+PASS  things.json open elsewhere: what a person tells him is taken in (True)
+PASS  things.json open elsewhere: the files left behind agree with each other
+PASS  things.json open elsewhere: he could open again from them and look at the new thing
+PASS  things.json open elsewhere: once it is free, everything is written (True)
+PASS  things.json open elsewhere: no half-written file is left
+PASS  things.json locked elsewhere: the save does not go through, and he does not stumble (False)
+PASS  things.json locked elsewhere: a single miss is not announced
+PASS  things.json locked elsewhere: it stays marked as still to be written
+PASS  things.json locked elsewhere: what a person tells him is taken in (True)
+PASS  things.json locked elsewhere: the files left behind agree with each other
+PASS  things.json locked elsewhere: he could open again from them and look at the new thing
+PASS  things.json locked elsewhere: once it is free, everything is written (True)
+PASS  things.json locked elsewhere: no half-written file is left
+PASS  fingerprints.npz open elsewhere: the save does not go through, and he does not stumble (False)
+PASS  fingerprints.npz open elsewhere: a single miss is not announced
+PASS  fingerprints.npz open elsewhere: it stays marked as still to be written
+PASS  fingerprints.npz open elsewhere: what a person tells him is taken in (True)
+PASS  fingerprints.npz open elsewhere: the files left behind agree with each other
+PASS  fingerprints.npz open elsewhere: he could open again from them and look at the new thing
+PASS  fingerprints.npz open elsewhere: once it is free, everything is written (True)
+PASS  fingerprints.npz open elsewhere: no half-written file is left
+PASS  fingerprints.npz locked elsewhere: the save does not go through, and he does not stumble (False)
+PASS  fingerprints.npz locked elsewhere: a single miss is not announced
+PASS  fingerprints.npz locked elsewhere: it stays marked as still to be written
+PASS  fingerprints.npz locked elsewhere: what a person tells him is taken in (True)
+PASS  fingerprints.npz locked elsewhere: the files left behind agree with each other
+PASS  fingerprints.npz locked elsewhere: he could open again from them and look at the new thing
+PASS  fingerprints.npz locked elsewhere: once it is free, everything is written (True)
+PASS  fingerprints.npz locked elsewhere: no half-written file is left
+PASS  diary locked elsewhere: he goes on (no error)
+PASS  diary locked elsewhere: the page still shows the new lines
+PASS  diary locked elsewhere: what he has seen is written all the same
+PASS  once it is free, the lines that waited go in, in order and once each
+PASS  so does the talk
+PASS  a page locked elsewhere: he goes on, and the other page and his memory are written
+PASS  once it is free, the page gets its new line
+PASS  a page whose name goes out of use is open elsewhere: he goes on
+PASS  once it is free, the old page goes
+PASS  while a file stays locked he tries again at his usual pace, not at every look (5 times in 2.6 s at one per 0.5 s)
+PASS  he says it once, and names the file
+PASS  and says once that it is written again
+PASS  closing his eyes, he waits for a file that comes free
+PASS  but not for ever, and then he says it did not go through
+PASS  and the files left behind agree
+PASS  stopped in the middle of the last save, he closes and has a reason to give
+PASS  (the two files now disagree)
+PASS  fingerprints of a thing that is not on the list are let go when he opens
+PASS  and the files agree again after the next save
+PASS  a sound memory is opened as it is
+PASS  an empty memory can be written and opened
+
+53 of 53 passed

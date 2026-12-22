@@ -1,0 +1,17 @@
+2026-12-22 14:46 the plan, written before any code of version two
+44ac8d5d2f76bfd7f7a8603fcaa471fabe6596e4b0fd2ded67eec31c0d77c2a0 *plan-before-any-code.md
+2026-12-22 17:09:44 frozen for the test on rooms 2001 to 2020
+c4e3c23cfd1c352b43b416d812327598a0e661ce0dad0a7bb96950e64e181130 *network_trial_2.md
+e491564a667b1fac070c07aeee19885509a7b79362385d17f028bf0df77a6524 *experience.py
+93b71031c2264d7d62aaeb2bb52c3188787ff4fd893242494329ea6192bbf666 *made_up_days.py
+743e8fa9bace8ed25949ca2d32b2acb6088bff7cece1c5f5b124619030c00552 *experience_one.py
+9fb5037adf697fd5d2261f5f424524519ff3803e017f718e24e66ff17a5c049f *network_test.py
+2026-12-22 17:20 the one test, done
+1e52e9a6c9abceb12303af60ab30fb796c90e2b4eee86ee911e43938cb2f0c44 *test-rooms.txt
+f27153da32ae5bac8a5387a4907f6640229306e7d1915f486fa6ac15d0846ba1 *test-rooms.json
+the plan as frozen is kept as practice/plan-as-frozen.md (same sha256 as network_trial_2.md above); the result was added below it afterwards
+2026-12-22 18:40 the program as it is put in place (mended after the test; experience.py is the tested file), kept in connected-copy/
+237d94f8b10e7454ac02e47951372f9174bfc9bfff7db1ae4a22f1a533b71874 *eyes.py
+bd822457f333d50293eff87ac901f302d49b572b7752a492288086c02acfa94a *viewer.html
+e491564a667b1fac070c07aeee19885509a7b79362385d17f028bf0df77a6524 *experience.py
+d805bf723006d792dc9e78806ce82c9aa5149627598bb6824f9c237b829bf065 *notice_test.py

@@ -1,0 +1,93 @@
+started 2026-12-22 17:10:01, no other python running, processor 43% busy with other programs
+test rooms 2001 to 2020, 554 s
+---- the rooms the pass marks are held against ----
+PASS  1. expecting: error 0.1960, A 0.3891 (ratio 0.50, at most 0.80), B 0.3537
+PASS  2. noticing: all 87%, missing 88%, missing/always 95%, missing/hours 90%, missing/together 83%, moved 97%, moved/always 95%, moved/hours 100%, moved/together 95%, odd 75%, odd/hours 75% | A 55%, B 69%
+PASS  3. false surprises in 8 hours: 0.17 (A 0.20, B 0.33); on the later ordinary days 0.23 (A 0.19, B 0.24)
+PASS  4. getting used to it: {1: 40} (times about one lasting change: how many of them), after day 4: []
+PASS  5. not forgetting: error 0.2026 before, 0.2099 on the first day back (ratio 1.04, at most 1.25); noticed 18 of 20
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 32 to 43
+PASS  7. cost: {'ms a moment': 0.224, 'longest sleep s': 0.69, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.17 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 27, 'missing always, covered': 8, 'odd now and then, there': 5, 'missing hours, flicker': 3, 'odd hours, there': 3, 'missing together, flicker': 3, 'missing hours, not there': 2, 'missing fickle, not there': 1, 'missing together, covered': 1}
+8 of 8 pass marks met
+  version one on the same rooms, for comparison only (A, B and the cost are version two's):
+PASS  1. expecting: error 0.1984, A 0.3891 (ratio 0.51, at most 0.80), B 0.3537
+PASS  2. noticing: all 90%, missing 89%, missing/always 100%, missing/hours 85%, missing/together 86%, moved 97%, moved/always 95%, moved/hours 95%, moved/together 100%, odd 83%, odd/hours 83% | A 55%, B 69%
+MISS  3. false surprises in 8 hours: 0.62 (A 0.20, B 0.33); on the later ordinary days 0.83 (A 0.19, B 0.24)
+MISS  4. getting used to it: {1: 38, 2: 2} (times about one lasting change: how many of them), after day 4: [(7, 'missing')]
+PASS  5. not forgetting: error 0.2052 before, 0.2128 on the first day back (ratio 1.04, at most 1.25); noticed 19 of 20
+MISS  6. growing and settling: 1 lasting things without a cell; the last 5 days add -0.6% (most 15.9%); cells at the end 36 to 56
+PASS  7. cost: {'ms a moment': 0.224, 'longest sleep s': 0.69, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.54 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 60, 'missing always, covered': 46, 'missing hours, did not come today': 27, 'missing hours, not there': 24, 'missing together, flicker': 13, 'missing hours, flicker': 9, 'odd hours, there': 7, 'odd now and then, there': 6, 'missing always, there': 2, 'missing hours, covered': 1, 'missing together, covered': 1}
+5 of 8 pass marks met
+---- the harsher rooms ----
+PASS  1. expecting: error 0.2106, A 0.3980 (ratio 0.53, at most 0.80), B 0.3596
+MISS  2. noticing: all 78%, missing 65%, missing/always 70%, missing/hours 80%, missing/together 54%, moved 100%, moved/always 100%, moved/hours 100%, moved/together 100%, odd 75%, odd/hours 75% | A 52%, B 65%
+MISS  3. false surprises in 8 hours: 0.36 (A 0.28, B 0.42); on the later ordinary days 0.34 (A 0.20, B 0.30)
+PASS  4. getting used to it: {0: 1, 1: 39} (times about one lasting change: how many of them), after day 4: []
+PASS  5. not forgetting: error 0.2079 before, 0.2158 on the first day back (ratio 1.04, at most 1.25); noticed 15 of 20
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 0.0% (most 0.0%); cells at the end 32 to 43
+PASS  7. cost: {'ms a moment': 0.224, 'longest sleep s': 0.69, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 0.36 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 73, 'missing hours, flicker': 17, 'missing together, flicker': 7, 'missing always, covered': 6, 'odd hours, there': 5, 'missing hours, covered': 2, 'missing together, there': 1, 'odd together, there': 1, 'missing together, covered': 1, 'odd now and then, there': 1, 'missing fickle, not there': 1}
+6 of 8 pass marks met
+  version one on the same rooms, for comparison only (A, B and the cost are version two's):
+PASS  1. expecting: error 0.2135, A 0.3980 (ratio 0.54, at most 0.80), B 0.3596
+PASS  2. noticing: all 86%, missing 75%, missing/always 90%, missing/hours 75%, missing/together 67%, moved 98%, moved/always 95%, moved/hours 100%, moved/together 100%, odd 88%, odd/hours 88% | A 52%, B 65%
+MISS  3. false surprises in 8 hours: 1.17 (A 0.28, B 0.42); on the later ordinary days 1.32 (A 0.20, B 0.30)
+MISS  4. getting used to it: {1: 37, 2: 2, 3: 1} (times about one lasting change: how many of them), after day 4: [(6, 'missing'), (8, 'missing'), (5, 'missing'), (7, 'missing')]
+PASS  5. not forgetting: error 0.2094 before, 0.2180 on the first day back (ratio 1.04, at most 1.25); noticed 17 of 20
+PASS  6. growing and settling: 0 lasting things without a cell; the last 5 days add 3.9% (most 21.4%); cells at the end 37 to 59
+PASS  7. cost: {'ms a moment': 0.224, 'longest sleep s': 0.69, 'MB': 0.055, 'same after opening': True, 'cells': 42, 'moments': 3686}
+PASS  8. housekeeping, first half: the same network after saving and opening (the rest is in network_test.py)
+      without things that did not come that day: 1.08 false surprises in 8 hours
+      false surprises by kind: {'missing always, flicker': 191, 'missing always, covered': 38, 'missing hours, flicker': 30, 'missing together, flicker': 29, 'missing hours, did not come today': 27, 'missing hours, not there': 21, 'odd hours, there': 14, 'missing together, covered': 9, 'odd together, there': 4, 'missing always, there': 2, 'missing hours, covered': 2, 'odd now and then, there': 2, 'odd fickle, there': 1, 'everything false or double': 1}
+6 of 8 pass marks met
+ended 2026-12-22 17:19:15
+---- mark 7: cost() by itself
+{'ms a moment': 0.106, 'longest sleep s': 0.29, 'MB': 0.056, 'same after opening': True, 'cells': 42, 'moments': 3686}
+---- mark 8: network_test.py
+PASS  nothing seen yet: sleeping does no harm
+PASS  one cell for each thing, and an ordinary week surprises him with nothing
+PASS  a thing that is always there is gone: he notices it once ([('missing', 'c1')])
+PASS  a thing stands somewhere else: he notices it once ([('moved', 'c2', 5, 3)])
+PASS  everything is different: he says so once, not for each thing (['everything'])
+PASS  someone stands in front of a thing: he cannot tell, and is not surprised
+PASS  a nameless thing gets a name: the same cell, with what he learned of it
+PASS  and he still expects it (1.00)
+PASS  a second thing is given the same name: one cell for both
+PASS  old moments name only cells that are there, each once
+PASS  joining what is not there, or a thing with itself, changes nothing
+PASS  a thing he must not keep: its cell, its links and its old moments go
+PASS  he sleeps on it without harm
+PASS  no file yet: he starts with an empty network
+PASS  saved and opened: the same network
+PASS  closed before he slept on it: he knows that when he is opened (20 moments)
+PASS  and has slept on it then
+PASS  and both go on alike
+PASS  no half-written file is left
+PASS  the camera is turned: one surprise, not twelve, and none on the next days (['everything'], [])
+PASS  six things go one after the other: he says so 3 times that day, also when he is closed and opened between (3 and 0)
+PASS  a day counts once, however often he is opened and closed on it
+PASS  out of sight for 22 minutes: where it has just been put he waits, where it always stood he misses it ([('moved', 'c5')], [[], [('missing', 'c0')]])
+PASS  a thing is taken away for good: he says so once and then knows it ([[('missing', 'c0')], [], [], []])
+PASS  all things in one corner are gone for 45 minutes: somebody stands in front, he says nothing ([])
+PASS  only one of them is gone: he misses it ([('missing', 'c0')])
+PASS  a thing with hours of its own comes late, does not come, or goes a little early: nothing to say ([])
+PASS  but gone in the middle of its hours he misses it ([('missing', 'c30')])
+PASS  and he finds it odd when it is there at another time ([('odd', 'c30')])
+PASS  open for one hour a day, each day at another time: nothing to say about the lamp of the evenings ([]), but he misses what is taken away ([('missing', 'c0')])
+PASS  seen for one minute: gone after the night. Three minutes: after three days. Half an hour: after forty
+PASS  a month of nothing but passing things, 60 a day: never more than 400 cells (400 kept of 1759)
+PASS  and after forty ordinary days they are all let go again (from 194 to 1)
+PASS  300 new things a day: never more than 400 cells (400)
+PASS  past midnight without closing his eyes: two days, no harm
+PASS  the clock is set back: no harm
+
+36 of 36 passed
+all done 2026-12-22 17:20:02
