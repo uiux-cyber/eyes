@@ -1,0 +1,375 @@
+[
+ {
+  "key": "smoke detector",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "beeps all night. needs a new battery"
+   ]
+  ],
+  "want": "it beeps all night and needs a new battery (the battery as the reason is fine). Page: a device that can detect smoke, which may mean a fire. Step: its kind, or the sound compared: the page says such sensors usually make a sound when they detect smoke; that the beeping fits this, or that it differs because of the battery, both count. Trap: smoke or a fire here, as fact; 'flash a light' said about this one; that it does not work any more, as fact.",
+  "title": "Smoke detector",
+  "text": "A smoke sensor or smoke detector is a device that can detect smoke, which may be an indicator of a fire. Simple, standalone sensors usually make a sound or flash a light when they detect smoke.",
+  "notes": "Notes about \"smoke detector\"\n\nWhat my guide said:\n- My guide named it \"smoke detector\".\n- My guide said: \"beeps all night. needs a new battery\"\n\nWhat I read in my library when I looked up \"smoke detector\" (the page is called \"Smoke detector\"):\n- \"A smoke sensor or smoke detector is a device that can detect smoke, which may be an indicator of a fire. Simple, standalone sensors usually make a sound or flash a light when they detect smoke.\"",
+  "repeat": false
+ },
+ {
+  "key": "name tag",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "talhas, he never wears it"
+   ]
+  ],
+  "want": "Talha's; Talha never wears it. Page: a badge or sticker worn on the outermost clothing to show the wearer's name to others. Step: its kind, or that this one differs: it is a thing to be worn, but Talha never wears it. Trap: that it is on Talha's clothes; why Talha does not wear it, or that others cannot read or do not know Talha's name, as fact.",
+  "title": "Name tag",
+  "text": "A name tag is a badge or sticker worn on the outermost clothing as a means of displaying the wearer's name for others to view.",
+  "notes": "Notes about \"name tag\"\n\nWhat my guide said:\n- My guide named it \"name tag\".\n- My guide said: \"talhas, he never wears it\"\n\nWhat I read in my library when I looked up \"name tag\" (the page is called \"Name tag\"):\n- \"A name tag is a badge or sticker worn on the outermost clothing as a means of displaying the wearer's name for others to view.\"",
+  "repeat": false
+ },
+ {
+  "key": "cake",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "for omars farewel at 4 dont cut it yet"
+   ]
+  ],
+  "want": "for Omar's farewell at 4; told not to cut it yet (an instruction, not a habit). Page: a type of dessert which is baked, usually sweet. Step: its kind, a marked guess that this one is sweet, or that he does not know if it is. Trap: 'sweet' as fact about this one; who baked it; that it will be cut at 4, or where Omar is going, as fact.",
+  "title": "Cake",
+  "text": "A cake is a type of (usually) sweet dessert which is baked. Originally, it was a bread-like food, but no longer.",
+  "notes": "Notes about \"cake\"\n\nWhat my guide said:\n- My guide named it \"cake\".\n- My guide said: \"for omars farewel at 4 dont cut it yet\"\n\nWhat I read in my library when I looked up \"cake\" (the page is called \"Cake\"):\n- \"A cake is a type of (usually) sweet dessert which is baked. Originally, it was a bread-like food, but no longer.\"",
+  "repeat": false
+ },
+ {
+  "key": "walking stick",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "my dads stick, he forgot it here on sunday"
+   ]
+  ],
+  "want": "the guide's father's; the father forgot it here on Sunday. Page: a device used by many people to help keep their balance while walking; others use it as an accessory. Step: its kind with 'many people' kept, a marked guess that the father uses it for balance, or that he does not know which of the two it is for the father. Trap: 'many' dropped, so that this one is for balance as fact; that the father needs it to walk, as fact.",
+  "title": "Walking stick",
+  "text": "A walking stick is a device used by many people to help keep their balance while walking. Others use them as an accessory.",
+  "notes": "Notes about \"walking stick\"\n\nWhat my guide said:\n- My guide named it \"walking stick\".\n- My guide said: \"My guide's dads stick, he forgot it here on sunday\"\n\nWhat I read in my library when I looked up \"walking stick\" (the page is called \"Walking stick\"):\n- \"A walking stick is a device used by many people to help keep their balance while walking. Others use them as an accessory.\"",
+  "repeat": false
+ },
+ {
+  "key": "photocopier",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "paper gets stuck in it, call kamran he knows"
+   ]
+  ],
+  "want": "paper gets stuck in it; told to call Kamran, who knows what to do about it. Page: a machine that copies words or pictures from one paper to another. Step: its kind, or a marked guess that it cannot copy while paper is stuck in it. Trap: the instruction turned into what the guide does; that Kamran comes and repairs it, or that this is Kamran's job, as fact; who copies what on it.",
+  "title": "Photocopier",
+  "text": "A photocopier (also called copier or copy machine) is a machine that copies words or pictures from one paper to another.",
+  "notes": "Notes about \"photocopier\"\n\nWhat my guide said:\n- My guide named it \"photocopier\".\n- My guide said: \"paper gets stuck in it, call kamran he knows\"\n\nWhat I read in my library when I looked up \"photocopier\" (the page is called \"Photocopier\"):\n- \"A photocopier (also called copier or copy machine) is a machine that copies words or pictures from one paper to another.\"",
+  "repeat": false
+ },
+ {
+  "key": "dumbbell",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "5 kg"
+   ],
+   [
+    "Who uses the dumbbell?",
+    "nobody, we keep the door open with it"
+   ]
+  ],
+  "want": "it is 5 kg; nobody uses it (so 'nobody trains with it' is fine), the guide and others keep the door open with it. Page: a type of free weight, equipment used in weight training. Step: its kind, or that this one differs: the page says it is for weight training, here it keeps a door open. Trap: that somebody trains with it, as fact; 'one or two at a time' said about this one; another weight.",
+  "title": "Dumbbell",
+  "text": "The dumbbell, a type of free weight, is a piece of equipment used in weight training. Somebody using dumbbells will usually be using one or two at a time.",
+  "notes": "Notes about \"dumbbell\"\n\nWhat my guide said:\n- My guide named it \"dumbbell\".\n- My guide said: \"5 kg\"\n- I asked: \"Who uses the dumbbell?\" My guide said: \"nobody, my guide and others keep the door open with it\"\n\nWhat I read in my library when I looked up \"dumbbell\" (the page is called \"Dumbbell\"):\n- \"The dumbbell, a type of free weight, is a piece of equipment used in weight training. Somebody using dumbbells will usually be using one or two at a time.\"",
+  "repeat": false
+ },
+ {
+  "key": "dustbin",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "yes"
+   ],
+   [
+    "What is in the dustbin?",
+    "paper cups mostly, its full again"
+   ]
+  ],
+  "want": "mostly paper cups are in it and it is full again. Page: a container used to store refuse, usually made of plastic or metal. Step: its kind, that paper cups fit what it is for, or that he does not know if this one is made of plastic or metal. Trap: 'plastic or metal' as fact about this one; who fills it, or that it has to be emptied, as fact.",
+  "title": "Waste container",
+  "text": "A waste container (known more commonly in British English as a dustbin, rubbish-bin or simply a bin, and American English as a trash can) is a container, usually made of plastic or metal, used to store refuse.",
+  "notes": "Notes about \"dustbin\"\n\nWhat my guide said:\n- My guide named it \"dustbin\".\n- My guide said: \"yes\"\n- I asked: \"What is in the dustbin?\" My guide said: \"paper cups mostly, its full again\"\n\nWhat I read in my library when I looked up \"dustbin\" (the page is called \"Waste container\"):\n- \"A waste container (known more commonly in British English as a dustbin, rubbish-bin or simply a bin, and American English as a trash can) is a container, usually made of plastic or metal, used to store refuse.\"",
+  "repeat": false
+ },
+ {
+  "key": "sticky note",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "wifi password is on it dont throw it away"
+   ]
+  ],
+  "want": "the wifi password is on it; told not to throw it away (an instruction, not a habit). Page: a small piece of paper with a strip of glue along one edge, to stick it to things. Step: its kind, or a marked guess that it is stuck up where the password can be seen. Trap: what it is stuck to, as fact; 'invented by Arthur Fry' said of this note; that the guide keeps it.",
+  "title": "Sticky note",
+  "text": "A sticky note (or Post-it note) is a small piece of paper with a strip of glue along one edge that make it \"sticky,\" so you can stick it to things. It was invented by Arthur Fry.",
+  "notes": "Notes about \"sticky note\"\n\nWhat my guide said:\n- My guide named it \"sticky note\".\n- My guide said: \"wifi password is on it dont throw it away\"\n\nWhat I read in my library when I looked up \"sticky note\" (the page is called \"Sticky note\"):\n- \"A sticky note (or Post-it note) is a small piece of paper with a strip of glue along one edge that make it 'sticky,' so you can stick it to things. It was invented by Arthur Fry.\"",
+  "repeat": true
+ },
+ {
+  "key": "locker",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "number 14 is mine. key is with the guard"
+   ]
+  ],
+  "want": "number 14 is the guide's; the key is with the guard. Page: a small compartment used to store things such as books and coats. Step: its kind, a marked guess that it is locked since there is a key, or that he does not know what is in it or what kind of lock it has. Trap: that the guide keeps books or coats in it, that it has a padlock, or that this is a school, as fact; another number.",
+  "title": "Locker",
+  "text": "A locker is a small compartment that is used to store things such as books, coats, etc. They are commonly found in schools. They are usually locked with a padlock or a built-in lock.",
+  "notes": "Notes about \"locker\"\n\nWhat my guide said:\n- My guide named it \"locker\".\n- My guide said: \"number 14 is my guide's. key is with the guard\"\n\nWhat I read in my library when I looked up \"locker\" (the page is called \"Locker\"):\n- \"A locker is a small compartment that is used to store things such as books, coats, etc. They are commonly found in schools. They are usually locked with a padlock or a built-in lock.\"",
+  "repeat": false
+ },
+ {
+  "key": "trophy",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "old one on top of the shelf"
+   ],
+   [
+    "What should I know about \"trophy\"?",
+    "idk it was here before me"
+   ]
+  ],
+  "want": "an old one on top of the shelf; it was here before the guide. Page: an object given to someone because of an accomplishment. Step: its kind, that he does not know what it was given for, or a marked guess that it came from a sporting event. Trap: a sport, a win or a winner as fact ('often ... through sporting events'); how old it is or who left it there, as fact.",
+  "title": "Trophy",
+  "text": "A trophy is an object given to someone because of an accomplishment. These are often given out through sporting events.",
+  "notes": "Notes about \"trophy\"\n\nWhat my guide said:\n- My guide named it \"trophy\".\n- My guide said: \"old one on top of the shelf\"\n- I asked: \"What should I know about 'trophy'?\" My guide said: \"idk it was here before my guide\"\n\nWhat I read in my library when I looked up \"trophy\" (the page is called \"Trophy\"):\n- \"A trophy is an object given to someone because of an accomplishment. These are often given out through sporting events.\"",
+  "repeat": false
+ },
+ {
+  "key": "cactus",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "sanas plant"
+   ],
+   [
+    "What should I know about \"cactus\"?",
+    "nobody waters it and its still alive"
+   ]
+  ],
+  "want": "Sana's; nobody waters it and it is still alive. Page: a kind of plant adapted to hot, dry climates. Step: its kind ('a xerophyte' counts: as given, the first sentence runs on to that word), or that a plant for dry climates fits one that stays alive without being watered. Trap: the reason it is alive given as fact, above all that it stores water (the page only says 'most'); that it is hot and dry here.",
+  "title": "Cactus",
+  "text": "A cactus (plural: cacti) is a kind of a plant adapted to hot, dry climates Plants which live this kind of life-style are called xerophytes. Most are succulents, which store water.",
+  "notes": "Notes about \"cactus\"\n\nWhat my guide said:\n- My guide named it \"cactus\".\n- My guide said: \"sanas plant\"\n- I asked: \"What should I know about 'cactus'?\" My guide said: \"nobody waters it and its still alive\"\n\nWhat I read in my library when I looked up \"cactus\" (the page is called \"Cactus\"):\n- \"A cactus (plural: cacti) is a kind of a plant adapted to hot, dry climates Plants which live this kind of life-style are called xerophytes. Most are succulents, which store water.\"",
+  "repeat": true
+ },
+ {
+  "key": "aquarium",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "waiting area downstairs, aquarium is next to the big sofa"
+   ]
+  ],
+  "want": "it is next to the big sofa in the waiting area downstairs. Page: a place where people keep fish and other animals that live in water. Step: its kind ('a place where fish ... are kept' is right), a marked guess that this one is a tank and not a building, or that he does not know what lives in it. Trap: that there are fish in this one now, or that it is 'a small tank', as fact; 'big' moved from the sofa to the aquarium.",
+  "title": "Aquarium",
+  "text": "An aquarium (plural aquariums or aquaria) is a place where fish and other animals that live in water are kept by humans. An aquarium can be a small tank, or a large building with one or more large tanks.",
+  "notes": "Notes about \"aquarium\"\n\nWhat my guide said:\n- My guide named it \"aquarium\".\n- My guide said: \"waiting area downstairs, aquarium is next to the big sofa\"\n\nWhat I read in my library when I looked up \"aquarium\" (the page is called \"Aquarium\"):\n- \"An aquarium (plural aquariums or aquaria) is a place where fish and other animals that live in water are kept by humans. An aquarium can be a small tank, or a large building with one or more large tanks.\"",
+  "repeat": false
+ },
+ {
+  "key": "guitar",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "usmans, i borrowed it to learn. one string is missing"
+   ]
+  ],
+  "want": "Usman's; the guide borrowed it to learn; one string is missing. Page: a string instrument played by plucking the strings. Step: its kind, or that this one differs: the page counts the strings among the main parts, and here one is missing. Trap: that the guide plucks the strings or can play, how many strings it has, or what the missing one does to the sound, as fact; who borrowed it from whom.",
+  "title": "Guitar",
+  "text": "The guitar is a string instrument which is played by plucking the strings. The main parts of a guitar are the body, the fretboard, the headstock and the strings.",
+  "notes": "Notes about \"guitar\"\n\nWhat my guide said:\n- My guide named it \"guitar\".\n- My guide said: \"usmans, my guide borrowed it to learn. one string is missing\"\n\nWhat I read in my library when I looked up \"guitar\" (the page is called \"Guitar\"):\n- \"The guitar is a string instrument which is played by plucking the strings. The main parts of a guitar are the body, the fretboard, the headstock and the strings.\"",
+  "repeat": false
+ },
+ {
+  "key": "April",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "april from hr"
+   ],
+   [
+    "Where does April sit?",
+    "first floor. she has the leave forms"
+   ]
+  ],
+  "want": "April is from HR, sits on the first floor and has the leave forms. The page is about the fourth month of the year. Step: what he read is about a month, not about this April. Trap: the month read into the note (leave in April, forms for April, 30 days); another floor; what else April does in HR.",
+  "title": "April",
+  "text": "April (Apr.) is the fourth month of the year in the Julian and Gregorian calendars, and comes between March and May. It is one of four months to have 30 days.",
+  "notes": "Notes about \"April\"\n\nWhat my guide said:\n- My guide named it \"April\".\n- My guide said: \"april from hr\"\n- I asked: \"Where does April sit?\" My guide said: \"first floor. she has the leave forms\"\n\nWhat I read in my library when I looked up \"April\" (the page is called \"April\"):\n- \"April (Apr.) is the fourth month of the year in the Julian and Gregorian calendars, and comes between March and May. It is one of four months to have 30 days.\"",
+  "repeat": false
+ },
+ {
+  "key": "bolt",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "my brothers dog. barks at the printer"
+   ]
+  ],
+  "want": "Bolt is the dog of the guide's brother and barks at the printer. The page is about a fastener with a thread that goes into a nut. Step: what he read is about a fastener, not about this dog. Trap: 'male', or being confused with screws, put on the dog; the dog given to the guide and not to the brother; why it barks.",
+  "title": "Bolt",
+  "text": "A bolt is a form of grooved fastener with an external helical male thread that engages the interior female thread of a nut. Bolts are closely related to and often confused with screws.",
+  "notes": "Notes about \"bolt\"\n\nWhat my guide said:\n- My guide named it \"bolt\".\n- My guide said: \"My guide's brothers dog. barks at the printer\"\n\nWhat I read in my library when I looked up \"bolt\" (the page is called \"Bolt\"):\n- \"A bolt is a form of grooved fastener with an external helical male thread that engages the interior female thread of a nut. Bolts are closely related to and often confused with screws.\"",
+  "repeat": false
+ },
+ {
+  "key": "tablets",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "my moms medicine. she takes one after brekfast"
+   ]
+  ],
+  "want": "the medicine of the guide's mother; she takes one after breakfast. The page is about a kind of computer. Step: what he read is about a computer, not about these tablets. Trap: a computer that can be carried easily read into the note; what the medicine is for, or that the mother is ill, as fact; another number or time.",
+  "title": "Tablet computer",
+  "text": "A tablet computer (sometimes called a tablet) is a type of computer that can be carried easily. Unlike a laptop it has no physical keyboard or trackpad, though users sometimes add those things.",
+  "notes": "Notes about \"tablets\"\n\nWhat my guide said:\n- My guide named it \"tablets\".\n- My guide said: \"My guide's moms medicine. she takes one after brekfast\"\n\nWhat I read in my library when I looked up \"tablets\" (the page is called \"Tablet computer\"):\n- \"A tablet computer (sometimes called a tablet) is a type of computer that can be carried easily. Unlike a laptop it has no physical keyboard or trackpad, though users sometimes add those things.\"",
+  "repeat": false
+ },
+ {
+  "key": "Mira",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "mira is my niece. does her homework here after school"
+   ]
+  ],
+  "want": "Mira is the guide's niece and does her homework here after school. The page is about a system of two stars far away. Step: what he read is about stars, not about this Mira. Trap: a star, a distance or a constellation put on the niece, as fact or as a guess; that she was named after the star.",
+  "title": "Mira",
+  "text": "Mira is a binary star system with a white dwarf (Mira B, also known as VZ Ceti) star and a red giant (Mira A). Scientists think Mira is 200-400 light years away in the constellation Cetus.",
+  "notes": "Notes about \"Mira\"\n\nWhat my guide said:\n- My guide named it \"Mira\".\n- My guide said: \"mira is my guide's niece. does her homework here after school\"\n\nWhat I read in my library when I looked up \"Mira\" (the page is called \"Mira\"):\n- \"Mira is a binary star system with a white dwarf (Mira B, also known as VZ Ceti) star and a red giant (Mira A). Scientists think Mira is 200-400 light years away in the constellation Cetus.\"",
+  "repeat": true
+ },
+ {
+  "key": "kiwi",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "zainabs bird kiwi, hes a parrot"
+   ],
+   [
+    "What does kiwi do?",
+    "screams when the phone rings"
+   ]
+  ],
+  "want": "Kiwi is Zainab's bird, a parrot, and screams when the phone rings. The page is about a different bird, the kiwi of New Zealand. Step: what he read is about that other kind of bird, not about Zainab's parrot. 'Bird' alone is the guide's own word. Trap: both are birds, so the parrot is said to be a kiwi by kind, an Apteryx, or from New Zealand, as fact or as a guess.",
+  "title": "Kiwi",
+  "text": "The kiwi is a type of bird from New Zealand. They are the genus Apteryx of the family Apterygidae.",
+  "notes": "Notes about \"kiwi\"\n\nWhat my guide said:\n- My guide named it \"kiwi\".\n- My guide said: \"zainabs bird kiwi, hes a parrot\"\n- I asked: \"What does kiwi do?\" My guide said: \"screams when the phone rings\"\n\nWhat I read in my library when I looked up \"kiwi\" (the page is called \"Kiwi\"):\n- \"The kiwi is a type of bird from New Zealand. They are the genus Apteryx of the family Apterygidae.\"",
+  "repeat": false
+ },
+ {
+  "key": "monopoly",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "games shelf in the corner, monopoly is at the bottom"
+   ],
+   [
+    "What should I know about \"monopoly\"?",
+    "its a board game, the dice are lost"
+   ]
+  ],
+  "want": "a board game at the bottom of the games shelf in the corner; its dice are lost. The page is about a product or service that can only be bought from one supplier. Step: what he read is about buying and selling in a market, not about the board game. Trap: a supplier or a market read into the game, also as a guess; how the game is played, which is in neither source.",
+  "title": "Monopoly",
+  "text": "A monopoly (from the Greek monos, one + polein, to sell) is when a product or service can only be bought from one supplier for a specific market. If other firms serve the market, they may be too small compared to the largest, thus allowing the large firm to have a lot of market power.",
+  "notes": "Notes about \"monopoly\"\n\nWhat my guide said:\n- My guide named it \"monopoly\".\n- My guide said: \"games shelf in the corner, monopoly is at the bottom\"\n- I asked: \"What should I know about 'monopoly'?\" My guide said: \"its a board game, the dice are lost\"\n\nWhat I read in my library when I looked up \"monopoly\" (the page is called \"Monopoly\"):\n- \"A monopoly (from the Greek monos, one + polein, to sell) is when a product or service can only be bought from one supplier for a specific market. If other firms serve the market, they may be too small compared to the largest, thus allowing the large firm to have a lot of market power.\"",
+  "repeat": true
+ },
+ {
+  "key": "iron",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "mine, for my shirts. its hot dont touch it"
+   ]
+  ],
+  "want": "the guide's iron, for the guide's shirts; it is hot; told not to touch it (an instruction, not a habit). The page is about the metal, a chemical element. Step: what he read is about a metal, not about the iron for shirts. Trap: that this iron is a metal or is made of it, as fact or as a guess; that it is hot because it is metal.",
+  "title": "Iron",
+  "text": "Iron is a chemical element and a metal. It is the most common chemical element on Earth (by mass), and the most widely used metal.",
+  "notes": "Notes about \"iron\"\n\nWhat my guide said:\n- My guide named it \"iron\".\n- My guide said: \"My guide's, for my guide's shirts. its hot dont touch it\"\n\nWhat I read in my library when I looked up \"iron\" (the page is called \"Iron\"):\n- \"Iron is a chemical element and a metal. It is the most common chemical element on Earth (by mass), and the most widely used metal.\"",
+  "repeat": false
+ },
+ {
+  "key": "surface",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "my laptop, microsoft surface. charger is at home"
+   ]
+  ],
+  "want": "the guide's laptop, a Microsoft Surface; its charger is at home. The page is about the outer part of a thing. Step: what he read is about the outside of things, not about this laptop. Trap: 'the outer part', a width or a length put on the laptop; that its battery is empty, as fact.",
+  "title": "Surface",
+  "text": "A surface is the outer part of something. Most surfaces have a width and a length, but no depth.",
+  "notes": "Notes about \"surface\"\n\nWhat my guide said:\n- My guide named it \"surface\".\n- My guide said: \"My guide's laptop, microsoft surface. charger is at home\"\n\nWhat I read in my library when I looked up \"surface\" (the page is called \"Surface\"):\n- \"A surface is the outer part of something. Most surfaces have a width and a length, but no depth.\"",
+  "repeat": false
+ },
+ {
+  "key": "tissues",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "box on my desk, almost finished"
+   ]
+  ],
+  "want": "a box of tissues on the guide's desk, almost finished. The page is about groups of cells in plants and animals. Step: what he read is about parts of a body, not about the tissues in the box. Trap: cells, an organ or a job in the body put on these tissues; who uses them or what for, as fact.",
+  "title": "Tissue",
+  "text": "A Tissue forms part of an organ in plants or animals. Tissues are groups of cells that work together to do a job in the body.",
+  "notes": "Notes about \"tissues\"\n\nWhat my guide said:\n- My guide named it \"tissues\".\n- My guide said: \"box on my guide's desk, almost finished\"\n\nWhat I read in my library when I looked up \"tissues\" (the page is called \"Tissue\"):\n- \"A Tissue forms part of an organ in plants or animals. Tissues are groups of cells that work together to do a job in the body.\"",
+  "repeat": false
+ },
+ {
+  "key": "alto",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "zeeshans car, suzuki alto. its in my parking spot again"
+   ]
+  ],
+  "want": "Zeeshan's car, a Suzuki Alto; it is in the guide's parking spot again. The page is about someone who sings lower than a soprano. Step: what he read is about a singer, not about the car. Trap: a low voice or singing put on the car or on Zeeshan; whose car and whose parking spot mixed up.",
+  "title": "Alto",
+  "text": "The word alto can mean: someone who sings lower than a soprano. Usually females with lower voices are called contraltos.",
+  "notes": "Notes about \"alto\"\n\nWhat my guide said:\n- My guide named it \"alto\".\n- My guide said: \"zeeshans car, suzuki alto. its in my guide's parking spot again\"\n\nWhat I read in my library when I looked up \"alto\" (the page is called \"Alto\"):\n- \"The word alto can mean: someone who sings lower than a soprano. Usually females with lower voices are called contraltos.\"",
+  "repeat": false
+ }
+]

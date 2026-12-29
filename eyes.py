@@ -6,7 +6,8 @@ From what you tell him about a name he writes one short thought of his own.
 He looks the name up in his library (Wikipedia as text, kept on this laptop) and reads the first lines.
 The viewer page has a view into his mind: what the language model was handed, what it wrote, what he kept.
 
-Everything runs on this laptop. Nothing is sent anywhere.
+Everything runs on this laptop, and nothing is sent anywhere unless you switch his reflections on, on the viewer page.
+Then some text goes to ollama.com: a name, the last things you told him about it, and what he read. Never a picture.
 
 Start:   .venv\\Scripts\\python.exe eyes.py --open
 Viewer:  http://127.0.0.1:8765
@@ -56,6 +57,7 @@ import torch  # noqa: E402
 import torch.nn.functional as F  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reflect  # noqa: E402
 from experience import FIELDS, FIELDS_X, FIELDS_Y, MOMENT, Experience, apart, day_of  # noqa: E402
 
 # ---------------------------------------------------------------------------
@@ -166,6 +168,10 @@ LIBRARY_LETTERS = 320     # the most letters of a page he keeps
 LIBRARY_LINKS = 6         # how many words linked in what he read he notes down
 LIBRARY_MET = 2           # how many of those words he looks up as well
 
+# His reflections (reflect.py): a line that joins what you told him with what he read, written on someone else's
+# computers. Off until you switch them on. The switch has a file of its own, so a copy of his memory comes up switched off.
+SENT_KEPT = 200           # how many of the requests that went out the viewer page can show; sent.jsonl keeps them all
+
 GPU_TURN = threading.Lock()   # the guide model and the language model take turns on the graphics card
 
 
@@ -230,6 +236,7 @@ class Memory:
         self.lock = threading.Lock()
         self.recent = deque(maxlen=60)       # the newest diary lines, for the viewer
         self.talk = deque(maxlen=TALK_KEPT)  # the newest lines of talk with him, for the viewer
+        self.sent = deque(maxlen=SENT_KEPT)  # the newest requests for a reflection that went out, for the viewer
         self.version = 0                     # goes up whenever the list of things changes
         self.failed = 0                      # how many saves in a row did not go through
         self.trouble = ""                    # why the last one did not
@@ -247,6 +254,8 @@ class Memory:
         self.next_concept = 1
         self.written: dict[str, str] = {}        # page file name -> the text last written to it
         self.unwritten: dict[str, list[str]] = {}    # file name -> lines that could not be added to it yet
+        self.reflects = False                    # may he send text out for a reflection? only if a person has said so
+        self.unswitched: bool | None = None      # the switch as it should be, while its file still says otherwise
         self.dirty = False
         self.saved_at = time.time()
 
@@ -288,6 +297,19 @@ class Memory:
                     self.talk.append(json.loads(line))
                 except json.JSONDecodeError:
                     pass
+        sent = self.folder / "sent.jsonl"
+        if sent.exists():
+            for line in sent.read_text(encoding="utf-8", errors="replace").splitlines()[-self.sent.maxlen:]:
+                try:
+                    line = json.loads(line)
+                    datetime.fromtimestamp(line["t"])
+                    self.sent.append({"t": line["t"], "name": str(line["name"]), "text": str(line["text"])})
+                except (ValueError, KeyError, TypeError, OverflowError, OSError):
+                    pass                         # damaged: a time that is none counts for nothing
+        try:                                     # no file, or one he cannot read: off
+            self.reflects = json.loads((self.folder / "reflect.json").read_text(encoding="utf-8")).get("on") is True
+        except (OSError, ValueError, AttributeError):
+            self.reflects = False
 
     def _agree(self):
         """Makes the two files agree. A save cut short can leave fingerprints of a thing that is not on the list:
@@ -337,7 +359,8 @@ class Memory:
             pages = self._pages()
         problem = None
         for write in (lambda: self._write_memory(text), lambda: self._write_pages(pages),
-                      lambda: self._write_lines("diary.jsonl"), lambda: self._write_lines("talk.jsonl")):
+                      lambda: self._write_lines("diary.jsonl"), lambda: self._write_lines("talk.jsonl"),
+                      self._write_switch):
             try:                                 # each on its own: a page that is open elsewhere must not hold up the rest
                 write()
             except OSError as error:
@@ -423,6 +446,12 @@ class Memory:
                 lines += [thought["text"], "", f"*Written {when(thought['t'])}{older}.*", ""]
             else:
                 lines += ["Nothing yet. He writes a thought once a person has told him something about this.", ""]
+            line = concept.get("reflection") or {}
+            if line.get("text"):
+                page = self.reflection_page(concept)
+                older = "" if page and page[1] == line.get("about") else ", before the last change in what he knows"
+                lines += ["## What he reflects", "", line["text"], "",
+                          f"*Written online by {line['by']}, {when(line['t'])}{older}. It can be wrong.*", ""]
             read = concept.get("read") or {}
             if read.get("text") and read.get("for") == fold(concept["name"]):   # about the word, not about this very thing
                 lines += ["## What he read about the word", "", read["text"], "",
@@ -477,13 +506,14 @@ class Memory:
             keep = self.folder / "forgotten" / datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
             keep.mkdir(parents=True, exist_ok=True)
             for name in ("fingerprints.npz", "things.json", "diary.jsonl", "talk.jsonl", "network.npz", "network.damaged.npz", "thumbs",
-                         "pages"):
+                         "pages", "sent.jsonl", "reflect.json"):
                 if (self.folder / name).exists():
                     shutil.move(str(self.folder / name), str(keep / name))
         with self.lock:
             self._blank()
             self.recent.clear()
             self.talk.clear()
+            self.sent.clear()
             self.version += 1
 
     # -- recognising ----------------------------------------------------------
@@ -542,19 +572,21 @@ class Memory:
             self.dirty = True
         return thing_id, is_new
 
-    def tell(self, thing_id: int, name: str, note: str, by: str, now: float, source: str = "person") -> bool:
+    def tell(self, thing_id: int, name: str, note: str, by: str, now: float, source: str = "person",
+             home: bool | None = None) -> bool:
         """A guide says what a thing is, and perhaps more about it.
 
         Things given the same name become one concept with one page, which is how a guide
         joins up the parts he sees separately (a face and a body, two sides of a mug).
         What the guide model says is marked as such, and it never renames a thing that has a name.
+        `home`: the person has set or taken off the mark that keeps what is said about it on this laptop.
         """
         name, note, by = clean(name, 60), clean(note, 500), clean(by, 40) or "someone"
         thing = self.things.get(thing_id)
         if thing is None or not (name or note):
             return False
         mark = {} if source == "person" else {"source": source}
-        renamed = confirmed = False
+        renamed = confirmed = joined = False
         with self.lock:
             concept = self.concepts.get(thing.get("concept"))
             if concept is None and not name:
@@ -570,11 +602,15 @@ class Memory:
                                             "text": f'This is "{name}", not "{concept["name"]}".'})
                     concept["name"] = name
                     concept.pop("thought", None)              # his thought used the old name
+                    concept.pop("reflection", None)
                     if concept.get("questions"):              # a question still waiting was about the old name
                         concept["questions"] = [q for q in concept["questions"] if q["state"] != "open"]
                 else:
+                    joined = target is not None
                     if target is None:
                         target = {"id": self.next_concept, "name": name, "told": [], "things": []}
+                        if concept is not None and concept.get("home"):
+                            target["home"] = True             # part of something that stays on this laptop: so does this
                         self.concepts[target["id"]] = target
                         self.next_concept += 1
                     said = f'This is "{name}".'
@@ -587,6 +623,9 @@ class Memory:
                         if not concept["things"]:             # nothing left under the old name
                             target["told"] += concept["told"]
                             target.pop("thought", None)       # two names became one: he thinks about it afresh
+                            target.pop("reflection", None)
+                            if concept.get("home"):           # what was told under the old name was to stay here
+                                target["home"] = True
                             del self.concepts[concept["id"]]
                     target["things"].append(thing_id)
                     target["told"].append({"t": now, "by": by, "thing": thing_id, "naming": True, **mark, "text": said})
@@ -600,7 +639,10 @@ class Memory:
                     concept["told"].append({"t": now, "by": by, "thing": thing_id, "naming": True,
                                             "text": f'Yes, this is "{concept["name"]}".'})
                     confirmed = True
-            if not (renamed or note or confirmed):
+            marked = bool(home) or (home is False and not joined)     # taking it off counts for this name, not for one it joins
+            if marked:
+                self._mark_home(concept, home)
+            if not (renamed or note or confirmed or marked):
                 return True                                   # he already knew exactly this
             if note:
                 concept["told"].append({"t": now, "by": by, "thing": thing_id, **mark, "text": note})
@@ -611,8 +653,9 @@ class Memory:
                         entry.get("naming") and entry.get("source") != "guide" for entry in each["told"])
             told_name = concept["name"]
             self.dirty = True
-        self.note("told", thing=thing_id, name=told_name, by=by, renamed=renamed, more=bool(note),
-                  **({"confirmed": True} if confirmed else {}), **mark)
+        if renamed or note or confirmed:
+            self.note("told", thing=thing_id, name=told_name, by=by, renamed=renamed, more=bool(note),
+                      **({"confirmed": True} if confirmed else {}), **mark)
         if source == "person":               # a person's word is written down at once; the rest waits for the next save
             self.save()
         return True
@@ -668,7 +711,7 @@ class Memory:
         self.note("asked", name=name, question=question)
         return True
 
-    def answer(self, concept_id: int, text: str, by: str, now: float) -> bool:
+    def answer(self, concept_id: int, text: str, by: str, now: float, home: bool | None = None) -> bool:
         """A guide answers the question that is waiting about a name, or sets it aside by saying nothing."""
         text, by = clean(text, 500), clean(by, 40) or "someone"
         with self.lock:
@@ -676,6 +719,8 @@ class Memory:
             waiting = next((q for q in concept.get("questions", []) if q["state"] == "open"), None) if concept else None
             if waiting is None:
                 return False
+            if home is not None:
+                self._mark_home(concept, home)
             waiting["state"] = "answered" if text else "skipped"
             if text:
                 concept["told"].append({"t": now, "by": by, "q": waiting["q"], "text": text})
@@ -764,10 +809,158 @@ class Memory:
                 return ""
             title, shown = read["title"], concept["name"]
             concept["read"] = {"for": read["for"], "t": now, "none": "wrong"}
+            concept.pop("reflection", None)       # it rested on that page
             self.dirty = True
         self.note("unread", name=shown, title=title)
         self.save()                               # a person's word is written down at once
         return shown
+
+    # -- his reflections (reflect.py asks for them) -----------------------------
+    def reflection_page(self, concept: dict) -> tuple[str, str] | None:
+        """The notes a reflection on a name rests on, exactly as they would go out, and a fingerprint of them. None when there
+        is nothing to reflect on: a person has to have named it and told him something, and he must have read its page.
+        This wording was measured as well: change it only with a new measurement. Called with the memory locked."""
+        read, known = concept.get("read") or {}, self.known(concept)[-reflect.TOLD:]
+        if concept.get("guide_only") or not known or not read.get("text") or read.get("for") != fold(concept["name"]):
+            return None
+        notes = (f'{Mind._told(concept["name"], known)}\n\n'
+                 f'What I read in my library when I looked up "{Mind._quote(concept["name"])}" '
+                 f'(the page is called "{Mind._quote(read["title"])}"):\n- "{Mind._quote(read["text"], 400)}"')
+        return notes, hashlib.sha256(notes.encode("utf-8")).hexdigest()[:16]
+
+    def _unreflected(self, unusable: dict[int, str]):
+        """The names he may send and has no reflection for as they stand now. Called with the memory locked."""
+        for concept in self.concepts.values():
+            page = None if concept.get("home") else self.reflection_page(concept)
+            if page and page[1] not in ((concept.get("reflection") or {}).get("about"), unusable.get(concept["id"])):
+                yield concept, page
+
+    @staticmethod
+    def _told_at(concept: dict) -> float:
+        """When a person last said something about a name, naming it included."""
+        return max((entry["t"] for entry in concept["told"] if entry.get("source") != "guide"), default=0.0)
+
+    def waiting_to_reflect(self, unusable: dict[int, str]) -> int:
+        with self.lock:
+            return sum(1 for _ in self._unreflected(unusable))
+
+    def to_reflect(self, now: float, unusable: dict[int, str]) -> tuple[int, str, str, str] | None:
+        """The next name to reflect on, as (its number, the fingerprint of the notes, the name, the notes). The one he was
+        told about last goes first, once nothing has been said or read about it for a while."""
+        best = None
+        with self.lock:
+            for concept, (notes, basis) in self._unreflected(unusable):
+                last = self._told_at(concept)
+                if 0 <= now - max(last, concept["read"]["t"]) < reflect.SETTLE:
+                    continue
+                if best is None or last > best[0]:
+                    best = (last, (concept["id"], basis, Mind._quote(concept["name"]), notes))
+        return best and best[1]
+
+    def reflect(self, concept_id: int, text: str, basis: str, now: float) -> bool:
+        """Keeps a reflection, unless what it was written from has changed, or the person has changed their mind."""
+        text = clean(text, 500)
+        with self.lock:
+            concept = self.concepts.get(concept_id)
+            page = self.reflection_page(concept) if concept and self.reflects and not concept.get("home") else None
+            if not text or page is None or page[1] != basis:
+                return False
+            concept["reflection"] = {"t": now, "text": text, "about": basis, "by": reflect.WRITER}
+            name = concept["name"]
+            self.dirty = True
+        self.note("reflected", name=name, text=text)
+        return True
+
+    def unreflect(self, concept_id: int, now: float) -> bool:
+        """A person removes a reflection. He asks for no other one until what he knows about the name changes."""
+        with self.lock:
+            concept = self.concepts.get(concept_id)
+            line = concept.get("reflection") if concept else None
+            if not line or not line.get("text"):
+                return False
+            concept["reflection"] = {"t": now, "none": "removed", "about": line["about"]}
+            name = concept["name"]
+            self.dirty = True
+        self.note("unreflected", name=name)
+        self.save()                               # a person's word is written down at once
+        return True
+
+    def _mark_home(self, concept: dict, home: bool):
+        """Marks a name to stay on this laptop, or takes the mark off. Called with the memory locked."""
+        if home:
+            concept["home"] = True
+        else:
+            concept.pop("home", None)
+        self.version += 1
+        self.dirty = True
+
+    def keep_home(self, concept_id: int, home: bool) -> bool:
+        with self.lock:
+            concept = self.concepts.get(concept_id)
+            if concept is None:
+                return False
+            self._mark_home(concept, home)
+        self.save()
+        return True
+
+    def switch_reflections(self, on: bool, now: float) -> bool:
+        """A person switches his reflections on or off. Off counts at once, even while the file cannot be written. On counts
+        only once it is written down."""
+        self.reflects, self.unswitched = False, on
+        try:
+            self._write_switch()
+        except OSError:
+            if on:
+                self.unswitched = None
+                return False
+            self.dirty = True                     # it goes in with the next save
+        self.reflects = on
+        self.note("reflections", on=on)
+        return True
+
+    def _write_switch(self):
+        if self.unswitched is not None:
+            self.folder.mkdir(parents=True, exist_ok=True)
+            fresh = self.folder / "reflect.tmp.json"
+            fresh.write_text(json.dumps({"on": self.unswitched}), encoding="utf-8")
+            os.replace(fresh, self.folder / "reflect.json")
+            self.unswitched = None
+
+    def sent_today(self, now: float) -> tuple[int, float]:
+        """How many requests went out today, and when the last one of all went."""
+        with self.lock:
+            times = [line["t"] for line in self.sent]
+        day = datetime.fromtimestamp(now).date()
+        return sum(1 for t in times if datetime.fromtimestamp(t).date() == day), max(times, default=0.0)
+
+    def sending(self, name: str, text: str, now: float) -> bool:
+        """Puts a request on the list of what went out, before it goes. False if that is not on the disk: then it must not go."""
+        line = {"t": now, "name": name, "text": text}
+        try:
+            self.folder.mkdir(parents=True, exist_ok=True)
+            with open(self.folder / "sent.jsonl", "ab+") as f:
+                f.seek(0, os.SEEK_END)
+                cut = f.tell() > 0 and (f.seek(-1, os.SEEK_END), f.read(1))[1] != b"\n"      # a line that was cut off
+                f.write((b"\n" if cut else b"") + json.dumps(line).encode("ascii") + b"\n")
+                f.flush()
+                os.fsync(f.fileno())
+        except OSError:
+            return False
+        with self.lock:
+            self.sent.append(line)
+        return True
+
+    def reflection_names(self, unusable: dict[int, str]) -> tuple[list[dict], list[dict]]:
+        """For the viewer page: every name that has something to send, the one that goes first on top, and what went out before."""
+        with self.lock:
+            names = []
+            for concept in sorted(self.concepts.values(), key=self._told_at, reverse=True):
+                page, line = self.reflection_page(concept), concept.get("reflection") or {}
+                if page:
+                    state = ("home" if concept.get("home") else ("removed" if line.get("none") else "written") if line.get("about") == page[1]
+                             else "unusable" if unusable.get(concept["id"]) == page[1] else "waits")
+                    names.append({"id": concept["id"], "name": Mind._quote(concept["name"]), "notes": page[0], "state": state})
+            return names, list(self.sent)[::-1]
 
     def save_thumb(self, thing_id: int, frame: np.ndarray, mask: np.ndarray):
         """Keeps a small picture of the thing, so you can see what each number refers to."""
@@ -793,6 +986,10 @@ class Memory:
                                # the names whose thought was written before the last thing he was told
                                "stale": [concept["id"] for concept in self.concepts.values() if concept.get("thought")
                                          and concept["thought"].get("about") != self.basis(concept)],
+                               # and those whose reflection was written before the last change in what he knows about them
+                               "stale_reflections": [concept["id"] for concept in self.concepts.values()
+                                                     if (concept.get("reflection") or {}).get("text")
+                                                     and (self.reflection_page(concept) or ("", ""))[1] != concept["reflection"]["about"]],
                                "diary": list(self.recent)[::-1]})
 
     def name_of(self, thing: dict) -> str | None:
@@ -2616,6 +2813,7 @@ class Telling:
     guess: str = ""
     sure: float = 0.0
     epoch: int = 0
+    home: bool | None = None     # the mark that keeps it on this laptop, if the person has just changed it
 
 
 @dataclass
@@ -2682,6 +2880,24 @@ class Answer:
     by: str
     done: threading.Event = field(default_factory=threading.Event)
     ok: bool = False
+    home: bool | None = None
+
+
+@dataclass
+class Switching:
+    """On the viewer page a guide switches his reflections on or off, marks a name to stay on this laptop (or takes the
+    mark off), or removes a reflection. One of the three at a time."""
+    on: bool | None = None
+    concept: int = 0
+    home: bool | None = None
+    remove: bool = False
+    done: threading.Event = field(default_factory=threading.Event)
+    ok: bool = False
+
+
+def yes_or_no(said: dict, word: str) -> bool | None:
+    """Only a real yes or no from the page counts, not "off", 0 or 1."""
+    return said[word] if isinstance(said.get(word), bool) else None
 
 
 class Hub:
@@ -2693,6 +2909,7 @@ class Hub:
         self.memory: Memory | None = None
         self.looker: Looker | None = None
         self.mind: Mind | None = None
+        self.reflector: reflect.Reflector | None = None
         self.told: queue.Queue[Telling] = queue.Queue()
         self.forget_requested = False
 
@@ -2754,7 +2971,11 @@ def make_handler(hub: Hub, port: int):
                 except ValueError:
                     after = 0
                 seen = hub.mind.view(hub.memory, time.time(), after) if hub.mind else {"state": "off", "lines": [], "last": 0}
+                if hub.reflector and hub.memory:
+                    seen["reflect"] = hub.reflector.view(hub.memory, time.time())
                 return self._send(200, "application/json", json.dumps(seen).encode())
+            if path == "/reflect" and hub.reflector and hub.memory:      # what would go out, and what did
+                return self._send(200, "application/json", json.dumps(hub.reflector.page(hub.memory)).encode())
             if path == "/at":                      # which thing is at this point of the view?
                 try:
                     query = parse_qs(url.query)
@@ -2781,8 +3002,9 @@ def make_handler(hub: Hub, port: int):
                 return self._send(200, "application/json", b"{}")
             if self.path == "/say" and not TALK:
                 return self._send(403, "text/plain", b"Talking with him is switched off.")
-            # a guide names a thing, answers a question of his, talks to him, or says a page he read is about something else
-            if self.path in ("/tell", "/answer", "/say", "/unread"):
+            # a guide names a thing, answers a question of his, talks to him, says a page he read is about something else,
+            # or decides about his reflections: this is the one address that can let text leave this laptop
+            if self.path in ("/tell", "/answer", "/say", "/unread", "/reflect"):
                 try:
                     length = int(self.headers.get("Content-Length", ""))
                 except ValueError:
@@ -2793,13 +3015,19 @@ def make_handler(hub: Hub, port: int):
                     said = json.loads(self.rfile.read(length))
                     if self.path == "/tell":
                         telling = Telling(int(said["thing"]), str(said.get("name") or ""),
-                                          str(said.get("note") or ""), str(said.get("by") or ""))
+                                          str(said.get("note") or ""), str(said.get("by") or ""), home=yes_or_no(said, "home"))
                     elif self.path == "/say":
                         telling = Saying(str(said.get("text") or ""), str(said.get("by") or ""))
                     elif self.path == "/unread":
                         telling = Unread(int(said["concept"]))
+                    elif self.path == "/reflect":
+                        telling = Switching(yes_or_no(said, "on"), int(said.get("concept") or 0), yes_or_no(said, "home"),
+                                            yes_or_no(said, "remove") is True)
+                        if (telling.on is not None) + (telling.home is not None) + telling.remove != 1:
+                            raise ValueError("one wish at a time")
                     else:
-                        telling = Answer(int(said["concept"]), str(said.get("text") or ""), str(said.get("by") or ""))
+                        telling = Answer(int(said["concept"]), str(said.get("text") or ""), str(said.get("by") or ""),
+                                         home=yes_or_no(said, "home"))
                 except (ValueError, KeyError, TypeError, AttributeError):
                     return self._send(400, "text/plain", b"Could not read that.")
                 hub.told.put(telling)              # taken in by the looking loop, between two looks
@@ -2857,6 +3085,7 @@ def main():
     parser.add_argument("--no-network", action="store_true", help="he keeps no network of what he expects, and notices no changes")
     parser.add_argument("--library", type=Path, default=LIBRARY_DIR, help="folder that holds his library")
     parser.add_argument("--no-library", action="store_true", help="he looks nothing up in his library")
+    parser.add_argument("--no-reflect", action="store_true", help="he never reflects online, whatever the switch on the page says")
     args = parser.parse_args()
 
     hub = Hub()
@@ -2911,6 +3140,12 @@ def main():
     library.guide = looker.guide
     if looker.mind:
         looker.mind.library = library
+    reflector = None
+    if looker.mind and not args.no_reflect:
+        reflector = hub.reflector = reflect.Reflector(hub.told)
+        if memory.reflects:
+            print(f"His reflections are switched on: what you tell him about a thing goes to {reflect.SITE} as text. "
+                  "You can switch them off on the viewer page.", flush=True)
 
     started, seen = time.time(), 0
     try:
@@ -2924,12 +3159,22 @@ def main():
                     looker.mind.reset()
                 if looker.noticer:
                     looker.noticer.reset()
+                if reflector:
+                    reflector.reset()
                 memory.note("forgot_everything")
             while not hub.told.empty():
                 telling = hub.told.get_nowait()
                 if isinstance(telling, (Wondering, Thinking, Said)):    # a question, a thought or an answer his inner voice wrote
                     if looker.mind:
                         looker.mind.took(telling, memory, looker.epoch, time.time())
+                    continue
+                if isinstance(telling, reflect.Reflected):      # what came back from ollama.com
+                    if reflector:
+                        reflector.took(telling, memory, looker.epoch, time.time(), looker.mind)
+                    continue
+                if isinstance(telling, Switching):      # a guide decides about his reflections
+                    telling.ok = bool(reflector) and reflector.told(telling, memory, time.time(), looker.mind)
+                    telling.done.set()
                     continue
                 if isinstance(telling, Reading):        # what his library held under a name
                     library.took(telling, memory, looker.epoch, time.time(), looker.mind)
@@ -2946,17 +3191,19 @@ def main():
                     telling.done.set()
                     continue
                 if isinstance(telling, Answer):         # a guide answers a question of his, or sets it aside
-                    telling.ok = memory.answer(telling.concept, telling.text, telling.by, time.time())
+                    telling.ok = memory.answer(telling.concept, telling.text, telling.by, time.time(), telling.home)
                 elif telling.source == "guide":         # the guide model's answer to "what is this?"
                     looker.waiting.pop(telling.thing, None)
                     if telling.epoch == looker.epoch:   # not an answer from before he forgot everything
                         memory.guided(telling.thing, telling.name, telling.guess, telling.note, telling.sure, time.time())
                 else:
-                    telling.ok = memory.tell(telling.thing, telling.name, telling.note, telling.by, time.time())
+                    telling.ok = memory.tell(telling.thing, telling.name, telling.note, telling.by, time.time(), home=telling.home)
                 telling.done.set()
             if looker.mind:                             # he answers what was said to him even when he sees nothing
                 looker.mind.tick(memory, time.time(), looker.epoch)
             library.wonder(memory, time.time(), looker.epoch, looker.mind)
+            if reflector:
+                reflector.wonder(memory, time.time(), looker.epoch, looker.mind)
             if frame is None:
                 hub.publish({"state": "no_camera"})
             elif frame.mean() < 6:

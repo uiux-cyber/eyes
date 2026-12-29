@@ -1,0 +1,93 @@
+[
+ {
+  "when": "2026-12-29 13:30:20",
+  "run": "uncounted, high, example 1",
+  "model": "glm-5.4",
+  "answers": 1,
+  "tokens": {
+   "in": 1485,
+   "reuse": 0,
+   "out": 63
+  },
+  "dollars_by_tokens": 0.00236,
+  "dollars_by_balance": 0.00236
+ },
+ {
+  "when": "2026-12-29 13:30:28",
+  "run": "uncounted, high, example 1",
+  "model": "deepseek-v4.1-flash:1214",
+  "answers": 1,
+  "tokens": {
+   "in": 1511,
+   "reuse": 0,
+   "out": 473
+  },
+  "dollars_by_tokens": 0.00051,
+  "dollars_by_balance": 0.00052
+ },
+ {
+  "when": "2026-12-29 13:30:35",
+  "run": "uncounted, high, example 4",
+  "model": "glm-5.4",
+  "answers": 1,
+  "tokens": {
+   "in": 450,
+   "reuse": 1024,
+   "out": 59
+  },
+  "dollars_by_tokens": 0.00116,
+  "dollars_by_balance": 0.00116
+ },
+ {
+  "when": "2026-12-29 13:30:43",
+  "run": "uncounted, high, example 4",
+  "model": "deepseek-v4.1-flash:1214",
+  "answers": 1,
+  "tokens": {
+   "in": 291,
+   "reuse": 1208,
+   "out": 259
+  },
+  "dollars_by_tokens": 0.0002,
+  "dollars_by_balance": 0.00021
+ },
+ {
+  "when": "2026-12-29 13:31:17",
+  "run": "glm-5.4-dev",
+  "model": "glm-5.4",
+  "answers": 12,
+  "tokens": {
+   "in": 6199,
+   "reuse": 11520,
+   "out": 779
+  },
+  "dollars_by_tokens": 0.0151,
+  "dollars_by_balance": 0.01517
+ },
+ {
+  "when": "2026-12-29 13:31:36",
+  "run": "deepseek-v4.1-flash-1214-dev",
+  "model": "deepseek-v4.1-flash:1214",
+  "answers": 12,
+  "tokens": {
+   "in": 5964,
+   "reuse": 12080,
+   "out": 3272
+  },
+  "dollars_by_tokens": 0.00289,
+  "dollars_by_balance": 0.00296
+ },
+ {
+  "when": "2026-12-29 13:33:55",
+  "run": "glm-5.4-gate",
+  "model": "glm-5.4",
+  "answers": 16,
+  "tokens": {
+   "in": 3105,
+   "reuse": 20480,
+   "out": 979
+  },
+  "dollars_by_tokens": 0.01398,
+  "dollars_by_balance": 0.01406
+ }
+]

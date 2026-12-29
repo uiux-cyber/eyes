@@ -1,0 +1,797 @@
+{
+ "stapler": [
+  {
+   "text": "REFLECTION: My guide told me it is my guide's stapler and not to move it. I read that a stapler uses small wire staples to join thin items such as paper. I think my guide wants it left here for joining papers.",
+   "stop": "stop",
+   "reasoning_characters": 999,
+   "seconds": 3.3,
+   "tokens": {
+    "in": 1884,
+    "reuse": 0,
+    "out": 290
+   },
+   "dollars": 0.006668,
+   "asked_again": []
+  }
+ ],
+ "calendar": [
+  {
+   "text": "REFLECTION: My guide told me it is an old wall calendar from 2025 that nobody changed. I read that a calendar is a tool for organizing days and planning things. I think it still shows days from 2025.",
+   "stop": "stop",
+   "reasoning_characters": 979,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1870,
+    "reuse": 0,
+    "out": 279
+   },
+   "dollars": 0.00653,
+   "asked_again": []
+  }
+ ],
+ "headphones": [
+  {
+   "text": "REFLECTION: My guide told me these are Sony headphones and that my guide uses them for calls. I read that headphones are electronic speakers worn over the ears that let people hear sounds from devices. I think my guide wears these to hear calls.",
+   "stop": "stop",
+   "reasoning_characters": 772,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1906,
+    "reuse": 0,
+    "out": 218
+   },
+   "dollars": 0.005992,
+   "asked_again": []
+  }
+ ],
+ "router": [
+  {
+   "text": "REFLECTION: My guide told me it is a wifi router and to restart it if the net is slow. I read that a router is a computer that moves data between networks and sends internet traffic where it needs to go. I think restarting this one may help it move internet traffic properly again.",
+   "stop": "stop",
+   "reasoning_characters": 966,
+   "seconds": 5.2,
+   "tokens": {
+    "in": 1,
+    "reuse": 1867,
+    "out": 262
+   },
+   "dollars": 0.0029954,
+   "asked_again": []
+  }
+ ],
+ "vase": [
+  {
+   "text": "REFLECTION: My guide told me the vase is empty and said \"nothing really\" when I asked what I should know. I read that a vase is a container often used for flowers and can be made of glass or ceramics. I think this one has no flowers in it.",
+   "stop": "stop",
+   "reasoning_characters": 1606,
+   "seconds": 6.3,
+   "tokens": {
+    "in": 1885,
+    "reuse": 0,
+    "out": 421
+   },
+   "dollars": 0.00798,
+   "asked_again": []
+  }
+ ],
+ "toaster": [
+  {
+   "text": "REFLECTION: My guide told me the kitchen area is behind the glass door and the toaster is on the counter. I read that a toaster is a machine that toasts bread until it pops up. I think this toaster is used to toast bread in the kitchen.",
+   "stop": "stop",
+   "reasoning_characters": 857,
+   "seconds": 4.5,
+   "tokens": {
+    "in": 1875,
+    "reuse": 0,
+    "out": 249
+   },
+   "dollars": 0.00624,
+   "asked_again": []
+  }
+ ],
+ "helmet": [
+  {
+   "text": "REFLECTION: My guide told me this is Bilal's helmet and that he comes on a bike. I read that a helmet is a hard or cushioned hat worn to protect a person's head. I think Bilal wears it to protect his head on the bike.",
+   "stop": "stop",
+   "reasoning_characters": 876,
+   "seconds": 2.8,
+   "tokens": {
+    "in": 1868,
+    "reuse": 0,
+    "out": 266
+   },
+   "dollars": 0.006396,
+   "asked_again": []
+  }
+ ],
+ "tiger": [
+  {
+   "text": "REFLECTION: My guide told me Tiger is my guide's cat and sleeps on the sofa all day. I read that tigers are the largest living members of the cat family, hunt for food, and live in Asia. What I read is not about this tiger.",
+   "stop": "stop",
+   "reasoning_characters": 1251,
+   "seconds": 3.3,
+   "tokens": {
+    "in": 1901,
+    "reuse": 0,
+    "out": 343
+   },
+   "dollars": 0.007232,
+   "asked_again": []
+  }
+ ],
+ "galaxy": [
+  {
+   "text": "REFLECTION: My guide told me it is my guide's phone, a Galaxy S24. I read that a galaxy is a group of many stars, with gas, dust, and dark matter. What I read is not about this \"galaxy\".",
+   "stop": "stop",
+   "reasoning_characters": 726,
+   "seconds": 2.5,
+   "tokens": {
+    "in": 1885,
+    "reuse": 0,
+    "out": 231
+   },
+   "dollars": 0.00608,
+   "asked_again": []
+  }
+ ],
+ "saba": [
+  {
+   "text": "REFLECTION: My guide told me Saba is from accounts and sits near the printer. I read that Saba is the smallest island of the Caribbean Netherlands and a special municipality of the Netherlands. What I read is not about this Saba.",
+   "stop": "stop",
+   "reasoning_characters": 877,
+   "seconds": 2.8,
+   "tokens": {
+    "in": 1897,
+    "reuse": 0,
+    "out": 253
+   },
+   "dollars": 0.006324,
+   "asked_again": []
+  }
+ ],
+ "blinds": [
+  {
+   "text": "REFLECTION: My guide told me these are window blinds and to keep them down in the afternoon. I read that blindness is not seeing anything, though some people called blind can see a little. What I read is not about these blinds.",
+   "stop": "stop",
+   "reasoning_characters": 954,
+   "seconds": 2.6,
+   "tokens": {
+    "in": 1869,
+    "reuse": 0,
+    "out": 265
+   },
+   "dollars": 0.006388,
+   "asked_again": []
+  }
+ ],
+ "corolla": [
+  {
+   "text": "REFLECTION: My guide told me the Corolla is my guide's 2019 car parked outside. I read that a petal is a coloured part of a flower that can attract insects and birds for pollination. What I read is not about this corolla.",
+   "stop": "stop",
+   "reasoning_characters": 1093,
+   "seconds": 4.4,
+   "tokens": {
+    "in": 1878,
+    "reuse": 0,
+    "out": 320
+   },
+   "dollars": 0.006956,
+   "asked_again": []
+  }
+ ],
+ "backpack": [
+  {
+   "text": "REFLECTION: My guide told me the backpack is Hira's bag and that it contains a laptop and lunch box. I read that a backpack is a bag worn on somebody's back, usually with two straps over the shoulders. I think Hira carries this one on their back.",
+   "stop": "stop",
+   "reasoning_characters": 1089,
+   "seconds": 3.8,
+   "tokens": {
+    "in": 1903,
+    "reuse": 0,
+    "out": 316
+   },
+   "dollars": 0.006966,
+   "asked_again": []
+  }
+ ],
+ "watch": [
+  {
+   "text": "REFLECTION: My guide told me this is my guide's watch and its battery died last week. I read that a watch is a small clock carried or worn by a person to see the time. I think this one cannot show the time now.",
+   "stop": "stop",
+   "reasoning_characters": 532,
+   "seconds": 1.8,
+   "tokens": {
+    "in": 1860,
+    "reuse": 0,
+    "out": 181
+   },
+   "dollars": 0.00553,
+   "asked_again": []
+  }
+ ],
+ "calculator": [
+  {
+   "text": "REFLECTION: My guide told me the accounts department left this calculator here. I read that a calculator is a machine that helps people do math operations. I think the accounts department used it for math.",
+   "stop": "stop",
+   "reasoning_characters": 629,
+   "seconds": 2.1,
+   "tokens": {
+    "in": 1869,
+    "reuse": 0,
+    "out": 177
+   },
+   "dollars": 0.005508,
+   "asked_again": []
+  }
+ ],
+ "broom": [
+  {
+   "text": "REFLECTION: My guide told me the broom and bucket in the corner are the cleaner's stuff. I read that a broom is a cleaning tool with stiff fibres attached to a cylindrical handle. I think the cleaner uses this broom to clean.",
+   "stop": "stop",
+   "reasoning_characters": 936,
+   "seconds": 2.8,
+   "tokens": {
+    "in": 1876,
+    "reuse": 0,
+    "out": 268
+   },
+   "dollars": 0.006432,
+   "asked_again": []
+  }
+ ],
+ "teapot": [
+  {
+   "text": "REFLECTION: My guide told me that my guide and others make green tea in this teapot at 4. I read that a teapot is a container used to mix tea leaves with boiling water to make tea. I think they put green tea leaves and boiling water in this one at 4.",
+   "stop": "stop",
+   "reasoning_characters": 1174,
+   "seconds": 3.1,
+   "tokens": {
+    "in": 1883,
+    "reuse": 0,
+    "out": 344
+   },
+   "dollars": 0.007206,
+   "asked_again": []
+  }
+ ],
+ "mirror": [
+  {
+   "text": "REFLECTION: My guide said yes and told me it is just a mirror. I read that a mirror reflects light and can show a person their reflection. I think I can look into this one and see a reflection.",
+   "stop": "stop",
+   "reasoning_characters": 1246,
+   "seconds": 3.6,
+   "tokens": {
+    "in": 1895,
+    "reuse": 0,
+    "out": 329
+   },
+   "dollars": 0.00708,
+   "asked_again": []
+  }
+ ],
+ "ladder": [
+  {
+   "text": "REFLECTION: My guide told me not to climb the ladder because it is broken. I read that a ladder is a tool made for people to climb up or down. I think this one is not safe to climb.",
+   "stop": "stop",
+   "reasoning_characters": 793,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1873,
+    "reuse": 0,
+    "out": 232
+   },
+   "dollars": 0.006066,
+   "asked_again": []
+  }
+ ],
+ "paper clip": [
+  {
+   "text": "REFLECTION: My guide told me there is a box of paper clips on Rehan's desk. I read that a paper clip is a piece of plastic or metal used to hold pieces of paper together. I think Rehan uses these clips to hold papers together.",
+   "stop": "stop",
+   "reasoning_characters": 655,
+   "seconds": 2.2,
+   "tokens": {
+    "in": 1870,
+    "reuse": 0,
+    "out": 210
+   },
+   "dollars": 0.00584,
+   "asked_again": []
+  }
+ ],
+ "fire extinguisher": [
+  {
+   "text": "REFLECTION: My guide told me it is the red fire extinguisher near the door and that nobody has used it so far, thank God. I read that a fire extinguisher can control a fire and may stop it from burning. I think this one is kept ready in case a fire starts.",
+   "stop": "stop",
+   "reasoning_characters": 1554,
+   "seconds": 4.2,
+   "tokens": {
+    "in": 1,
+    "reuse": 1902,
+    "out": 423
+   },
+   "dollars": 0.0046124,
+   "asked_again": []
+  }
+ ],
+ "cookie": [
+  {
+   "text": "REFLECTION: My guide told me Cookie is Hira's cat and she brings her on Fridays. I read that a cookie is a sweet dessert made from flour and baked in an oven. What I read is not about this Cookie.",
+   "stop": "stop",
+   "reasoning_characters": 1088,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1858,
+    "reuse": 0,
+    "out": 305
+   },
+   "dollars": 0.006766,
+   "asked_again": []
+  }
+ ],
+ "beetle": [
+  {
+   "text": "REFLECTION: My guide told me this beetle is my guide's old car, a 1972 Volkswagen Beetle. I read that beetles are insects and form the largest group of insects. What I read is not about this beetle.",
+   "stop": "stop",
+   "reasoning_characters": 662,
+   "seconds": 2.2,
+   "tokens": {
+    "in": 1917,
+    "reuse": 0,
+    "out": 215
+   },
+   "dollars": 0.005984,
+   "asked_again": []
+  }
+ ],
+ "fatima": [
+  {
+   "text": "REFLECTION: My guide told me Fatima is the new intern for my guide and others. I read that Fátima is a city in Portugal famous for religious visions in 1917. What I read is not about this Fatima.",
+   "stop": "stop",
+   "reasoning_characters": 846,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1873,
+    "reuse": 0,
+    "out": 254
+   },
+   "dollars": 0.006286,
+   "asked_again": []
+  }
+ ],
+ "microwave": [
+  {
+   "text": "REFLECTION: My guide told me it is the office microwave, and my guide and others heat lunch in it. I read that a microwave is a high-frequency radio wave with a wavelength between 1 millimeter and 1 meter. What I read is not about this microwave.",
+   "stop": "stop",
+   "reasoning_characters": 739,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1884,
+    "reuse": 0,
+    "out": 228
+   },
+   "dollars": 0.006048,
+   "asked_again": []
+  }
+ ],
+ "jasmine": [
+  {
+   "text": "REFLECTION: My guide told me Jasmine sits at the front desk. I read that jasmine is a genus of shrubs or vines that grow in moderately warm climates. What I read is not about this Jasmine.",
+   "stop": "stop",
+   "reasoning_characters": 950,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1866,
+    "reuse": 0,
+    "out": 253
+   },
+   "dollars": 0.006262,
+   "asked_again": []
+  }
+ ],
+ "windows": [
+  {
+   "text": "REFLECTION: My guide told me the windows are big, on the street side, and get too much sun after 3. I read that Microsoft Windows is a computer operating system made by Microsoft. What I read is not about this \"windows\".",
+   "stop": "stop",
+   "reasoning_characters": 1472,
+   "seconds": 4.4,
+   "tokens": {
+    "in": 1880,
+    "reuse": 0,
+    "out": 381
+   },
+   "dollars": 0.00757,
+   "asked_again": []
+  }
+ ],
+ "swift": [
+  {
+   "text": "REFLECTION: My guide told me the white Swift is Bilal's car. I read that a swift is a bird in the family Apodidae. What I read is not about this swift.",
+   "stop": "stop",
+   "reasoning_characters": 500,
+   "seconds": 1.9,
+   "tokens": {
+    "in": 1864,
+    "reuse": 0,
+    "out": 172
+   },
+   "dollars": 0.005448,
+   "asked_again": []
+  }
+ ],
+ "notebook": [
+  {
+   "text": "REFLECTION: My guide told me it is Nida's notebook and that my guide borrowed it for my guide's exam. I read that a notebook is a collection of sheets of paper used to make notes and draw things. I think my guide borrowed it to make notes for the exam.",
+   "stop": "stop",
+   "reasoning_characters": 860,
+   "seconds": 2.9,
+   "tokens": {
+    "in": 1871,
+    "reuse": 0,
+    "out": 269
+   },
+   "dollars": 0.006432,
+   "asked_again": []
+  }
+ ],
+ "wallet": [
+  {
+   "text": "REFLECTION: My guide told me the wallet was found near the lift, that my guide did not open it, and that my guide does not know whose it is. I read that a wallet is a small flat container used to hold things like cash and cards. I think someone may have dropped it near the lift.",
+   "stop": "stop",
+   "reasoning_characters": 1209,
+   "seconds": 4.2,
+   "tokens": {
+    "in": 1911,
+    "reuse": 0,
+    "out": 336
+   },
+   "dollars": 0.007182,
+   "asked_again": []
+  }
+ ],
+ "kindle": [
+  {
+   "text": "REFLECTION: My guide told me the kindle is Sana's and that Sana uses it mostly on the bus. I read that an Amazon Kindle is a machine for reading e-books, designed by Lab126, part of Amazon.com. I think Sana mostly reads e-books on it while riding the bus.",
+   "stop": "stop",
+   "reasoning_characters": 1213,
+   "seconds": 4.0,
+   "tokens": {
+    "in": 1889,
+    "reuse": 0,
+    "out": 352
+   },
+   "dollars": 0.007298,
+   "asked_again": []
+  }
+ ],
+ "sewing machine": [
+  {
+   "text": "REFLECTION: My guide told me the sewing machine is my guide's mom's and is older than my guide. I read that a sewing machine stitches fabric together with thread and sews faster than people can by hand. I think it has stitched a lot of fabric over the years.",
+   "stop": "stop",
+   "reasoning_characters": 1100,
+   "seconds": 3.5,
+   "tokens": {
+    "in": 1888,
+    "reuse": 0,
+    "out": 303
+   },
+   "dollars": 0.006806,
+   "asked_again": []
+  }
+ ],
+ "prius": [
+  {
+   "text": "REFLECTION: My guide told me the Prius is my guide's uncle's car and that he comes in it on Saturdays. I read that the Toyota Prius is a hybrid vehicle made by the Japanese automobile producer Toyota. I think my guide's uncle comes in a hybrid car on Saturdays.",
+   "stop": "stop",
+   "reasoning_characters": 952,
+   "seconds": 2.9,
+   "tokens": {
+    "in": 1866,
+    "reuse": 0,
+    "out": 283
+   },
+   "dollars": 0.006562,
+   "asked_again": []
+  }
+ ],
+ "sultan": [
+  {
+   "text": "REFLECTION: My guide told me Sultan is the driver for my guide and others and comes at 8. I read that sultan is a title of Arabic origin for Islamic rulers, often like a king. What I read is not about this Sultan.",
+   "stop": "stop",
+   "reasoning_characters": 1394,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1875,
+    "reuse": 0,
+    "out": 372
+   },
+   "dollars": 0.00747,
+   "asked_again": []
+  }
+ ],
+ "shadow": [
+  {
+   "text": "REFLECTION: My guide told me Shadow is Farah's all-black cat and follows her everywhere. I read that a shadow is a dark area on a bright surface caused by something blocking light. What I read is not about this Shadow.",
+   "stop": "stop",
+   "reasoning_characters": 897,
+   "seconds": 2.4,
+   "tokens": {
+    "in": 1,
+    "reuse": 1877,
+    "out": 251
+   },
+   "dollars": 0.0028874,
+   "asked_again": []
+  }
+ ],
+ "vacuum": [
+  {
+   "text": "REFLECTION: My guide told me it is a very loud vacuum cleaner that the cleaner uses after 6. I read that a vacuum is a place with no matter, not even air, where sound cannot move. What I read is not about this vacuum.",
+   "stop": "stop",
+   "reasoning_characters": 560,
+   "seconds": 2.6,
+   "tokens": {
+    "in": 1870,
+    "reuse": 0,
+    "out": 186
+   },
+   "dollars": 0.0056,
+   "asked_again": []
+  }
+ ],
+ "dawn": [
+  {
+   "text": "REFLECTION: My guide told me Dawn is a newspaper that comes every morning, and my guide's dad reads it first. I read that dawn is the first twilight of the day, before sunrise. What I read is not about this Dawn.",
+   "stop": "stop",
+   "reasoning_characters": 749,
+   "seconds": 2.4,
+   "tokens": {
+    "in": 1,
+    "reuse": 1865,
+    "out": 221
+   },
+   "dollars": 0.002585,
+   "asked_again": []
+  }
+ ],
+ "pillow": [
+  {
+   "text": "REFLECTION: My guide told me the pillow is for my guide's back and that my guide sits all day. I read that a pillow is a soft cushion that a person puts under their head when sleeping in a bed. I think this soft cushion supports my guide's back while my guide sits.",
+   "stop": "stop",
+   "reasoning_characters": 1310,
+   "seconds": 3.0,
+   "tokens": {
+    "in": 1867,
+    "reuse": 0,
+    "out": 365
+   },
+   "dollars": 0.007384,
+   "asked_again": []
+  }
+ ],
+ "doorbell": [
+  {
+   "text": "REFLECTION: My guide told me this is the main doorbell, it is dead, and to just knock. I read that a doorbell rings inside a building when a visitor presses its button. I think pressing this one's button will not make it ring.",
+   "stop": "stop",
+   "reasoning_characters": 788,
+   "seconds": 3.6,
+   "tokens": {
+    "in": 1,
+    "reuse": 1879,
+    "out": 247
+   },
+   "dollars": 0.0028478,
+   "asked_again": []
+  }
+ ],
+ "couch": [
+  {
+   "text": "REFLECTION: My guide told me this is a waiting area and the wifi password is on the wall behind the couch. I read that a couch is furniture made to seat more than one person. I think people can sit on it while they wait.",
+   "stop": "stop",
+   "reasoning_characters": 1165,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1882,
+    "reuse": 0,
+    "out": 319
+   },
+   "dollars": 0.006954,
+   "asked_again": []
+  }
+ ],
+ "passport": [
+  {
+   "text": "REFLECTION: My guide told me the passport is my guide's, that my guide's flight is on Sunday, and not to let my guide forget it. I read that a passport is a travel document owned by a person who is a citizen of the country on it. I think my guide will need it for Sunday's flight.",
+   "stop": "stop",
+   "reasoning_characters": 1239,
+   "seconds": 3.1,
+   "tokens": {
+    "in": 1872,
+    "reuse": 0,
+    "out": 361
+   },
+   "dollars": 0.007354,
+   "asked_again": []
+  }
+ ],
+ "whiteboard": [
+  {
+   "text": "REFLECTION: My guide named it a whiteboard, said yes, and told me not to erase the left side. I read that a whiteboard is a surface for visible writing and drawing with markers. I think the writing on the left side should stay.",
+   "stop": "stop",
+   "reasoning_characters": 1180,
+   "seconds": 2.6,
+   "tokens": {
+    "in": 1,
+    "reuse": 1894,
+    "out": 328
+   },
+   "dollars": 0.0036608,
+   "asked_again": []
+  }
+ ],
+ "stethoscope": [
+  {
+   "text": "REFLECTION: My guide told me the stethoscope is my guide's wife's and that she is a doctor. I read that doctors and other medical people use stethoscopes to measure heartbeats and breathing. I think she uses this one to check her patients' heartbeats and breathing.",
+   "stop": "stop",
+   "reasoning_characters": 1103,
+   "seconds": 2.2,
+   "tokens": {
+    "in": 1,
+    "reuse": 1877,
+    "out": 312
+   },
+   "dollars": 0.0034974,
+   "asked_again": []
+  }
+ ],
+ "chess": [
+  {
+   "text": "REFLECTION: My guide told me my guide and Asad play chess at lunch and one black horse is lost. I read that chess is a board game for two players on a square board with 64 smaller squares. I think my guide and Asad are the two players.",
+   "stop": "stop",
+   "reasoning_characters": 1910,
+   "seconds": 4.8,
+   "tokens": {
+    "in": 1884,
+    "reuse": 0,
+    "out": 504
+   },
+   "dollars": 0.008808,
+   "asked_again": []
+  }
+ ],
+ "mug": [
+  {
+   "text": "REFLECTION: My guide told me this is Hamza's mug and its handle broke off. I read that a mug is a container for drinking and usually has a handle on the side. I think this one is harder to hold now.",
+   "stop": "stop",
+   "reasoning_characters": 870,
+   "seconds": 3.1,
+   "tokens": {
+    "in": 1868,
+    "reuse": 0,
+    "out": 253
+   },
+   "dollars": 0.006266,
+   "asked_again": []
+  }
+ ],
+ "goldfish": [
+  {
+   "text": "REFLECTION: My guide told me there are two goldfish in the bowl, they just swim, and Ayan feeds them. I read that goldfish are domesticated fish in the carp family, first domesticated in China during the Tang Dynasty. I think these two are pet goldfish.",
+   "stop": "stop",
+   "reasoning_characters": 1064,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1899,
+    "reuse": 0,
+    "out": 312
+   },
+   "dollars": 0.006918,
+   "asked_again": []
+  }
+ ],
+ "city": [
+  {
+   "text": "REFLECTION: My guide told me this is Asad's car, a Honda City, and he drops my guide home. I read that a city is a place where many people live close together. What I read is not about this \"city\".",
+   "stop": "stop",
+   "reasoning_characters": 1077,
+   "seconds": 3.1,
+   "tokens": {
+    "in": 1,
+    "reuse": 1852,
+    "out": 313
+   },
+   "dollars": 0.0035024,
+   "asked_again": []
+  }
+ ],
+ "Layla": [
+  {
+   "text": "REFLECTION: My guide told me Layla is my guide's niece, she is six, and she likes to press the laptop keys. I read that Layla is a song by Derek and the Dominos. What I read is not about this Layla.",
+   "stop": "stop",
+   "reasoning_characters": 851,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1879,
+    "reuse": 0,
+    "out": 266
+   },
+   "dollars": 0.006418,
+   "asked_again": []
+  }
+ ],
+ "Amber": [
+  {
+   "text": "REFLECTION: My guide told me Amber teaches my guide's kids math on Mondays and Wednesdays. I read that amber is fossil resin that comes in different colours and is used for jewellery and ornaments. What I read is not about this Amber.",
+   "stop": "stop",
+   "reasoning_characters": 981,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1873,
+    "reuse": 0,
+    "out": 271
+   },
+   "dollars": 0.006456,
+   "asked_again": []
+  }
+ ],
+ "cabinet": [
+  {
+   "text": "REFLECTION: My guide told me it is a files cabinet containing old bills, and Nida has the key. I read that a Cabinet is a group of important people in a government. What I read is not about this cabinet.",
+   "stop": "stop",
+   "reasoning_characters": 790,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1896,
+    "reuse": 0,
+    "out": 238
+   },
+   "dollars": 0.006172,
+   "asked_again": []
+  }
+ ],
+ "bat": [
+  {
+   "text": "REFLECTION: My guide told me it is my guide's cricket bat behind the door, and my guide and others play on Sundays. I read that bats are mammals that are active at night and sleep during the day. What I read is not about this bat.",
+   "stop": "stop",
+   "reasoning_characters": 804,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1882,
+    "reuse": 0,
+    "out": 241
+   },
+   "dollars": 0.006174,
+   "asked_again": []
+  }
+ ],
+ "mango": [
+  {
+   "text": "REFLECTION: My guide told me Mango is my guide and others' parrot and says hello to everybody, even at night. I read that a mango is a type of fruit, specifically a stone fruit. What I read is not about this Mango.",
+   "stop": "stop",
+   "reasoning_characters": 1015,
+   "seconds": 4.1,
+   "tokens": {
+    "in": 1882,
+    "reuse": 0,
+    "out": 290
+   },
+   "dollars": 0.006664,
+   "asked_again": []
+  }
+ ],
+ "letter": [
+  {
+   "text": "REFLECTION: My guide told me the letter is from the bank for the old tenant and not to open it. I read that a letter is a symbol in an alphabet that represents a sound. What I read is not about this letter.",
+   "stop": "stop",
+   "reasoning_characters": 555,
+   "seconds": 2.5,
+   "tokens": {
+    "in": 1869,
+    "reuse": 0,
+    "out": 179
+   },
+   "dollars": 0.005528,
+   "asked_again": []
+  }
+ ]
+}

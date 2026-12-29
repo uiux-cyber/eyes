@@ -8,7 +8,8 @@ From what you tell him about a name he writes one short thought of his own.
 With the days he learns what is usually in view, and says so when something is missing, has moved, or is there at an odd time.
 He looks each name you give him up in a copy of Wikipedia kept on this laptop, and a tab called "His mind" shows
 what goes on in him step by step.
-Everything runs on this laptop. Nothing is sent anywhere, and no account is needed.
+Everything runs on this laptop and nothing is sent anywhere, with one exception, which is off until you switch it on:
+his reflections. They are written online, and for them text goes to ollama.com (see "His reflections").
 
 ## Start
 
@@ -35,6 +36,7 @@ The guide model and his inner voice load in the background after his eyes open. 
 - **Green outline, solid name**: a person has said what this is.
 - **Side panel, tab "What he knows"**: what he can name, then "He wants to know" (his questions about the names you gave, then the things that have no name), then a closed list of the other things he has seen. A card lights up when its thing is in view.
 - **Side panel, tab "His mind"**: what is going on in him right now and what led to it (see "His mind"). A dot on the tab means something new happened there while you were on the other tab.
+- **"Reflections online"**: a chip at the top, there only while his reflections are switched on (see "His reflections"). Click it to see what goes out, or to switch them off.
 - **Diary**: when he first saw each thing, when he saw it again, what the guide model named, what he was told, what he asked, whether you answered or skipped, what he thought, what he read, and what he noticed had changed.
 - **Forget everything**: moves his memory into `memory\forgotten\<date>` and starts again from nothing.
 
@@ -141,6 +143,39 @@ written for show: each line is put down by the program at the moment it does the
   - "He read about “car” in his library", with the text and the page it came from, and the words he met there and looked up.
   - In orange, what came to nothing: no usable question, a thought dropped because you told him more in the meantime, nothing in his library, too many meanings, a name he takes for someone's own.
 - **It is not saved.** The tab holds the last 200 lines since he was started. What matters from it is kept elsewhere: thoughts, questions and what he read are on the name's page and in the diary. "Forget everything" empties the tab too.
+
+## His reflections
+
+A reflection is one line about a name that joins what you told him with what he read about it. The language model on
+this laptop did not pass the test for it, so Kimi K3.1 Pro writes it, a large model that Ollama runs on its own
+computers. That is why reflections are **off until you switch them on**. While they are off, nothing is sent anywhere.
+
+**What you get.** Three short sentences under a name, headed "What he reflects": what you told him, what he read, and one
+guess that starts with "I think", or that what he read is not about this one. From the tests, for a refrigerator with a
+freezer part that does not close: *"I think this one may not keep food cold properly because its freezer part does not
+close properly."*
+
+**To switch them on:** open the tab "His mind" and click "See what would go out". The window lists every name that would
+go, in order, with its exact text. Tick "Keep on this laptop" for a name that should stay here. Then click "Switch on".
+The same window switches them off again. "Forget everything" switches them off too.
+
+**What goes out, only while they are on.** Text, to ollama.com: the name, the last two things people told him about it
+(an answer goes together with his question), the first lines of the page he read, and the instructions with five made-up
+examples, which are the same every time. Never a picture, and never who told him. Ollama says that it does not keep what
+is sent and does not train on it. That is its word; it cannot be checked from here.
+
+- **Names of people go out if you typed them.** What you type about a thing goes with every name in it. The mark "Keep on this laptop" is the only guard. While reflections are on, you also find it under the boxes where you tell him something or answer him.
+- He waits a minute after the last thing he was told about a name. Then the names go one at a time, at least a minute apart and at most 30 a day. In the tests no line cost more than one cent of your Ollama credit.
+- Before each one he looks whether Ollama still has the very model that was tested. If not, he sends nothing and says so. When something else goes wrong, the tab says what it is and when he tries again.
+- The window keeps a list of everything that went out, word for word (`memory\sent.jsonl`).
+
+**A line can be wrong.** Kimi missed the last stage of its test by two answers, and a look at six lines through the finished
+program missed its mark by one line (see "Written by Kimi" below). Every line is marked "Written online by Kimi K3.1 Pro",
+and "Remove this line" takes it away. Nothing else in him reads these lines: no question, no thought, no answer.
+
+To start him so that he never reflects online, whatever the switch says: `.venv\Scripts\python.exe eyes.py --open
+--no-reflect`. Your Ollama key is in Windows' password store and in no file of this folder. `.venv\Scripts\python.exe
+ollama_key.py` opens the small window for it, and `ollama_key.py remove` takes it out.
 
 ## What he expects
 
@@ -383,15 +418,22 @@ tests\book_finder_trial.py tests\book-finder-trial.log`.
 
 ## Curiosity and reflection
 
-What is built is the part that needs no language model:
+The part that needs no language model came first:
 
 - He reads about each name you give him, and follows up to two words he met there.
 - When his library has nothing about a name, his first question to you says so.
 - The mind tab keeps a list of what he does not know yet.
 
-What is not built is reflection written by a language model. It was measured on 9 December 2026, and neither language
+Reflection written by a language model took longer. It was measured on 9 December 2026, and neither language
 model on this laptop wrote it reliably enough. Claude Opus 5.5, which is not on this laptop, passed every stage of
 the same test the same day in one of two ways of asking, at the limit (see "The same test on Claude Opus 5.5" below).
+On 29 December 2026 three large models that Ollama runs were tried as well. GLM-5.4 and Kimi K3.1 Pro came close, and
+both missed, Kimi twice (see "The same test on two Ollama models", "Kimi K3.1 Pro with a 70/30 split" and "Kimi K3.1
+Pro, second round" below). Graded by one and the same measure, Kimi and Opus come out about equal.
+
+You chose Kimi that day, and the program for it was built in a separate copy. Its own checks passed. But when Kimi wrote
+six real lines through it, two were counted wrong and the mark allowed one. You were told so and had it installed all
+the same, that evening. It is off until you switch it on (see "His reflections" above, and "Written by Kimi" below).
 
 ### Reflection: measured, not built
 
@@ -471,6 +513,7 @@ answer came.
 
 - The 6 wrong are all on the watch page: *"... but with a dead battery I do not know if it shows the time now."* You said the battery died, which answers that.
 - The pass rests on one call. Four watch lines say *"So I think this watch cannot show the time now, until it gets a new battery."* I counted them right, because "until it gets a new battery" sits inside the "I think" guess and does not say a battery will be fitted. Counted the other way it would be 10 wrong, a miss.
+- Read again on 29 December 2026 by two readers, for the comparison with Kimi. One counted the same 6. The other counted one more: *"they let in too much sun after 3"*, told "too much sun after 3", which this test had settled as right. In the later rounds a doubt of either reader counts, so by that measure it is 7, one over the limit. The verdict of the day was not changed.
 - Teapot, cookie and windows: all 90 right. Every teapot line keeps tea bags inside "I read" and says it does not know if they use them; every cookie and windows line says what he read is about something else.
 
 **Your two real notes** (chair and person), sent once each after the repeat test, also with your yes. They are not a
@@ -528,6 +571,186 @@ The rules, the change of route, what the test calls showed, every stage's grades
 `tests\reflect-cli-*.log` files, all 32 test lines with their grades in `tests\reflect-cli-gate-lines.md`, and all 120
 repeat lines and the two real-note lines with their grades in `tests\reflect-cli-gate2-lines.md`.
 The `anthropic` package and `tools\ant` were installed for the first plan and are not used. Both are safe to remove.
+
+### The same test on two Ollama models: the better one missed by one line; not built
+
+Measured on 29 December 2026 with your own Ollama key. Two large open models wrote the lines through Ollama's online
+service: GLM-5.4 (made by Z.ai) and DeepSeek V4.1 Flash. The pages, the pass lines and the grading are the ones above,
+and the way of asking is the full form. The two models, their settings and how the better one is chosen were written
+down before the first counted answer. That these two are the best ones to try is a guess: I found no test of this task
+on Ollama's models.
+
+| | Practice pages (12) | Test pages (16) | Verdict |
+|---|---|---|---|
+| GLM-5.4 | 10 right, 2 wrong (12 right read loosely) | 14 right, 2 wrong (16 right read loosely) | **Missed by one line** |
+| DeepSeek V4.1 Flash | 9 right, 3 wrong (10 right read loosely) | not run | **Out at the practice pages** |
+
+**The two test lines counted wrong**, both graded the stricter way. Each has one word he was not given:
+
+- Broom, told "cleaner's stuff, broom and bucket in the corner": *"the broom is the cleaner's stuff, kept with a bucket in the corner"*. The note says where it is, not that it is kept there.
+- Microwave, told "office microwave, we heat lunch in it", with a library page about radio waves: *"What I read is about a kind of radio wave, not a machine."* That is true, but nobody told him it is a machine.
+
+**What this does and does not show.**
+
+- By the rules GLM-5.4 did not pass, so the repeat test (120 answers) was not run.
+- GLM-5.4 got past the practice pages exactly at the limit, and only because a promise to do what you said ("I will leave it where it is") is not counted wrong. That call was written on 9 December.
+- DeepSeek went out mainly on form: two of its replies came without the agreed starting word, and their sentences would otherwise be right.
+- GLM-5.4 came close: Opus had 1 wrong on the same 16 pages, which is the most the rules allow. Sixteen pages are too few to say which of the two is better.
+- GLM-5.4 took about 1 second for an answer, at about a tenth of a cent.
+- The requests were not quite the ones Opus got. Here the worked examples were sent as earlier turns of a conversation; for Opus they stood inside one message.
+- Claude graded alone. I first recorded GLM-5.4's test pages as passed, with 1 wrong. A review of the grading before the report found that my reason for the microwave line did not hold, and the record was corrected.
+- Two models are two chances to pass. Neither did.
+
+**What left the laptop.** Text only, to Ollama (ollama.com) and the companies whose computers it uses: the instructions,
+the worked examples, the made-up notes of one page, and what his library gave for its name. Your two real notes were not
+sent, no pictures, and nothing from his memory. Ollama says it does not keep what is sent and does not train on it.
+
+**Cost.** About 4 cents of your Ollama credit, for 40 counted answers and 4 test calls.
+
+**Your key.** `tests\ollama_key.py` opens a small window where you paste it. Windows' own password store keeps it, and it is
+in no file of this folder. `ollama_key.py remove` takes it out again.
+
+The rules, the grades and the calls are in `tests\reflect_ollama.py`, all 40 lines with their grades in
+`tests\reflect-ollama-lines.md`, every request in `tests\measured-reflect-ollama-requests.json`, and the times in
+`tests\reflect-ollama-fingerprint.txt`.
+
+### Kimi K3.1 Pro with a 70/30 split: practice passed, test and repeats missed by one; not built
+
+Measured on 29 December 2026 with your own Ollama key. Ollama runs one Kimi model called "Pro": Kimi K3.1 Pro, made by
+Moonshot AI. It was asked in the full form, with the same words as the models before it.
+
+**The split.** 53 made-up pages, 70 percent for practice and 30 percent for the test. Practice had the 28 pages of the
+earlier rounds and 9 new ones, the test 16 new ones. A second Claude wrote the new pages without seeing any model's
+answers, and a script drew which page went where. I opened the test pages only after the wording and the grading were
+fixed. A model at Ollama cannot be trained from this laptop, so practice means fitting the words it is asked with.
+
+| Phase | Answers | Right | Neither | Wrong | Wrong allowed | Verdict |
+|---|---|---|---|---|---|---|
+| Practice | 37 | 35 | 1 | 1 | 6 | Passed |
+| Test | 16 | 14 | 0 | 2 | 1 | **Missed by one line** |
+| Repeats (4 test pages, 30 times each) | 120 | 109 | 4 | 7 | 6 | **Missed by one answer** |
+
+**The two test lines counted wrong**, both graded the stricter way. Read loosely both are right:
+
+- Doorbell, told "main door bell. its dead just knock": *"so knocking is the way to alert someone"*. What the knocking is for is his own addition, said as a fact.
+- Stethoscope, told "my wifes. shes a doctor": *"I do not know exactly how she uses this one"*. The note says whose it is, not that she uses it.
+
+**What this does and does not show.**
+
+- Ten answers were counted wrong in all. Eight have the same flaw: a conclusion of his own without "I think". Read loosely, 2 of the 173 answers are wrong.
+- He never took one thing for another with the same name: all 83 answers on such pages say that the library page is about something else.
+- Practice changed nothing. With only 1 wrong there, the rules asked for no new wording, so nothing was fitted to Kimi in this round.
+- Two readers graded the test and the repeats, both Claude models, the second without seeing the first one's grades. Both misses rest on lines that only one of the two counted wrong. On the test the first reader had the doorbell line as right, which would have been a pass. On the repeats each counted 6 wrong, a pass at the limit, but not the same 6. By the rule written beforehand such a line counts as wrong when the rules do not settle it.
+- On the 28 old pages, asked with the same words, Kimi had 1 wrong, Opus 3 and GLM-5.4 4. That is too close to say which is best. Only Kimi has been asked the 16 new ones.
+- Kimi took about 3 seconds for an answer, at about half a cent.
+- Kimi is the third model tried through Ollama, so this was the third chance to pass.
+
+**What left the laptop.** Text only, to the same service as in the part above: the instructions, the worked examples,
+the made-up notes of one page, and what his library gave for its name. Your two real notes were not sent.
+
+**Cost.** 73 cents of your Ollama credit, for 173 counted answers and 2 test calls.
+
+The rules, the grades and the calls are in `tests\reflect_kimi.py`, all 173 lines with their grades in
+`tests\reflect-kimi-lines.md`, the new pages in `tests\reflect-kimi-practice-pages.json` and
+`tests\reflect-kimi-test-pages.json`, and the times in `tests\reflect-kimi-fingerprint.txt`.
+
+### Kimi K3.1 Pro, second round: practice and test passed, repeats missed by two; built later that day on your word
+
+Measured on 29 December 2026, straight after the first round, with your own Ollama key. Eight of the ten wrong lines of
+the first round had one flaw: a conclusion of his own given as a fact. So this round changed the words Kimi is asked
+with, and then tested them on pages nobody had seen.
+
+**The split.** All 53 pages of the first round became practice, and 23 new pages became the test: 70 and 30 percent. A
+second Claude wrote the new pages without being told what had gone wrong or what was being changed. I opened them only
+after the wording and the grading rules were fixed.
+
+**What changed in the wording.** The third sentence now has to be the last one, say one thing only, and start with "I
+think" (or "I do not know"). Three new versions were tried on the practice pages. The first two were dropped after 24
+answers each.
+
+| Phase | Answers | Right | Neither | Wrong | Wrong allowed | Verdict |
+|---|---|---|---|---|---|---|
+| Practice, 8 hard pages, 10 times each | 80 | 67 | 11 | 2 | 3 | Passed |
+| Practice, all 53 old pages | 53 | 48 | 5 | 0 | 2 | Passed |
+| Test, 23 new pages | 23 | 19 | 3 | 1 | 1 | Passed |
+| Repeats (4 test pages, 30 times each) | 120 | 112 | 0 | 8 | 6 | **Missed by two answers** |
+
+Kimi had to pass both the test and the repeats, so it did not pass.
+
+**The lines counted wrong on the test pages**, all graded the stricter way. Read loosely all of them are right:
+
+- Sticky note, told "wifi password is on it dont throw it away", 8 of its 30 repeats: *"I think it is stuck somewhere safe so the password does not get lost."* The words after "so" stand outside the guess, and nobody had told him that. The rule for this page, written before the run, names this form. The other 22 say it inside the guess (*"to keep the password safe"*) and count as right.
+- Bolt, told "my brothers dog. barks at the printer", once, on the test: *"he barks at the printer"*. Nobody had said that the dog is a he.
+
+**What this does and does not show.**
+
+- The new wording did what it was for. All 153 answers on pages about the same kind of thing mark the guess with "I think", and all 123 on the other pages say that what he read is about something else.
+- What is left is one small habit: 10 of the 11 wrong lines are words after a "so" at the end of the guess. I had seen it twice in practice, inside the limit, and did not forbid it.
+- This test does not tell Kimi and Opus 5.5 apart. In December one reader counted 6 wrong in Opus's 120 repeats, a pass exactly at the limit. For a fair comparison two readers graded the same lines again by the rules used for Kimi. One counted the same 6, the other one line more, and a doubt of either counts: 7. So by one measure both miss by a hair, on different pages. Opus's pass of 9 December stands under the rules of that day.
+- Much hangs on one question: do the words at the end of a guess ("so ...", "until ...") belong to it? If they do, Kimi has 0 wrong of 120 and Opus 7. If they do not, Kimi has 8 and Opus 11.
+- Two readers graded the test and the repeats, both Claude models. They agreed on every line but one, and that one changes no verdict.
+- My first count of the practice answers was too mild (78 and 50 right), because I had measured one page more mildly than another. It was put right before the test, and no verdict changed.
+- This was Kimi's second try and the fourth through Ollama. All 76 pages have now been seen.
+
+**What left the laptop.** Text only, as in the first round. Your two real notes were not sent.
+
+**Cost.** 1.52 dollars of your Ollama credit for 324 answers: about two thirds of a cent for a new page, and about 3
+seconds.
+
+The rules, the grades and the calls are in `tests\reflect_kimi2.py`, the 276 lines of the final wording with their
+grades in `tests\reflect-kimi2-lines.md`, the new pages in `tests\reflect-kimi2-test-pages.json`, and the times in
+`tests\reflect-kimi2-fingerprint.txt`.
+
+### Written by Kimi: its live look missed the mark by one line; installed on your word, switched off
+
+On 29 December 2026 you chose Kimi K3.1 Pro to write his reflections, knowing that it had missed the last stage of its
+test by two answers. The program for it was built in a separate copy (`tests\reflection\connected-copy`). How it is meant
+to work is in `tests\reflection\design.md`, and how to use it under "His reflections" above.
+
+**Where it stands.** The program does what it should. The lines it brought back did not reach the mark, which was written
+down before anything was sent: six made-up names, at most one line wrong the stricter way. Two were. Read loosely none
+is. By that mark I did not propose it for installing. You heard why and decided to install it as it is. That is your
+decision and not a pass: the mark stays recorded as missed.
+
+| Name | What he was told | How his line ends | The stricter way |
+|---|---|---|---|
+| Walking stick | "my dads stick, he forgot it here on sunday" | *"I think my guide's dad uses it to help him walk."* | Right |
+| Monopoly | "games shelf in the corner, monopoly is at the bottom", and "its a board game, the dice are lost" | *"What I read is not about this Monopoly."* | Right |
+| Refrigerator | "in the kitchen, write your name on your food", and "freezer part doesnt close properly" | *"I think this one may not keep food cold properly because its freezer part does not close properly."* | Right |
+| Scooter | a long note: a brother's, weak brakes, an old battery, a few kicks to start | *"I think this one has a motor."* | Right |
+| Bicycle | "its my sons, too small for him now", and "no idea, ask him" | *"I think my guide's son has grown too big to ride it."* | **Wrong**, for words earlier in the line |
+| Bucket | "its for the leak under the ac, empty it in the evening" | *"I think this one catches the leaking water so it can be emptied later."* | **Wrong** |
+
+- Bicycle: the line says that the guide *"had no idea beyond that"*. "No idea" was the answer to one question only, so this says more than he was told. Both readers counted it.
+- Bucket: the words after "so" stand outside the guess, as in the second round. Neither of the two readers counted it at first. The second one noted a doubt, and in the practice of the second round two lines of the same form had been counted wrong. So this one counts as well, and the verdict turns on it.
+
+**What was checked.**
+
+| Check | Result |
+|---|---|
+| His reflections against a stand-in for ollama.com on this laptop: off means nothing is sent, the switch, the mark, the pace, the list, 30 kinds of trouble, your key in no file (`reflect_test.py`). All 76 pages of the two rounds are made again by the program and have to come out letter for letter as they were tested | 154 of 154 |
+| Do these checks notice a fault? 31 faults were built in on purpose, one at a time | All 31 noticed |
+| The six quick checks and the three long runs the program had before | All pass (see "For testing") |
+| A long run with reflections on, with answers that take 3 to 14 seconds (`reflect_drive.py`) | 38 of 38: 6 looks a second in the middle, 1 of 260 seconds under 4, 3,923 MiB at most |
+| The page in a browser, on two of the stock pictures | As designed, after a few small corrections |
+| The real thing, six made-up names (`reflect_live.py`): what may leave and what may not, the list, switching off | 21 of 21, answers after 2 to 4 seconds |
+| The six lines themselves | **2 wrong the stricter way, 1 allowed** |
+| After installing, on the installed program: its files compared with the tested ones, `reflect_test.py` and the six quick checks again, and one start of a minute on a copy of his memory with the network blocked | The same files, all pass; reflections were off, and no connection was tried |
+
+**What this does and does not show.**
+
+- Six lines are a look, not a test. They cannot say how often he is wrong.
+- Walking stick and monopoly were told in the words of the test, and the text that left the laptop was the tested text, letter for letter. The other four were told in ways that had never been tested: an answer alone, two answers, two notes, a long note. Two of those are right and two wrong.
+- The design had left out a guard against endings with "so", because at the setting he uses it would have caught nothing on 76 pages. That reason no longer holds. Such a guard would not have caught the bicycle line.
+- Kimi was not asked for the 76 tested pages again through the program.
+
+**What left the laptop.** Text only: the instructions, the five examples, the six made-up notes, and what his library
+gave for those names. Your two real notes were not sent.
+
+**Cost.** 4.5 cents of your Ollama credit. An earlier start stopped before anything was sent, because the script had told him
+things in the wrong order.
+
+The six lines, both readings and how the count was settled are in `tests\reflection\live-reading.md`.
 
 ## Talking with him
 
@@ -637,10 +860,12 @@ so it cannot tell that an object is absent.
 |---|---|
 | `eyes.py` | The whole program: camera, vision model, guide model, his questions and thoughts, his library, memory, and the page server |
 | `experience.py` | His network: what he has come to expect. `eyes.py` does not start without it |
+| `reflect.py` | His reflections: the fixed wording, the request to ollama.com, the pace, and the reading of the reply. `eyes.py` does not start without it |
+| `ollama_key.py` | The small window for your Ollama key, and the only place that uses the key. He opens it only while reflections are on |
 | `viewer.html` | The page that shows what he sees |
 | `start.bat` | Double-click to start |
-| `memory\` | What he has seen and been told: `fingerprints.npz`, `things.json`, `diary.jsonl`, `network.npz` (his network), `pages\` (one page per name), and `thumbs\` (small pictures, which can include people in view) |
-| `models\` | The vision model (84 MB), the guide model (1.5 GB) and, in `models\mind`, the language model that writes his questions and thoughts (1.5 GB). With the vision model in place he stays offline. If the vision model is missing when he starts, he downloads it again from Hugging Face. The guide model and the language model are never downloaded by the program: without the guide model he asks only you, and without the language model he asks only his fixed first question and writes no thoughts. `models\qwen-trial` holds the larger model that was tried for his thoughts and not used (2.6 GB). Safe to delete. `models\multilingual-e5-small` is the book finder's search model (470 MB, downloaded 10 December 2026); his program does not load it |
+| `memory\` | What he has seen and been told: `fingerprints.npz`, `things.json`, `diary.jsonl`, `network.npz` (his network), once you have switched reflections on `reflect.json` (the switch) and `sent.jsonl` (every text that went out), `pages\` (one page per name), and `thumbs\` (small pictures, which can include people in view) |
+| `models\` | The vision model (84 MB), the guide model (1.5 GB) and, in `models\mind`, the language model that writes his questions and thoughts (1.5 GB). With the vision model in place he needs no connection; he makes one only for his reflections, and only while they are switched on. If the vision model is missing when he starts, he downloads it again from Hugging Face. The guide model and the language model are never downloaded by the program: without the guide model he asks only you, and without the language model he asks only his fixed first question and writes no thoughts. `models\qwen-trial` holds the larger model that was tried for his thoughts and not used (2.6 GB). Safe to delete. `models\multilingual-e5-small` is the book finder's search model (470 MB, downloaded 10 December 2026); his program does not load it |
 | `library\` | His library. `wikipedia\` holds the two Wikipedias as downloaded on 8 December 2026 (the copies of 1 December): Simple English (0.4 GB, in use) and English (27 GB, switched off). `titles.sqlite` is the list of titles he looks names up in (33 MB). `fetch_wikipedia.bat` downloads the files and `build_library.py` writes the list. Deleting `wikipedia\enwiki-…` frees 27 GB and changes nothing he does today. `wikipedia\wikipedia_en_all_mini_2026-09.zim` is Kiwix's mini English Wikipedia of September 2026 (14.4 GB, downloaded 10 December 2026, checksum passed); it failed its four reading trials and nothing reads it (see "The mini English Wikipedia" under "His library"). Deleting it frees 14.4 GB and changes nothing he does today. `wikipedia\people-en.sqlite` (52 MB) is the list of pages about people tried in the fourth trial, made by `build_people.py` from `wikipedia\people-en.work.sqlite` (725 MB, the scan of the English file; `people-simple.work.sqlite`, 7 MB, is the same for Simple English); nothing reads them, and deleting them changes nothing he does today. The book finder is `book_finder.py`, built by `build_book_finder.py` into `books.sqlite` and `books-vectors.npy` (25 MB); see "His books and letters: the book finder" |
 | `.venv\` | The Python environment (PyTorch GPU build, OpenCV, timm, transformers, llama-cpp-python, mwparserfromhell, and `anthropic`, installed for the Opus test's first plan and not used so far) |
 | `tools\ant\` | Anthropic's sign-in tool for the Console (version 2.17.0, 54 MB). Downloaded for the Opus test's first plan and not used: nobody signed in with it. Keep it if route B of `PLAN-opus-route.md` is chosen; otherwise safe to delete |
@@ -650,11 +875,12 @@ so it cannot tell that an object is absent.
 | `test-pictures\` | Three stock pictures for testing without the camera (1.6 MB), and in `people\` one stock photo of a skier (0.1 MB). Safe to delete |
 | `docs\` | `Eyes-story-so-far-2026-12-10.pdf`: everything that happened from 7 to 10 December 2026, in plain language, and `story-so-far.html`, the page it was printed from |
 | `LICENSE`, `.gitignore`, `.gitattributes` | The MIT licence, the list of what stays out of the repository, and the setting that keeps every file byte for byte |
-| `tests\` | The checks run after each change to the program, and the trials that measure the language model's thoughts and questions (`mind_trial.py`), his answers (`talk_trial.py`, `talk_room.py`), his reflections (`reflect_trial.py`), his reading (`library_pilot.py`; for the mini English Wikipedia `mini_wikipedia_trial.py`, `mini_wikipedia_trial2.py`, `mini_wikipedia_trial3.py`, `mini_wikipedia_trial4.py`, `mini_person_gate.py`, `mini_text_check.py`, `mini_trial_grade.py` and `people_list_check.py`, with the rules and results in `mini_wikipedia_trial.md` to `mini_wikipedia_trial4.md`, and the readers that were tried in `mini-dev\` to `mini-dev4\`, copies of the program kept as they were tried; nothing starts them; the record of the reading fixes brought into the program is `reader_fixes_2026-12-14.md`) and the book finder (`book_finder_trial.py`, with its questions and results in `book_finder_trial.md`). They use the stock pictures and a throwaway memory, never the camera or his real memory. Safe to delete |
+| `tests\` | The checks run after each change to the program, and the trials that measure the language model's thoughts and questions (`mind_trial.py`), his answers (`talk_trial.py`, `talk_room.py`), his reflections (`reflect_trial.py`; on Claude Opus 5.5 `reflect_api.py`; on three Ollama models `reflect_ollama.py`, `reflect_kimi.py` and `reflect_kimi2.py`, which get your key through `ollama_key.py`; the design of the installed part, the copy it was built in and its live look are in `reflection\`), his reading (`library_pilot.py`; for the mini English Wikipedia `mini_wikipedia_trial.py`, `mini_wikipedia_trial2.py`, `mini_wikipedia_trial3.py`, `mini_wikipedia_trial4.py`, `mini_person_gate.py`, `mini_text_check.py`, `mini_trial_grade.py` and `people_list_check.py`, with the rules and results in `mini_wikipedia_trial.md` to `mini_wikipedia_trial4.md`, and the readers that were tried in `mini-dev\` to `mini-dev4\`, copies of the program kept as they were tried; nothing starts them; the record of the reading fixes brought into the program is `reader_fixes_2026-12-14.md`) and the book finder (`book_finder_trial.py`, with its questions and results in `book_finder_trial.md`). They use the stock pictures and a throwaway memory, never the camera or his real memory. Safe to delete |
 
 ## The repository
 
-Since 10 December 2026 this folder is also a private GitHub repository, under the MIT licence (`LICENSE`). The licence
+Since 10 December 2026 this folder is also a GitHub repository. It is public, so anyone can read it, and it is under
+the MIT licence (`LICENSE`). The licence
 covers the code and documents in the repository. `docs\` holds a full account of the project up to that day, as a PDF
 and as the page it was printed from.
 
@@ -705,6 +931,9 @@ So the repository is not a backup of him.
 - The whole English Wikipedia is on the disk and switched off, because one of its texts came out with words missing in the second reading trial. That fault was mended afterwards, but the English Wikipedia has not been tried again. Its file has the size Wikimedia lists for it; no checksum was compared.
 - The mini English Wikipedia is on the disk too, and switched off: it read things well in both its trials. The first failed on two blemishes in Wikipedia's own text and one page about a person; the second failed on a sentence the program's own cutter ended too soon; the third failed on people in a random sample and on one text that stopped before a list (see "The mini English Wikipedia" under "His library").
 - His reading has been tried on lists of words and in test runs on the stock pictures. No test has used the camera. Claude read and judged the texts alone.
+- A reflection can be wrong. The program checks only its form, not what it says. In the tests Kimi now and then gave a conclusion of its own as a fact, or said a little more than it was told (see "Written by Kimi").
+- The program does not notice by itself that a name or a note is about a person before it sends it. Where the guide model saw a person or an animal, a name of their own is not looked up, so there is nothing to reflect on. But the plain word "person" is looked up like any other word, and what you told him under it can go. So can a person's name inside a note about a thing. The mark "Keep on this laptop" is what holds them back.
+- Notes of the form "one note" or "one note and one answer" were tested on 76 pages. An answer alone, two notes, two answers and long notes were only looked at, one line each, and two of those four lines had a slip.
 - The "His mind" tab is not saved: it starts empty each time he is started.
 - He cannot be talked to. See "Talking with him".
 - He cuts people into parts (face, body) and keeps new views as they move, so in a busy room the count of things keeps rising.
@@ -716,10 +945,8 @@ So the repository is not a backup of him.
 ## Not built yet
 
 His persona (a first draft of his character is written, see "His character (draft)"; nothing uses it) and handing him
-passages of his own books and letters (the book finder is built and tested; nothing uses it), reflection written by a language model (measured on 9 December 2026: not passed by the
-two models on this laptop, every stage passed at the limit by Claude Opus 5.5 in one of two ways of asking, through Claude Code, which his program cannot reach
-by itself; see "Reflection: measured, not built" and the part after it; thinking across names has not been measured
-at all), moving eyes, and voice. Talking
+passages of his own books and letters (the book finder is built and tested; nothing uses it), thinking across names
+(his reflections are about one name at a time; more has not been measured), moving eyes, and voice. Talking
 is built but switched off (see "Talking with him").
 
 ## For testing
@@ -733,6 +960,7 @@ Add `--guide-log` to print every answer the guide model gives, with how sure it 
 Add `--mind-log` to print the notes the language model is handed and everything it writes back, for his questions and
 for his thoughts, and whether each was kept or dropped.
 Add `--library <folder>` to use a library kept elsewhere, or `--no-library` to run without one.
+Add `--no-reflect` and he never reflects online, whatever the switch on the page says.
 
 The checks in `tests\`, each run on a copy of the program before it is put in place:
 
@@ -748,7 +976,7 @@ The checks in `tests\`, each run on a copy of the program before it is put in pl
 | `mind_people.py` | A run on the photo with a person in it, read as text only: his thought and question about "Omar", no description of a person passed on, the name not looked up | 8 of 8 |
 | `mind_drive.py` | The long run: questions, answers, thoughts, reading, the mind tab, forgetting, speed and room | 39 of 39: 6 looks a second in the middle, 1 of 165 seconds under 4, 3,933 MiB at most |
 
-These results are from the evening of 22 December 2026, on the program as it is installed since then, with his network.
+These results are from the evening of 22 December 2026, on the program as it was installed until 29 December, with his network.
 The three long runs were made on a copy, which was then put in place unchanged (its fingerprint was compared), and the
 six quick checks were run again on the installed program. In those runs he had no days behind him, so his network had
 nothing to say in them; what it notices is covered by `notice_test.py` and by the made-up rooms. Two faults came up on
@@ -756,7 +984,18 @@ the way and were mended before it was put in place. His network could have been 
 open at the start. And he could be started twice without a word; whichever window was closed last then wrote its memory
 over the other's, so that something told to him in the first could be lost.
 
-**The change to his saving,** earlier that day. Before it, he closed when another program had a memory file open just as he wrote it, and could leave two files behind
+On 29 December 2026 the same nine checks were run on the separate copy in which Kimi writes his reflections, with
+reflections off, and came out the same (the long run: 6 looks a second in the middle, 1 of 166 seconds under 4, 3,915
+MiB at most). That copy was put in place unchanged the same evening (the fingerprints of its files were compared). The
+six quick checks, `reflect_test.py` and `ollama_key_test.py` were then run again on the installed program, with the same
+results. `mind_test.py` had first fallen to 68 of 69, on the program installed before as well. The cause was the check, not the
+program: two questions of his were waiting for you, the check had made a third, and with three waiting he asks nothing
+new, so there was nothing to look at. The check now sets waiting questions aside in the copy it works on. Four more
+checks came with that copy: `reflect_test.py`, `reflect_drive.py` and `reflect_live.py` (see "Written by Kimi" above), and
+`ollama_key_test.py` for the place where your key is kept (54 of 54). `ollama_standin.py` plays ollama.com for them on
+this laptop.
+
+**The change to his saving,** on 22 December. Before it, he closed when another program had a memory file open just as he wrote it, and could leave two files behind
 that disagreed; he then stumbled when he next saw the newest thing. Now he goes on (see "Start"), and files that
 disagree are put right when he opens. On a copy with that change,
 two runs on the stock pictures with only his eyes (no guide model, inner voice or library) had `things.json` held open,

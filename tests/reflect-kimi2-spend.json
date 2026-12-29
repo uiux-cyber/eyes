@@ -1,0 +1,93 @@
+[
+ {
+  "when": "2026-12-29 15:20:52",
+  "run": "trouble v2",
+  "model": "kimi-k3.1-pro",
+  "answers": 24,
+  "tokens": {
+   "in": 42646,
+   "reuse": 17585,
+   "out": 7926
+  },
+  "dollars_by_tokens": 0.16807,
+  "dollars_by_balance": 0.16816
+ },
+ {
+  "when": "2026-12-29 15:24:25",
+  "run": "trouble v3",
+  "model": "kimi-k3.1-pro",
+  "answers": 24,
+  "tokens": {
+   "in": 28780,
+   "reuse": 17195,
+   "out": 8501
+  },
+  "dollars_by_tokens": 0.14601,
+  "dollars_by_balance": 0.14615
+ },
+ {
+  "when": "2026-12-29 15:26:40",
+  "run": "trouble v4",
+  "model": "kimi-k3.1-pro",
+  "answers": 24,
+  "tokens": {
+   "in": 30050,
+   "reuse": 15013,
+   "out": 6764
+  },
+  "dollars_by_tokens": 0.13074,
+  "dollars_by_balance": 0.13084
+ },
+ {
+  "when": "2026-12-29 15:27:57",
+  "run": "trouble v4",
+  "model": "kimi-k3.1-pro",
+  "answers": 56,
+  "tokens": {
+   "in": 3837,
+   "reuse": 101310,
+   "out": 16185
+  },
+  "dollars_by_tokens": 0.18979,
+  "dollars_by_balance": 0.19007
+ },
+ {
+  "when": "2026-12-29 15:29:22",
+  "run": "practice v4",
+  "model": "kimi-k3.1-pro",
+  "answers": 53,
+  "tokens": {
+   "in": 84620,
+   "reuse": 15013,
+   "out": 15057
+  },
+  "dollars_by_tokens": 0.32281,
+  "dollars_by_balance": 0.32303
+ },
+ {
+  "when": "2026-12-29 15:46:39",
+  "run": "test v4",
+  "model": "kimi-k3.1-pro",
+  "answers": 23,
+  "tokens": {
+   "in": 43453,
+   "reuse": 0,
+   "out": 6937
+  },
+  "dollars_by_tokens": 0.15628,
+  "dollars_by_balance": 0.15635
+ },
+ {
+  "when": "2026-12-29 15:49:01",
+  "run": "repeat v4",
+  "model": "kimi-k3.1-pro",
+  "answers": 120,
+  "tokens": {
+   "in": 7761,
+   "reuse": 221589,
+   "out": 34679
+  },
+  "dollars_by_tokens": 0.40663,
+  "dollars_by_balance": 0.40708
+ }
+]

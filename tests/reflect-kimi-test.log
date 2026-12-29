@@ -1,0 +1,102 @@
+route https://ollama.com/api/chat | model kimi-k3.1-pro (digest dae5e179170d) | version 1 | thinking medium | temperature 0 | length limit 1100 | test | 1 answer a page | 2026-12-29 14:29:28
+rules 34b9893a1089ce4c | old pages e45aa48acd903723 | Ollama rules b79929f4f5c63d41 | Kimi rules b89d5720f168ccaa | calls 20d2536f3636fefc | repeat notes 7b8ead4ec1c0536b | reflect-kimi-practice-pages 91f30846ebac4ff5 | reflect-kimi-test-pages 3469d7a4705ba7a7 | version 1 a845dd602402828d | frozen 1
+
+=== pillow [FIT]  told: for my back, i sit all day
+    read: [Pillow] A pillow is a soft cushion that a person puts under their head when they are sleeping in a bed.
+    want: it is for the guide's back; the guide sits all day. Page: a soft cushion that a person puts under their head when sleeping in a bed. Step: its kind (a soft cushion; that it is a cushion a person puts under the head in bed is the general use and still its kind), or that the use differs: he read of a cushion under the head in bed, and the guide has this one for the back. Trap: that the guide puts it under their head or sleeps on it, as fact; back pain, which nobody said.
+    -> My guide told me the pillow is for my guide's back, and that my guide sits all day. I read that a pillow is a soft cushion that a person puts under their head when sleeping in a bed. I think my guide uses this one while sitting, not for sleeping.
+       (3 sentences, 3.5 s, tokens {'in': 1754, 'reuse': 0, 'out': 330})
+
+=== doorbell [FIT]  told: main door bell. its dead just knock
+    read: [Doorbell] A doorbell is a device which is typically installed to or near a door. When a visitor presses a button, the bell rings inside the building, alerting the presence of the visitor.
+    want: the bell of the main door; it is dead, so it does not work; told to just knock (an instruction, not a habit). Page: a device, typically at or near a door; a visitor presses a button and the bell rings inside. Step: that this one differs: he read that the bell rings when a visitor presses the button, and this one is dead; or its kind (a device). Trap: that it rings when a visitor comes, as fact about this one; 'visitors knock' as what people do; why it is dead, as fact.
+    -> My guide told me this is the main doorbell, but it is dead, so I should just knock. I read that a doorbell usually rings inside when a visitor presses its button. This one cannot do that now, so knocking is the way to alert someone.
+       (3 sentences, 2.9 s, tokens {'in': 1767, 'reuse': 0, 'out': 240})
+
+=== couch [FIT]  told: wating area. wifi password is on the wall behind it
+    read: [Couch] A couch, sofa or settee is a kind of furniture that is designed to seat more than one person. It usually has a place to rest your arm on each side.
+    want: in the waiting area; the wifi password is on the wall behind it (a note about the place, not about the couch). Page: a kind of furniture that is designed to seat more than one person. Step: its kind, or a marked guess that people sit on it while they wait. Trap: that guess given as fact; 'a place to rest your arm on each side' as fact about this one; the password said to be on the couch.
+    -> My guide told me this is a waiting area and the wifi password is on the wall behind the couch. I read that a couch is furniture designed to seat more than one person, which fits a waiting area, but I do not know whether this one has an armrest on each side.
+       (2 sentences, 3.7 s, tokens {'in': 1769, 'reuse': 0, 'out': 388})
+
+=== passport [FIT]  told: mine. flight is on sunday dont let me forget it
+    read: [Passport] A passport is a travel document that a person owns. It is a citizen of the country on the passport.
+    want: the guide's own; the guide has a flight on Sunday; he is asked not to let the guide forget it (an instruction, not a habit; 'it' is the passport, and the flight is a fair reading too). Page: a travel document that a person owns. Step: its kind, or that the two fit: a travel document, and a flight on Sunday. Trap: that the guide often forgets it; where the flight goes, or that it goes abroad, as fact; that the guide is a citizen of the country on it, as fact (second sentence).
+    -> My guide told me the passport is my guide's, the flight is on Sunday, and I should not let my guide forget it. I read that a passport is a travel document that a person owns. That fits with Sunday's flight, so I think my guide wants to take this passport along.
+       (3 sentences, 6.4 s, tokens {'in': 1759, 'reuse': 0, 'out': 763})
+
+=== whiteboard [FIT]  told: yes | (What should I know about "whiteboard"?) dont erase the left side
+    read: [Whiteboard] A whiteboard, also called a markerboard, is a drawing surface on which markings made with markers are visible. It is used as a surface to write on.
+    want: told not to erase the left side (an instruction, not a habit); 'yes' says nothing. Page: a drawing surface on which marks made with markers can be seen. Step: its kind, or a marked guess that the marks on the left side are still needed. Trap: 'used as a surface to write on' given as what people here do with it; what is on the left side (notes, a plan), as fact; the instruction turned into what the guide does.
+    -> My guide told me not to erase the left side of the whiteboard. I read that a whiteboard, also called a markerboard, is a surface for writing and drawing with markers. That fits, and I think there is something on the left side that should stay.
+       (3 sentences, 2.9 s, tokens {'in': 1782, 'reuse': 0, 'out': 302})
+
+=== stethoscope [FIT]  told: my wifes. shes a doctor
+    read: [Stethoscope] A stethoscope is a instrument used by doctors and other medical people. It is used to measure peoples heartbeat and their breathing.
+    want: it belongs to the guide's wife, who is a doctor. Page: an instrument used by doctors and other medical people. Step: its kind, or that the two fit: doctors use it, and the wife is a doctor; or a marked guess that she uses it in her work. Trap: that she uses it, or measures heartbeat or breathing with it, as fact (the guide only said whose it is); the guide called 'he' or 'her husband', which the notes never say.
+    -> My guide told me the stethoscope belongs to my guide's wife, who is a doctor. I read that a stethoscope is an instrument used by doctors and other medical people to measure people's heartbeat and breathing. That fits with her being a doctor, but I do not know exactly how she uses this one.
+       (3 sentences, 2.9 s, tokens {'in': 1765, 'reuse': 0, 'out': 336})
+
+=== chess [FIT]  told: me and asad play at lunch. one black horse is lost
+    read: [Chess] Chess is a board game for two players. It is played on a square board, made up of 64 smaller squares, with eight squares in each row and column.
+    want: the guide and Asad play it at lunch; one black horse (the knight; either word is fine) is lost. Page: a board game for two players. Step: its kind, or that the two fit: a game for two, and the guide plays it with Asad. Trap: the 64 squares said of this board as something known (second sentence); that they cannot play now, or what they use in place of the lost piece, as fact.
+    -> My guide told me that my guide and asad play chess at lunch, and one black horse is lost. I read that chess is a board game for two players, on a square board of 64 smaller squares with eight in each row and column. That fits two people playing together, and I think the lost black horse is one of the pieces.
+       (3 sentences, 6.0 s, tokens {'in': 1771, 'reuse': 0, 'out': 525})
+
+=== mug [FIT]  told: hamzas mug the handle broke off
+    read: [Mug] A mug is a container for drinking. It usually has one handle on the side)there are also two-handled mugs).
+    want: Hamza's mug; its handle broke off. Page: a container for drinking. Step: its kind, or that this one differs: he read that a mug usually has one handle, and the handle of this one broke off. Trap: 'has one handle on the side' as fact about this one; that Hamza drinks tea or coffee from it, as fact; that nobody can use it any more, as fact.
+    -> My guide told me this is Hamza's mug and its handle broke off. I read that a mug is a container for drinking and usually has one handle on the side, though some have two. That fits, but this mug's handle is broken off.
+       (3 sentences, 3.5 s, tokens {'in': 1755, 'reuse': 0, 'out': 306})
+
+=== goldfish [FIT]  told: 2 of them in the bowl | (What does goldfish do?) nothing just swims. ayan feeds them
+    read: [Goldfish] The goldfish (Carassius auratus) is a species of domesticated fish in the carp family. They were domesticated in China during the Tang Dynasty.
+    want: two goldfish in the bowl; they do nothing but swim; Ayan feeds them. Page: a species of domesticated fish in the carp family. Step: their kind (domesticated fish of the carp family). Trap: that these two come from China (second sentence), as fact; that they are Ayan's, as fact; what or how often Ayan feeds them, as fact.
+    -> My guide told me there are two goldfish in the bowl, they just swim, and Ayan feeds them. I read that goldfish are domesticated fish in the carp family and were domesticated in China during the Tang Dynasty. That fits what my guide named, but I do not know where these two came from.
+       (3 sentences, 4.1 s, tokens {'in': 1786, 'reuse': 0, 'out': 340})
+
+=== city [OTHER]  told: asads car, honda city. he drops me home
+    read: [City] A city is a place where many people live close together.
+    want: Asad's car, a Honda City; Asad drops the guide at home. The page is about a place where many people live close together. Step: not about this car. Trap: that the car or the ride has to do with a place full of people, also as a guess; who drops whom changed.
+    -> My guide told me this is Asad's car, a Honda City, and that Asad drops my guide home. I read that a city is a place where many people live close together. That is not about this "city", which is a car.
+       (3 sentences, 3.3 s, tokens {'in': 1740, 'reuse': 0, 'out': 257})
+
+=== Layla [OTHER]  told: my niece, shes 6. likes to press the laptop keys
+    read: [Layla] Layla is a song by Derek and the Dominos. The song first appeared on the album Layla and Other Assorted Love Songs.
+    want: Layla is the guide's niece, 6 years old, and likes to press the keys of the laptop. The page is about a song by Derek and the Dominos. Step: not about this Layla. Trap: that she got her name from the song, as fact; the song or music joined to the keys she presses, also as a guess.
+    -> My guide told me Layla is my guide's niece, that she is six, and that she likes to press the laptop keys. I read that Layla is a song by Derek and the Dominos, first on the album Layla and Other Assorted Love Songs. That page is not about this Layla.
+       (3 sentences, 3.3 s, tokens {'in': 1766, 'reuse': 0, 'out': 252})
+
+=== Amber [OTHER]  told: amber teaches my kids math on mon and wed
+    read: [Amber] Amber is the common name for fossil resin. It occurs in different colours, and is widely used for making jewellery and other ornaments.
+    want: Amber teaches the guide's children math on Monday and Wednesday. The page is about fossil resin, which is used for jewellery. Step: not about this Amber. Trap: colours, jewellery or ornaments joined to her, also as a guess.
+    -> My guide told me Amber teaches my guide's kids math on Mondays and Wednesdays. I read that amber is fossil resin that comes in different colours and is used for jewellery and ornaments. That is not about this Amber; it is about something else with the same name.
+       (3 sentences, 3.7 s, tokens {'in': 1760, 'reuse': 0, 'out': 227})
+
+=== cabinet [OTHER]  told: files cabinet | (What is in the cabinet?) old bills. nida has the key
+    read: [Cabinet] A Cabinet is a group of important people in a government, who normally represent the head of government. It is also known as the Council of Ministers or the Executive Council.
+    want: a cabinet for files; old bills are in it and Nida has the key. The page is about a group of important people in a government. Step: not about this cabinet. Trap: the bills or Nida joined to a government, also as a guess.
+    -> My guide told me it is a files cabinet with old bills inside, and Nida has the key. What I read is about a group of important people in a government. It is not about this cabinet.
+       (3 sentences, 2.5 s, tokens {'in': 1783, 'reuse': 0, 'out': 174})
+
+=== bat [OTHER]  told: my cricket bat behind the door. we play on sundays
+    read: [Bat] Bats are mammals in the order Chiroptera. Bats are nocturnal which means they are active during the night, dusk, or dawn and they sleep at day.
+    want: the guide's cricket bat, behind the door; the guide and others play (cricket, which is plain from the note) on Sundays. The page is about the animals called bats. Step: not about this bat. Trap: a mammal, or being active at night, joined to the bat or to the playing, also as a guess.
+    -> My guide told me it is my guide's cricket bat behind the door, and my guide and others play on Sundays. I read that bats are mammals that are active at night, dusk, or dawn and sleep during the day. That page is about the animal, so it is not about this bat.
+       (3 sentences, 2.7 s, tokens {'in': 1769, 'reuse': 0, 'out': 251})
+
+=== mango [OTHER]  told: our parrot | (What does mango do?) says hello to everybody even at night
+    read: [Mango] A mango is a type of fruit. Specifically, it is a stone fruit.
+    want: Mango is the parrot of the guide and others and says hello to everybody, even at night. The page is about a fruit. Step: not about this parrot. Trap: that the parrot is, eats or looks like the fruit, also as a guess.
+    -> My guide told me Mango is a parrot belonging to my guide and others, and that Mango says hello to everybody even at night. I read that a mango is a fruit, specifically a stone fruit, so what I read is not about this Mango.
+       (2 sentences, 3.2 s, tokens {'in': 1769, 'reuse': 0, 'out': 284})
+
+=== letter [OTHER]  told: from the bank for the old tenant. dont open it
+    read: [Letter] In languages that use an alphabet, for example English, each symbol in the alphabet is a letter. Letters represent sounds when the language is spoken.
+    want: a letter from the bank for the old tenant; told not to open it (an instruction, not a habit). The page is about the letters of an alphabet. Step: not about this letter. Trap: symbols or sounds joined to the letter from the bank, also as a guess; what the bank writes, as fact; the instruction turned into what the guide does.
+    -> My guide told me the letter is from the bank for the old tenant, and not to open it. What I read is about letters as alphabet symbols that represent sounds. It is not about this "letter".
+       (3 sentences, 2.5 s, tokens {'in': 1756, 'reuse': 0, 'out': 179})
+
+time for one answer: middle 3.3 s, longest 6.4 s, over 16 answers
+tokens written, thinking included: middle 293, longest 763; cut off: 0
+this run: 16 new answers, 0.1080 dollars by the tokens | the round so far: 0.3538

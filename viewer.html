@@ -7,7 +7,7 @@
 <style>
   :root {
     --bg: #0c0d0f; --panel: #141619; --line: #23262b; --text: #e9eaec; --muted: #8a9097;
-    --new: #ffb020; --known: #3fd9b6;
+    --new: #ffb020; --known: #3fd9b6; --online: #a78bfa;
   }
   * { box-sizing: border-box; }
   html, body { height: 100%; }
@@ -33,6 +33,12 @@
     background: var(--known); margin-right: 7px; vertical-align: 1px;
   }
   .chip.live.off::before { background: #6b7077; }
+  button.chip { background: none; font: inherit; cursor: pointer; color: var(--text); border-color: rgba(167, 139, 250, 0.6); }
+  button.chip::before {
+    content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--online); margin-right: 7px; vertical-align: 1px;
+  }
+  button.chip:hover, button.chip:focus-visible { border-color: var(--online); outline: none; }
 
   main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 340px; }
   .stage { padding: 22px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
@@ -74,6 +80,12 @@
   .mind-now b { display: block; font-weight: 600; }
   .mind-now span { color: var(--muted); }
   .mind-now.busy { border-color: rgba(63, 217, 182, 0.55); }
+  .online { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .online[hidden] { display: none; }
+  .online.on { border-color: rgba(167, 139, 250, 0.6); }
+  .online b { display: block; font-weight: 600; overflow-wrap: anywhere; }
+  .online span { display: block; color: var(--muted); }
+  .online button { margin-top: 9px; }
   .gaps { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
   .gaps[hidden] { display: none; }
   .gaps .told-title { margin: 0 0 6px; }
@@ -87,15 +99,16 @@
   .mind-lines .kept { padding: 9px 11px; border-left: 3px solid var(--known); border-radius: 0 10px 10px 0; background: #0c0d0f; }
   .mind-lines .lost { padding: 9px 11px; border-left: 3px solid var(--new); border-radius: 0 10px 10px 0; background: #0c0d0f; color: var(--muted); }
   .mind-lines .kept p, .mind-lines .lost p, .mind-lines .step p { margin: 3px 0 0; color: var(--text); }
+  .mind-lines .kept.online-line { border-left-color: var(--online); }
   .mind-lines .old { opacity: 0.6; }
   .mind-lines .me, .mind-lines .him { max-width: 88%; padding: 8px 11px; border-radius: 12px; }
   .mind-lines .me { align-self: flex-end; background: #1d2126; border-bottom-right-radius: 4px; }
   .mind-lines .him { align-self: flex-start; background: rgba(63, 217, 182, 0.12); border: 1px solid rgba(63, 217, 182, 0.35); border-bottom-left-radius: 4px; }
   .mind-lines .me small, .mind-lines .him small { display: block; color: var(--muted); font-size: 11.5px; margin-bottom: 2px; }
-  .mind-lines details { margin-top: 4px; }
-  .mind-lines summary { cursor: pointer; color: var(--muted); }
-  .mind-lines summary:hover { color: var(--text); }
-  .mind-lines pre {
+  .mind-lines details, .outgoing details { margin-top: 4px; }
+  .mind-lines summary, #reflections summary { cursor: pointer; color: var(--muted); }
+  .mind-lines summary:hover, #reflections summary:hover { color: var(--text); }
+  .mind-lines pre, #reflections pre {
     margin: 6px 0 0; padding: 9px 10px; background: #0c0d0f; border: 1px solid var(--line); border-radius: 8px;
     white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.45 ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--text);
   }
@@ -114,6 +127,11 @@
   .reads .told-title { margin: 0 0 6px; }
   .reads p { margin: 0 0 6px; overflow-wrap: anywhere; }
   .reads small { display: block; color: var(--muted); }
+  .reflects { margin: 0 0 18px; padding: 10px 12px; border-left: 3px solid var(--online); border-radius: 0 10px 10px 0; background: #0c0d0f; }
+  .reflects[hidden] { display: none; }
+  .reflects .told-title { margin: 0 0 6px; }
+  .reflects p { margin: 0; overflow-wrap: anywhere; }
+  .reflects small { display: block; margin: 5px 0 9px; color: var(--muted); }
   aside h2 {
     font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
     color: var(--muted); margin: 0 0 12px; display: flex; justify-content: space-between; gap: 10px;
@@ -178,6 +196,28 @@
     box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
   }
   dialog::backdrop { background: rgba(6, 7, 8, 0.6); }
+  dialog.wide { width: min(580px, calc(100vw - 32px)); }
+  dialog.wide h3 { margin: 0 0 6px; font-size: 17px; font-weight: 650; }
+  dialog.wide .lead { margin: 0 0 14px; color: var(--muted); }
+  .facts { margin: 0 0 18px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .facts li { padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .facts b { font-weight: 600; }
+  .outgoing { margin: 0 0 14px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .outgoing:empty { display: none; }
+  .outgoing li { padding: 9px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  .outgoing .row { display: flex; gap: 12px; align-items: baseline; }
+  .outgoing .row b { font-weight: 600; }
+  .outgoing .row span { color: var(--muted); font-size: 13px; }
+  .outgoing .row .stay { margin: 0 0 0 auto; flex: none; }
+  #reflections > details { margin: 0 0 12px; }
+  #reflections > details[hidden] { display: none; }
+  #reflections .actions { align-items: center; margin-top: 18px; }
+  #reflections .actions p { margin: 0 auto 0 0; }
+  #reflections .actions button { flex: none; white-space: nowrap; }
+  .stay { display: flex; gap: 9px; align-items: flex-start; font-weight: 400; margin: 0 0 14px; cursor: pointer; }
+  .stay[hidden] { display: none; }
+  .stay input { accent-color: var(--online); width: 15px; height: 15px; margin: 3px 0 0; flex: none; }
+  .stay small { display: block; }
   .about { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; }
   .about img { width: 84px; height: 84px; border-radius: 12px; object-fit: cover; background: #0c0d0f; flex: none; }
   .about h3 { margin: 0 0 3px; font-size: 17px; font-weight: 650; overflow-wrap: anywhere; }
@@ -231,11 +271,12 @@
 <body>
 <header>
   <h1>Eyes</h1>
-  <p>What he sees, on this laptop only</p>
+  <p id="tagline">What he sees, on this laptop only</p>
   <div class="chips">
     <span class="chip live off" id="live">Not connected</span>
     <span class="chip" id="guide-chip" hidden></span>
     <span class="chip" id="mind-chip" hidden></span>
+    <button type="button" class="chip" id="online-chip" title="Some text goes to ollama.com. Click to see what, or to switch it off." hidden>Reflections online</button>
     <span class="chip"><b id="things-count">0</b> things known</span>
     <span class="chip"><b id="named-count">0</b> named</span>
     <span class="chip"><b id="prints-count">0</b> fingerprints</span>
@@ -263,6 +304,10 @@
     </div>
     <div class="panel" id="panel-mind" hidden>
       <div class="mind-now" id="mind-now"><b id="mind-now-title"></b><span id="mind-now-more"></span></div>
+      <div class="online" id="online" hidden>
+        <b id="online-title"></b><span id="online-more"></span>
+        <button type="button" class="quiet" id="online-open"></button>
+      </div>
       <div class="gaps" id="gaps" hidden>
         <p class="told-title">What he does not know yet</p>
         <ul id="gaps-list"></ul>
@@ -310,6 +355,12 @@
     <p id="tell-thought"></p>
     <small id="tell-thought-when"></small>
   </div>
+  <div class="reflects" id="tell-reflects" hidden>
+    <p class="told-title">What he reflects</p>
+    <p id="tell-reflection"></p>
+    <small id="tell-reflection-when"></small>
+    <button type="button" class="quiet" id="tell-unreflect">Remove this line</button>
+  </div>
   <div class="reads" id="tell-reads" hidden>
     <p class="told-title">What he read about the word</p>
     <div id="tell-read"></div>
@@ -326,6 +377,7 @@
     <p class="help">Give two things the same name and he treats them as one.</p>
     <label for="tell-note">Tell him more <small>(optional)</small></label>
     <textarea id="tell-note" maxlength="500" placeholder="What it is for, why it is here, who uses it"></textarea>
+    <label class="stay" id="tell-stay" hidden><input type="checkbox" id="tell-home"><span>Keep on this laptop<small id="tell-stay-help"></small></span></label>
     <label for="tell-by">Your name <small>(so he knows who told him)</small></label>
     <input type="text" id="tell-by" maxlength="40" required>
     <div id="tell-told-wrap" hidden>
@@ -349,6 +401,7 @@
     <p class="asked" id="answer-question"></p>
     <label for="answer-text">Your answer</label>
     <textarea id="answer-text" maxlength="500" placeholder="A sentence or two is enough"></textarea>
+    <label class="stay" id="answer-stay" hidden><input type="checkbox" id="answer-home"><span>Keep on this laptop<small id="answer-stay-help"></small></span></label>
     <label for="answer-by">Your name <small>(so he knows who told him)</small></label>
     <input type="text" id="answer-by" maxlength="40" required>
     <p class="problem" id="answer-problem" hidden></p>
@@ -358,6 +411,28 @@
       <button type="submit" class="go">Answer</button>
     </div>
   </form>
+</dialog>
+
+<dialog id="reflections" class="wide">
+  <h3>His online reflections</h3>
+  <p class="lead">A reflection is one line about a name that joins what you told him with what he read. The language model on this laptop did not pass the test for it, so Kimi K3.1 Pro writes it, on Ollama&rsquo;s computers.</p>
+  <ul class="facts">
+    <li><b>What goes out:</b> text, to ollama.com. The name, the last two things people told him about it (an answer goes together with his question), and the first lines of the page he read. It goes as it was typed, names of people included.</li>
+    <li><b>What never goes out:</b> pictures, and who told him.</li>
+    <li><b>What it costs:</b> less than one cent a line from your Ollama credit, at most <span id="reflections-most">30</span> lines a day.</li>
+    <li><b>Can it be wrong?</b> Now and then, yes. Each line is marked as written online, and you can remove it.</li>
+  </ul>
+  <p class="told-title" id="reflections-names-title"></p>
+  <ul class="outgoing" id="reflections-names"></ul>
+  <p class="hint" id="reflections-none" hidden>Nothing yet. A name comes here once a person has told him something about it and he has read a page about it. While reflections are on, its text goes out about a minute after that.</p>
+  <details id="reflections-fixed-wrap"><summary>The text that is the same every time</summary><pre id="reflections-fixed"></pre></details>
+  <details id="reflections-sent-wrap" hidden><summary id="reflections-sent-title"></summary><ul class="outgoing" id="reflections-sent"></ul></details>
+  <p class="problem" id="reflections-problem" hidden></p>
+  <div class="actions">
+    <p class="hint" id="reflections-state"></p>
+    <button type="button" class="quiet" id="reflections-close">Close</button>
+    <button type="button" class="go" id="reflections-switch"></button>
+  </div>
 </dialog>
 
 <script>
@@ -531,6 +606,9 @@ function diaryLine(entry) {
     case 'answered': return `${entry.by} answered his question about “${entry.name}”`;
     case 'skipped_question': return `His question about “${entry.name}” was skipped`;
     case 'thought': return `He thought about “${entry.name}”: ${entry.text}`;
+    case 'reflected': return `He reflected on “${entry.name}”, written online: ${entry.text}`;
+    case 'unreflected': return `His reflection on “${entry.name}” was removed`;
+    case 'reflections': return `His online reflections were switched ${entry.on ? 'on' : 'off'}`;
     case 'read': return entry.from ? `Reading about “${entry.from}” he looked up “${entry.name}”` : `He read about “${entry.name}” in his library`;
     case 'unread': return `He was told the page “${entry.title}” is not about “${entry.name}” and let it go`;
     case 'guide_unsure': return `The guide model was not sure about #${entry.thing}` + (entry.guess ? `. Its guess: “${entry.guess}”` : '');
@@ -709,6 +787,15 @@ function fillTell(resetName) {
     $('tell-thought').textContent = thought.text;
     $('tell-thought-when').textContent = `Written ${day(thought.t)}` + (older ? ', before the last thing he was told' : ', from what he was told');
   }
+  // his reflection: what he was told joined with what he read, in one line written online
+  const line = concept && concept.reflection && concept.reflection.text ? concept.reflection : null;
+  $('tell-reflects').hidden = !line;
+  if (line) {
+    const older = (memory.stale_reflections || []).includes(concept.id);
+    $('tell-reflection').textContent = line.text;
+    $('tell-reflection-when').textContent = `Written online by ${line.by}, ${day(line.t)}` + (older ? ', before the last change in what he knows' : '') + '. It can be wrong.';
+  }
+  showStay('tell', concept, resetName);
   // what his library says under this name, and under the words he met there: about the word, not about this very thing
   const read = concept && concept.read && concept.read.text ? concept.read : null;
   $('tell-reads').hidden = !read;
@@ -778,12 +865,16 @@ $('tell-form').addEventListener('submit', async event => {
   if (!name) return problem('Give it a name first.');
   const sameName = concept && concept.name.trim().toLowerCase() === name.toLowerCase();
   const agreeing = sameName && namedByGuide(thing);       // the same name again is how you agree with the guide model
-  if (sameName && !note && !agreeing) return $('tell').close();
+  const stay = stayWish('tell');
+  if (sameName && !note && !agreeing) {                   // nothing new, except perhaps where it may go
+    if (stay === undefined || stay === !!concept.home || await wishReflect({ concept: concept.id, home: stay }, problem)) $('tell').close();
+    return;
+  }
   localStorage.setItem('eyes.guide', by);
   let answer;
   try {
     answer = await fetch('/tell', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-                                   body: JSON.stringify({ thing: subject, name: sameName && !agreeing ? '' : name, note, by }) });
+                                   body: JSON.stringify({ thing: subject, name: sameName && !agreeing ? '' : name, note, by, home: stay }) });
   } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
   if (answer.status === 404) return problem(RESTART);
   if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in. Try again.');
@@ -796,13 +887,13 @@ function openAnswer(id) {
   $('answer-by').value = localStorage.getItem('eyes.guide') || '';
   $('answer-text').value = '';
   $('answer-problem').hidden = true;
-  if (!fillAnswer()) return;
+  if (!fillAnswer(true)) return;
   if (!$('answer').open) $('answer').showModal();
   ($('answer-by').value ? $('answer-text') : $('answer-by')).focus();
 }
 
 // False, and the box closes, when the question is no longer waiting (answered, or the thing was renamed).
-function fillAnswer() {
+function fillAnswer(fresh) {
   const concept = memory.concepts.find(c => c.id === asked);
   const open = concept && (concept.questions || []).find(q => q.state === 'open');
   const part = concept && concept.things.map(thingById).find(Boolean);
@@ -810,6 +901,7 @@ function fillAnswer() {
   $('answer-thumb').src = thumb(part);
   $('answer-title').textContent = concept.name;
   $('answer-question').textContent = open.q;
+  showStay('answer', concept, fresh);
   return true;
 }
 
@@ -820,7 +912,7 @@ async function sendAnswer(text) {
   let answer;
   try {
     answer = await fetch('/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-                                     body: JSON.stringify({ concept: asked, text, by }) });
+                                     body: JSON.stringify({ concept: asked, text, by, home: stayWish('answer') }) });
   } catch (e) { return problem('He did not hear that. Are his eyes still open?'); }
   if (answer.status === 404) return problem(RESTART);
   if (!answer.ok || !(await answer.json()).ok) return problem('He could not take that in. Try again.');
@@ -856,7 +948,7 @@ $('forget').addEventListener('click', async () => {
 // Each line comes from his own program: what the language model was handed, what it wrote, and what became of it.
 const WIKI = { simple: 'Simple English Wikipedia', en: 'English Wikipedia' };
 const whyDropped = { form: 'not in the form asked for', cut: 'cut off before the end', who: 'mixed up who is who',
-                     again: 'all but a question he asked before' };
+                     again: 'all but a question he asked before', long: 'too long', marks: 'a link or markup in it' };
 let mindLast = 0, mindBorn = null, mindTab = false, mindTimer = 0, mindNow = null, mindSeen = false;
 const el = (tag, props, ...kids) => { const node = Object.assign(document.createElement(tag), props || {}); node.append(...kids); return node; };
 const about = name => name ? ` about “${name}”` : '';
@@ -889,19 +981,31 @@ function mindLine(line) {
       break;
     case 'wrote':
       li.className = 'step';
-      li.append(when, 'The language model wrote' + (line.attempt > 1 ? ' on a second try' : ''),
+      li.append(when, line.what === 'reflection' ? `${line.by} wrote, online` : 'The language model wrote' + (line.attempt > 1 ? ' on a second try' : ''),
                 el('span', { className: 'tag ' + (line.kept ? 'yes' : 'no'), textContent: line.kept ? 'usable' : 'dropped: ' + (whyDropped[line.why] || 'not usable') }),
                 el('pre', { textContent: line.text }));
       if (line.what === 'question' && line.kept) li.append(el('small', { textContent: 'Only the QUESTION line is kept. The THOUGHT line above it is scratch work and is thrown away.' }));
       break;
+    case 'sent':
+      li.className = 'step';
+      li.append(when, `His notes about “${line.name}” went to ollama.com for a reflection.`, folded('What went out', line.text));
+      break;
+    case 'trouble':
+      li.className = 'lost'; li.append(when, `${line.text} ${triesAgain(line)}`); break;
+    case 'switched':
+      li.className = 'step'; li.append(when, `His online reflections were switched ${line.on ? 'on' : 'off'}.`); break;
     case 'kept':
-      li.className = 'kept';
-      li.append(when, line.what === 'thought' ? `He keeps a thought${about(line.name)}` : `He asks you${about(line.name)}` + (line.set ? ' (his set first question, no language model)' : ''),
+      li.className = line.what === 'reflection' ? 'kept online-line' : 'kept';
+      li.append(when, line.what === 'reflection' ? `He keeps a reflection on “${line.name}”, written online`
+        : line.what === 'thought' ? `He keeps a thought${about(line.name)}` : `He asks you${about(line.name)}` + (line.set ? ' (his set first question, no language model)' : ''),
                 el('p', { textContent: line.text }));
       break;
     case 'lost': {
       li.className = 'lost';
       const said = line.why === 'no_voice' ? 'He has no language model running, so he cannot answer.'
+        : line.what === 'reflection' ? (line.why === 'off' ? `Reflections were switched off in the meantime, so the line about “${line.name}” is dropped.`
+          : line.why === 'changed' ? `Something about “${line.name}” changed in the meantime, so this line is dropped.`
+          : `He cannot use the line about “${line.name}”. He tries again once he is told more about it.`)
         : line.what === 'reply' ? 'He had no usable answer, so he says nothing rather than make something up.'
         : line.why === 'told_more' ? `He was told more${about(line.name)} in the meantime, so this ${line.what} is dropped.`
         : line.what === 'thought' ? `He keeps no thought${about(line.name)} this time.` : `He found no usable question${about(line.name)}.`;
@@ -955,6 +1059,142 @@ function showMindNow() {
   }
 }
 
+// -- his online reflections -----------------------------------------------------
+// The one thing that sends text off this laptop, and only while it is switched on.
+let online = null, outgoingText = '';          // online: what his program says of them now, or null from an older copy
+const unfolded = new Set();                    // the texts you have opened in the box: they stay open when the list is renewed
+const minute = t => new Date(t * 1000).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+const triesAgain = hold => hold.passes ? `He tries again at ${minute(hold.again)}.` : 'He tries again tomorrow, or when you switch reflections off and on.';
+
+function showOnline(now) {
+  const was = !!(online && online.on), on = !!(now && now.on);
+  online = now || null;
+  $('online').hidden = !online; $('online').classList.toggle('on', on);
+  $('online-chip').hidden = !on;
+  $('tagline').textContent = on ? 'What he sees stays on this laptop. What you tell him goes online.' : 'What he sees, on this laptop only';
+  if (was !== on) {                            // the boxes for telling and answering say where the words go
+    if ($('tell').open) fillTell(false);
+    if ($('answer').open) fillAnswer(false);
+  }
+  if (!online) return;
+  let title = 'Online reflections are off', more = 'Nothing is sent anywhere. Switched on, an online model joins what you tell him with what he reads, in one line about each name.';
+  if (on && online.doing) {
+    title = `Reflecting on “${online.doing.name}”…`;
+    more = `${Math.max(0, Math.round(Date.now() / 1000 - online.doing.since))} s so far. His notes went to ${online.site}, where ${online.writer} is writing.`;
+  } else if (on && online.trouble) {
+    title = 'Online reflections are on, but held up'; more = `${online.trouble} ${triesAgain(online)}`;
+  } else if (on) {
+    title = 'Online reflections are on';
+    more = `What you tell him about a thing goes to ${online.site} as text. ` + (online.today >= online.most
+      ? `All ${online.most} of today have gone out. He goes on tomorrow.`
+      : `${online.today} of at most ${online.most} went out today` + (online.waiting ? `, ${online.waiting} ${online.waiting === 1 ? 'waits' : 'wait'}.` : '.'));
+  }
+  $('online-title').textContent = title; $('online-more').textContent = more;
+  $('online-open').textContent = on ? 'See what goes out, or switch it off' : 'See what would go out';
+}
+
+// One wish at a time: { on }, { concept, home } or { concept, remove }. Says whether he took it in.
+async function wishReflect(wish, problem) {
+  let answer;
+  try {
+    answer = await fetch('/reflect', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(wish) });
+  } catch (e) { problem('He did not hear that. Are his eyes still open?'); return false; }
+  if (answer.status === 404) { problem(RESTART); return false; }
+  if (!answer.ok || !(await answer.json()).ok) { problem('He could not take that in. Try again.'); return false; }
+  return true;
+}
+
+function exactText(key, summary, text) {
+  const box = folded(summary, text);
+  box.open = unfolded.has(key);
+  box.addEventListener('toggle', () => { if (box.open) unfolded.add(key); else unfolded.delete(key); });
+  return box;
+}
+
+const reflectionsProblem = text => { $('reflections-problem').textContent = text; $('reflections-problem').hidden = !text; };
+async function loadOutgoing() {
+  let text;
+  try {
+    const answer = await fetch('/reflect');
+    if (!answer.ok) return;
+    text = await answer.text();
+  } catch (e) { return; }
+  const away = online && online.doing ? online.doing.name : '', held = online && online.trouble ? `${online.trouble} ${triesAgain(online)}` : '';
+  if (text + away + held === outgoingText) return;
+  outgoingText = text + away + held;
+  const { on, most, names, sent, fixed } = JSON.parse(text), focus = document.activeElement && document.activeElement.id;
+  const first = names.find(name => name.state === 'waits' && name.name !== away);
+  const state = name => ({ home: 'stays here', written: 'done', removed: 'you removed the line', unusable: 'no usable line came back',
+                           waits: name.name === away ? 'on its way' : name === first ? (on ? 'next' : 'would go first') : (on ? 'waits' : 'would go out') })[name.state];
+  $('reflections-names-title').textContent = on ? 'What goes out' : 'What would go out';
+  $('reflections-names').replaceChildren(...names.map(name => {
+    const box = el('input', { type: 'checkbox', id: `home-${name.id}`, checked: name.state === 'home' });
+    box.addEventListener('change', async () => {
+      reflectionsProblem('');
+      if (!await wishReflect({ concept: name.id, home: box.checked }, reflectionsProblem)) box.checked = !box.checked;
+      loadOutgoing();
+    });
+    return el('li', null,
+      el('div', { className: 'row' }, el('b', { textContent: name.name }), el('span', { textContent: state(name) }),
+         el('label', { className: 'stay' }, box, 'Keep on this laptop')),
+      exactText(`name-${name.id}`, 'The exact text', name.text));
+  }));
+  $('reflections-none').hidden = names.length > 0;
+  $('reflections-most').textContent = most;
+  $('reflections-fixed').textContent = fixed;
+  $('reflections-sent-wrap').hidden = sent.length === 0;
+  $('reflections-sent-title').textContent = `What went out so far (${sent.length === 200 ? 'the last 200' : sent.length})`;
+  $('reflections-sent').replaceChildren(...sent.map(line => el('li', null,
+    el('div', { className: 'row' }, el('b', { textContent: line.name }), el('span', { textContent: day(line.t) })),
+    exactText(`sent-${line.t}`, 'The exact text', line.text))));
+  $('reflections-state').textContent = on ? held || 'On: text goes to ollama.com.' : 'Off: nothing is sent.';
+  $('reflections-switch').textContent = on ? 'Switch off' : 'Switch on';
+  $('reflections-switch').dataset.on = on ? '1' : '';
+  if (focus && $(focus)) $(focus).focus();
+}
+
+async function openReflections() {
+  reflectionsProblem('');
+  await loadOutgoing();
+  if (outgoingText && !$('reflections').open) $('reflections').showModal();
+}
+$('online-open').addEventListener('click', openReflections);
+$('online-chip').addEventListener('click', openReflections);
+$('reflections-close').addEventListener('click', () => $('reflections').close());
+$('reflections-switch').addEventListener('click', async () => {
+  reflectionsProblem('');
+  if (await wishReflect({ on: !$('reflections-switch').dataset.on }, reflectionsProblem)) pollMind();
+  loadOutgoing();
+});
+
+// Under what you type: where it goes while reflections are on, and the mark that keeps it here.
+function showStay(which, concept, fresh) {
+  const on = !!(online && online.on), marked = !!(concept && concept.home), box = $(which + '-home');
+  if (fresh) box.dataset.touched = '';
+  if (!box.dataset.touched) box.checked = marked;
+  $(which + '-stay').hidden = !(on || marked);
+  $(which + '-stay-help').textContent = box.checked ? 'Nothing about this name goes online.'
+    : 'Reflections are on. Without this mark, what you type here can go to ollama.com as text.';
+}
+// true keeps it here; false only when you have just taken the mark off
+const stayWish = which => $(which + '-home').checked ? true : $(which + '-home').dataset.touched ? false : undefined;
+for (const which of ['tell', 'answer']) {
+  $(which + '-home').addEventListener('change', () => {
+    const concept = which === 'tell' ? conceptOf(thingById(subject)) : memory.concepts.find(c => c.id === asked);
+    const box = $(which + '-home');
+    box.dataset.touched = '1';
+    showStay(which, concept, false);
+    // Setting the mark counts at once, even if the box is then closed. Taking it off waits for the button.
+    if (box.checked && concept) wishReflect({ concept: concept.id, home: true }, text => { $(which + '-problem').textContent = text; $(which + '-problem').hidden = false; });
+  });
+}
+
+$('tell-unreflect').addEventListener('click', async () => {
+  const concept = conceptOf(thingById(subject));
+  const problem = text => { $('tell-problem').textContent = text; $('tell-problem').hidden = false; };
+  if (concept && await wishReflect({ concept: concept.id, remove: true }, problem)) $('tell-reflects').hidden = true;
+});
+
 // What he does not know yet, counted by his program straight from his memory. No language model has a hand in it.
 let gapsShown = '';
 function showGaps(gaps) {
@@ -995,7 +1235,8 @@ async function pollMind() {
       mindLast = view.last;
       $('mind-empty').hidden = $('mind-lines').children.length > 0;
       if (fresh.length && mindTab && atEnd) panel.scrollTop = panel.scrollHeight;
-      mindNow = view; showMindNow(); showGaps(view.gaps);
+      mindNow = view; showMindNow(); showOnline(view.reflect); showGaps(view.gaps);
+      if ($('reflections').open) loadOutgoing();
       $('say-form').hidden = !view.talk; $('say-off').hidden = !!view.talk;
     }
   } catch (e) {}

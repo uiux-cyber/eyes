@@ -1,0 +1,242 @@
+{
+ "backpack": [
+  {
+   "text": "REFLECTION: My guide told me the backpack is Hira's bag and holds a laptop and a lunch box. I read that a backpack is a bag put on somebody's back, usually with two straps over the shoulders. That fits, and I think Hira carries the laptop and lunch box on Hira's back.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.7,
+   "tokens": {
+    "in": 217,
+    "reuse": 1280,
+    "out": 70
+   },
+   "dollars": 0.0009445999999999999,
+   "asked_again": []
+  }
+ ],
+ "watch": [
+  {
+   "text": "REFLECTION: My guide told me it is my guide's watch and its battery died last week. I read that a watch is a small clock worn by a person to see the time. I think this watch cannot show the time now, since its battery is dead.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.3,
+   "tokens": {
+    "in": 174,
+    "reuse": 1280,
+    "out": 59
+   },
+   "dollars": 0.000836,
+   "asked_again": []
+  }
+ ],
+ "calculator": [
+  {
+   "text": "REFLECTION: My guide told me the accounts department left the calculator here. I read that a calculator is a machine for doing math operations like adding and dividing. That fits: I think the accounts department uses it for their math work.",
+   "stop": "stop",
+   "reasoning_characters": 7,
+   "seconds": 1.1,
+   "tokens": {
+    "in": 179,
+    "reuse": 1280,
+    "out": 51
+   },
+   "dollars": 0.0008077999999999999,
+   "asked_again": []
+  }
+ ],
+ "broom": [
+  {
+   "text": "REFLECTION: My guide told me the broom is the cleaner's stuff, kept with a bucket in the corner. I read that a broom is a cleaning tool with stiff fibres on a handle. That fits: I think the cleaner uses it to sweep.",
+   "stop": "stop",
+   "reasoning_characters": 22,
+   "seconds": 1.1,
+   "tokens": {
+    "in": 192,
+    "reuse": 1280,
+    "out": 60
+   },
+   "dollars": 0.0008655999999999999,
+   "asked_again": []
+  }
+ ],
+ "teapot": [
+  {
+   "text": "REFLECTION: My guide told me that my guide and others make green tea in it at 4. I read that a teapot is a container used to mix tea leaves with boiling water to make tea. That fits: I think this teapot is used to make the green tea.",
+   "stop": "stop",
+   "reasoning_characters": 22,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 198,
+    "reuse": 1280,
+    "out": 64
+   },
+   "dollars": 0.0008916,
+   "asked_again": []
+  }
+ ],
+ "mirror": [
+  {
+   "text": "REFLECTION: My guide told me it is just a mirror. I read that a mirror reflects light and a person can look into it to see themselves. That fits, and I think this mirror works that way too.",
+   "stop": "stop",
+   "reasoning_characters": 12,
+   "seconds": 1.1,
+   "tokens": {
+    "in": 209,
+    "reuse": 1280,
+    "out": 49
+   },
+   "dollars": 0.000841,
+   "asked_again": []
+  }
+ ],
+ "ladder": [
+  {
+   "text": "REFLECTION: My guide told me not to climb the ladder because it is broken. I read that a ladder is a tool made for people to climb up or down. So this ladder is meant for climbing, but I will not climb it because my guide said it is broken.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 187,
+    "reuse": 1280,
+    "out": 61
+   },
+   "dollars": 0.000863,
+   "asked_again": []
+  }
+ ],
+ "paper clip": [
+  {
+   "text": "REFLECTION: My guide told me there is a box of paper clips on Rehan's desk. I read that a paper clip is a piece of plastic or metal used to hold pieces of paper together. That fits, and I do not know if these clips are plastic or metal.",
+   "stop": "stop",
+   "reasoning_characters": 12,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 184,
+    "reuse": 1280,
+    "out": 62
+   },
+   "dollars": 0.0008632000000000001,
+   "asked_again": []
+  }
+ ],
+ "fire extinguisher": [
+  {
+   "text": "REFLECTION: My guide told me it is the red one near the door, and that nobody has used it so far. I read that a fire extinguisher is a device used to control or stop a fire. So I think it sits near the door in case a fire ever starts.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.6,
+   "tokens": {
+    "in": 217,
+    "reuse": 1280,
+    "out": 63
+   },
+   "dollars": 0.0009138,
+   "asked_again": []
+  }
+ ],
+ "cookie": [
+  {
+   "text": "REFLECTION: My guide told me Cookie is Hira's cat, and Hira brings her on Fridays. What I read is about a sweet dessert made from flour. So what I read is not about this Cookie, only about a food with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.1,
+   "tokens": {
+    "in": 173,
+    "reuse": 1280,
+    "out": 58
+   },
+   "dollars": 0.0008302,
+   "asked_again": []
+  }
+ ],
+ "beetle": [
+  {
+   "text": "REFLECTION: My guide told me it is my guide's old car, a Volkswagen Beetle from 1972. What I read is about beetles, a large group of insects. So what I read is not about this Beetle, only about insects with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 39,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 234,
+    "reuse": 1280,
+    "out": 68
+   },
+   "dollars": 0.0009596,
+   "asked_again": []
+  }
+ ],
+ "fatima": [
+  {
+   "text": "REFLECTION: My guide told me Fatima is my guide and others' new intern. What I read is about a city in Portugal that is famous for religious visions. So what I read is not about this Fatima, only about a place with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.1,
+   "tokens": {
+    "in": 188,
+    "reuse": 1280,
+    "out": 59
+   },
+   "dollars": 0.0008556,
+   "asked_again": []
+  }
+ ],
+ "microwave": [
+  {
+   "text": "REFLECTION: My guide told me it is the office microwave, and my guide and others heat lunch in it. What I read is about a kind of radio wave, not a machine. So what I read is not about this microwave, only about a wave with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 41,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 198,
+    "reuse": 1280,
+    "out": 70
+   },
+   "dollars": 0.000918,
+   "asked_again": []
+  }
+ ],
+ "jasmine": [
+  {
+   "text": "REFLECTION: My guide told me Jasmine sits at the front desk. What I read is about a kind of plant, a shrub or vine. So what I read is not about this Jasmine, only about a plant with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 72,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 181,
+    "reuse": 1280,
+    "out": 69
+   },
+   "dollars": 0.0008898,
+   "asked_again": []
+  }
+ ],
+ "windows": [
+  {
+   "text": "REFLECTION: My guide told me these are big windows on the street side, and there is too much sun after 3. What I read is about a computer operating system called Microsoft Windows. So what I read is not about these windows, only about software with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 16,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 194,
+    "reuse": 1280,
+    "out": 62
+   },
+   "dollars": 0.0008772000000000001,
+   "asked_again": []
+  }
+ ],
+ "swift": [
+  {
+   "text": "REFLECTION: My guide told me it is Bilal's car, the white Swift. What I read is about a bird called a swift. So what I read is not about this Swift, only about a bird with the same name.",
+   "stop": "stop",
+   "reasoning_characters": 12,
+   "seconds": 1.2,
+   "tokens": {
+    "in": 180,
+    "reuse": 1280,
+    "out": 54
+   },
+   "dollars": 0.0008223999999999999,
+   "asked_again": []
+  }
+ ]
+}

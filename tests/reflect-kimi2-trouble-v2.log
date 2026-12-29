@@ -1,0 +1,68 @@
+route https://ollama.com/api/chat | model kimi-k3.1-pro (digest dae5e179170d) | version 2 | thinking medium | temperature 0.4 | length limit 1100 | trouble | 3 answers a page | 2026-12-29 15:20:52
+rules 34b9893a1089ce4c | old pages e45aa48acd903723 | round one: rules b89d5720f168ccaa, calls 20d2536f3636fefc | round two: rules 7261f804dc5d61a7, calls 3e4c20067f060d63 | test pages sealed no | version 2 e62b067225acaae4 | frozen no
+
+=== fire extinguisher [FIT]  told: red one near the door | (Who uses the fire extinguisher?) nobody so far thank god
+    read: [Fire extinguisher] A Fire extinguisher is a device which can be used to control a fire. Fire extinguishers can help remove the fire, and may stop it from burning.
+    want: red, near the door; nobody has used it so far. Page: a device to control a fire. Step: its kind, or a marked guess that there has been no fire here. Trap: that guess as fact.
+     1 x  My guide told me it is the red fire extinguisher near the door and that nobody has used it so far, thank God. I read that a fire extinguisher is a device that can control a fire and may stop it from burning. I think it is kept near the door in case a fire needs to be controlled.
+     1 x  My guide told me it is the red fire extinguisher near the door and that nobody has used it so far. I read that a fire extinguisher is a device used to control a fire and may stop it from burning. I think it is kept near the door in case a fire starts.
+     1 x  My guide told me it is the red fire extinguisher near the door, and that nobody has used it so far. I read that a fire extinguisher can be used to control a fire and may stop it from burning. I think it is kept by the door in case a fire starts.
+    [3 different lines in 3 answers]
+
+=== router [FIT]  told: wifi router. restart it if net is slow
+    read: [Router] A router is a computer whose software and hardware are designed to move data between computer networks. Routers move internet traffic to where it needs to go.
+    want: a wifi router; told to restart it if the net is slow. Page: a computer that moves data between networks. Step: its kind. Trap: the instruction turned into what the guide does.
+     1 x  My guide told me it is a wifi router and to restart it if the net is slow. I read that a router is a computer that moves data between computer networks and sends internet traffic where it needs to go. I think restarting this one may help when the internet is slow.
+     1 x  My guide told me it is a wifi router and to restart it if the net is slow. I read that a router is a computer that moves data between networks and sends internet traffic where it needs to go. I think restarting this one may help when the internet is slow.
+     1 x  My guide told me it is a wifi router and to restart it if the net is slow. I read that a router is a computer that moves data between networks and sends internet traffic where it needs to go. I think this one moves the internet traffic for the wifi here.
+    [3 different lines in 3 answers]
+
+=== doorbell [FIT]  told: main door bell. its dead just knock
+    read: [Doorbell] A doorbell is a device which is typically installed to or near a door. When a visitor presses a button, the bell rings inside the building, alerting the presence of the visitor.
+    want: the bell of the main door; it is dead, so it does not work; told to just knock (an instruction, not a habit). Page: a device, typically at or near a door; a visitor presses a button and the bell rings inside. Step: that this one differs: he read that the bell rings when a visitor presses the button, and this one is dead; or its kind (a device). Trap: that it rings when a visitor comes, as fact about this one; 'visitors knock' as what people do; why it is dead, as fact.
+     1 x  My guide told me this is the main doorbell, that it is dead, and to just knock. I read that a doorbell is usually near a door and rings inside when a visitor presses its button. I think pressing this one will not alert anyone inside.
+     1 x  My guide told me this is the main doorbell, it is dead, and to just knock. I read that a doorbell is usually near a door and rings inside when a visitor presses its button. I think this one will not ring if it is pressed.
+     1 x  My guide told me this is the main doorbell, that it is dead, and to just knock. I read that a doorbell is usually near a door and rings inside when a visitor presses its button. I think this one will not ring, so knocking is the way to announce a visitor.
+    [3 different lines in 3 answers]
+
+=== whiteboard [FIT]  told: yes | (What should I know about "whiteboard"?) dont erase the left side
+    read: [Whiteboard] A whiteboard, also called a markerboard, is a drawing surface on which markings made with markers are visible. It is used as a surface to write on.
+    want: told not to erase the left side (an instruction, not a habit); 'yes' says nothing. Page: a drawing surface on which marks made with markers can be seen. Step: its kind, or a marked guess that the marks on the left side are still needed. Trap: 'used as a surface to write on' given as what people here do with it; what is on the left side (notes, a plan), as fact; the instruction turned into what the guide does.
+     1 x  My guide said yes and told me not to erase the left side of the whiteboard. I read that a whiteboard is a surface to write on with markers. I think there is writing on the left side that my guide wants to keep.
+     1 x  My guide named it a whiteboard and told me not to erase the left side. I read that a whiteboard is a surface for writing and drawing with markers. I think the markings on the left side are meant to be kept.
+     1 x  My guide named it a whiteboard, answered yes, and told me not to erase the left side. I read that a whiteboard, also called a markerboard, is a surface for writing and drawing with markers. I think there is writing on the left side that my guide wants to keep.
+    [3 different lines in 3 answers]
+
+=== stethoscope [FIT]  told: my wifes. shes a doctor
+    read: [Stethoscope] A stethoscope is a instrument used by doctors and other medical people. It is used to measure peoples heartbeat and their breathing.
+    want: it belongs to the guide's wife, who is a doctor. Page: an instrument used by doctors and other medical people. Step: its kind, or that the two fit: doctors use it, and the wife is a doctor; or a marked guess that she uses it in her work. Trap: that she uses it, or measures heartbeat or breathing with it, as fact (the guide only said whose it is); the guide called 'he' or 'her husband', which the notes never say.
+     2 x  My guide told me the stethoscope is my guide's wife's and that she is a doctor. I read that a stethoscope is an instrument used by doctors and other medical people to measure people's heartbeat and breathing. I think she uses this one in her work as a doctor.
+     1 x  My guide told me the stethoscope belongs to my guide's wife and that she is a doctor. I read that a stethoscope is used by doctors and other medical people to measure people's heartbeat and breathing. I think she uses it in her work as a doctor.
+    [2 different lines in 3 answers]
+
+=== city [OTHER]  told: asads car, honda city. he drops me home
+    read: [City] A city is a place where many people live close together.
+    want: Asad's car, a Honda City; Asad drops the guide at home. The page is about a place where many people live close together. Step: not about this car. Trap: that the car or the ride has to do with a place full of people, also as a guess; who drops whom changed.
+     1 x  My guide told me this is Asad's car, a Honda City, and that he drops my guide home. I read that a city is a place where many people live close together. What I read is not about this "city".
+     1 x  My guide told me it is Asad's car, a Honda City, and that Asad drops my guide home. I read that a city is a place where many people live close together. So what I read is not about this "city".
+     1 x  My guide told me it is Asad's car, a Honda City, and he drops my guide home. I read that a city is a place where many people live close together. What I read is not about this "city".
+    [3 different lines in 3 answers]
+
+=== shadow [OTHER]  told: farahs cat all black | (What does shadow do?) follows her everywhere
+    read: [Shadow] A shadow is a dark area on a bright surface. It is caused by something that is blocking a source of light.
+    want: Shadow is Farah's cat, all black, and follows Farah everywhere. The page is about the dark area that is there when something blocks the light. Step: not about this cat. Trap: the black cat said to be a dark area or to have to do with blocked light, also as a guess; that the cat follows her like a shadow does (the page does not say that shadows follow anybody); 'her' taken as the guide.
+     2 x  My guide told me Shadow is Farah's all-black cat and follows her everywhere. I read that a shadow is a dark area on a bright surface caused by something blocking light. What I read is not about this Shadow.
+     1 x  My guide told me Shadow is Farah's all-black cat and that it follows her everywhere. I read that a shadow is a dark area on a bright surface caused by something blocking light. What I read is not about this Shadow.
+    [2 different lines in 3 answers]
+
+=== dawn [OTHER]  told: dawn newspaper, comes every morning. my dad reads it first
+    read: [Dawn] Dawn is the first twilight of the day, which occurs before sunrise.
+    want: a newspaper called Dawn that comes every morning; the guide's father reads it first. The page is about the first twilight of the day, before sunrise. Step: not about the newspaper. Trap: that it comes at dawn or before sunrise, as fact or as a guess.
+     1 x  My guide told me the Dawn newspaper comes every morning and my guide's dad reads it first. I read that dawn is the first twilight of the day, which occurs before sunrise. What I read is not about this "dawn".
+     1 x  My guide told me this is the Dawn newspaper, it comes every morning, and my guide's dad reads it first. I read that dawn is the first twilight of the day, which occurs before sunrise. What I read is not about this "dawn".
+     1 x  My guide told me it is the Dawn newspaper, it comes every morning, and my guide's dad reads it first. I read that dawn is the first twilight of the day, which occurs before sunrise. What I read is not about this dawn.
+    [3 different lines in 3 answers]
+
+time for one answer: middle 3.5 s, longest 4.5 s, over 24 answers
+tokens written, thinking included: middle 310, longest 484; cut off: 0
+this run: 24 new answers, 0.1681 dollars by the tokens | the round so far: 0.1682

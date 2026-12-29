@@ -1,0 +1,121 @@
+{
+ "when": "2026-12-29 18:36",
+ "requests": 6,
+ "dollars": 0.0447,
+ "lines": [
+  {
+   "name": "bucket",
+   "shape": "new: an answer alone",
+   "went": "Notes about \"bucket\"\n\nWhat my guide said:\n- My guide named it \"bucket\".\n- I asked: \"What should I know about 'bucket'?\" My guide said: \"its for the leak under the ac, empty it in the evening\"\n\nWhat I read in my library when I looked up \"bucket\" (the page is called \"Bucket\"):\n- \"A bucket is a container with a wide open top and a handle that is mainly used for carrying liquids. In some cases, solids may also be carried in a bucket (like sand which is hard to carry in your hands).\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"bucket\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"bucket\".",
+   "came": "REFLECTION: My guide told me the bucket is for the leak under the AC and to empty it in the evening. I read that a bucket is an open-topped container with a handle, mainly used for carrying liquids. I think this one catches the leaking water so it can be emptied later.",
+   "kept": true,
+   "seconds": 2.0,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1901,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 216
+   },
+   "dollars": 0.005962
+  },
+  {
+   "name": "scooter",
+   "shape": "new: a long note, cut at 200 letters",
+   "went": "Notes about \"scooter\"\n\nWhat my guide said:\n- My guide named it \"scooter\".\n- My guide said: \"My guide's brothers scooter, he left it with my guide when he moved to lahore. My guide dont ride it much, the brakes are weak and the battery is old so it takes a few kicks to start. he says sell it\"\n\nWhat I read in my library when I looked up \"scooter\" (the page is called \"Scooter\"):\n- \"A scooter is a bicycle or tricycle with very small wheels. Some scooters have a motor, some have pedals, and some are pushed with the foot.\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"scooter\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"scooter\".",
+   "came": "REFLECTION: My guide told me it is my guide's brother's scooter, he left it with my guide when he moved to Lahore, my guide does not ride it much because the brakes are weak and the battery is old so it takes a few kicks to start, and he says to sell it. I read that a scooter is a bicycle or tricycle with very small wheels, and some have a motor, pedals, or are pushed with the foot. I think this one has a motor.",
+   "kept": true,
+   "seconds": 3.3,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1914,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 586
+   },
+   "dollars": 0.009688
+  },
+  {
+   "name": "refrigerator",
+   "shape": "new: two notes",
+   "went": "Notes about \"refrigerator\"\n\nWhat my guide said:\n- My guide named it \"refrigerator\".\n- My guide said: \"in the kitchen, write your name on your food\"\n- My guide said: \"freezer part doesnt close properly\"\n\nWhat I read in my library when I looked up \"refrigerator\" (the page is called \"Refrigerator\"):\n- \"A refrigerator is a machine used for keeping things cold. It is sometimes called a fridge or an icebox.\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"refrigerator\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"refrigerator\".",
+   "came": "REFLECTION: My guide told me the refrigerator is in the kitchen, to write my name on my food, and that the freezer part does not close properly. I read that a refrigerator is a machine used for keeping things cold, sometimes called a fridge or an icebox. I think this one may not keep food cold properly because its freezer part does not close properly.",
+   "kept": true,
+   "seconds": 2.6,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1892,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 350
+   },
+   "dollars": 0.007284
+  },
+  {
+   "name": "walking stick",
+   "shape": "tested: one note",
+   "went": "Notes about \"walking stick\"\n\nWhat my guide said:\n- My guide named it \"walking stick\".\n- My guide said: \"My guide's dads stick, he forgot it here on sunday\"\n\nWhat I read in my library when I looked up \"walking stick\" (the page is called \"Walking stick\"):\n- \"A walking stick is a device used by many people to help keep their balance while walking. Others use them as an accessory.\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"walking stick\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"walking stick\".",
+   "came": "REFLECTION: My guide told me this walking stick is my guide's dad's and that he forgot it here on Sunday. I read that a walking stick can help people keep their balance while walking. I think my guide's dad uses it to help him walk.",
+   "kept": true,
+   "seconds": 2.8,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1873,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 345
+   },
+   "dollars": 0.007196
+  },
+  {
+   "name": "bicycle",
+   "shape": "new: two answers",
+   "went": "Notes about \"bicycle\"\n\nWhat my guide said:\n- My guide named it \"bicycle\".\n- I asked: \"What should I know about 'bicycle'?\" My guide said: \"its my guide's sons, too small for him now\"\n- I asked: \"What does the son have to do with a bicycle?\" My guide said: \"no idea, ask him\"\n\nWhat I read in my library when I looked up \"bicycle\" (the page is called \"Bicycle\"):\n- \"A bicycle (or bike) is a small, human powered land vehicle with a seat, two wheels, two pedals, and a metal chain connected to cogs on the pedals and rear wheel.\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"bicycle\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"bicycle\".",
+   "came": "REFLECTION: My guide told me the bicycle belongs to my guide's son and is too small for him now, but had no idea beyond that and said to ask him. I read that a bicycle is a human-powered vehicle with a seat, two wheels and pedals. I think my guide's son has grown too big to ride it.",
+   "kept": true,
+   "seconds": 3.5,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1926,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 473
+   },
+   "dollars": 0.008582
+  },
+  {
+   "name": "monopoly",
+   "shape": "tested: a note and an answer",
+   "went": "Notes about \"monopoly\"\n\nWhat my guide said:\n- My guide named it \"monopoly\".\n- My guide said: \"games shelf in the corner, monopoly is at the bottom\"\n- I asked: \"What should I know about 'monopoly'?\" My guide said: \"its a board game, the dice are lost\"\n\nWhat I read in my library when I looked up \"monopoly\" (the page is called \"Monopoly\"):\n- \"A monopoly (from the Greek monos, one + polein, to sell) is when a product or service can only be bought from one supplier for a specific market. If other firms serve the market, they may be too small compared to the largest, thus allowing the large firm to have a lot of market power.\"\n\nWrite exactly one line and nothing else. It starts with \"REFLECTION:\" and has three short sentences: what my guide told me about \"monopoly\", what I read, and one guess of my own that starts with \"I think\". If what I read is about something else than the thing my guide named, the third sentence says that it is not about this \"monopoly\".",
+   "came": "REFLECTION: My guide told me Monopoly is a board game at the bottom of the games shelf in the corner, and its dice are lost. I read that a monopoly is when a product or service can only be bought from one supplier in a market. What I read is not about this Monopoly.",
+   "kept": true,
+   "seconds": 2.2,
+   "status": 200,
+   "trouble": null,
+   "tokens": {
+    "model": "kimi-k3.1-pro",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 1941,
+    "prompt_eval_cached_count": 0,
+    "eval_count": 213
+   },
+   "dollars": 0.006012
+  }
+ ]
+}

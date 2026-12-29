@@ -1,0 +1,347 @@
+{
+ "smoke detector": [
+  {
+   "text": "REFLECTION: My guide told me the smoke detector beeps all night and needs a new battery. I read that a smoke detector detects smoke, which may indicate a fire, and simple ones usually make a sound or flash a light when they do. I think this one is beeping because of its battery, not because it has detected smoke.",
+   "stop": "stop",
+   "reasoning_characters": 1954,
+   "seconds": 5.4,
+   "tokens": {
+    "in": 1889,
+    "reuse": 0,
+    "out": 502
+   },
+   "dollars": 0.008798,
+   "asked_again": []
+  }
+ ],
+ "name tag": [
+  {
+   "text": "REFLECTION: My guide told me the name tag is Talha's and that he never wears it. I read that a name tag is a badge or sticker worn on clothing to display the wearer's name. I think this one shows Talha's name.",
+   "stop": "stop",
+   "reasoning_characters": 964,
+   "seconds": 3.7,
+   "tokens": {
+    "in": 1870,
+    "reuse": 0,
+    "out": 291
+   },
+   "dollars": 0.00665,
+   "asked_again": []
+  }
+ ],
+ "cake": [
+  {
+   "text": "REFLECTION: My guide told me the cake is for Omar's farewell at 4 and not to cut it yet. I read that a cake is a usually sweet dessert that is baked. I think this cake is a sweet dessert for Omar's farewell.",
+   "stop": "stop",
+   "reasoning_characters": 1132,
+   "seconds": 4.0,
+   "tokens": {
+    "in": 1870,
+    "reuse": 0,
+    "out": 322
+   },
+   "dollars": 0.00696,
+   "asked_again": []
+  }
+ ],
+ "walking stick": [
+  {
+   "text": "REFLECTION: My guide told me this is my guide's dad's walking stick and that he forgot it here on Sunday. I read that a walking stick can help people keep their balance while walking. I think my guide's dad uses it to help him walk.",
+   "stop": "stop",
+   "reasoning_characters": 1314,
+   "seconds": 12.7,
+   "tokens": {
+    "in": 1873,
+    "reuse": 0,
+    "out": 365
+   },
+   "dollars": 0.007396,
+   "asked_again": []
+  }
+ ],
+ "photocopier": [
+  {
+   "text": "REFLECTION: My guide told me paper gets stuck in the photocopier and to call Kamran because he knows. I read that a photocopier copies words or pictures from one paper to another. I think it cannot copy properly when paper gets stuck.",
+   "stop": "stop",
+   "reasoning_characters": 1105,
+   "seconds": 11.7,
+   "tokens": {
+    "in": 1885,
+    "reuse": 0,
+    "out": 307
+   },
+   "dollars": 0.00684,
+   "asked_again": []
+  }
+ ],
+ "dumbbell": [
+  {
+   "text": "REFLECTION: My guide told me the dumbbell is 5 kg, that nobody uses it, and that my guide and others keep the door open with it. I read that a dumbbell is a free weight used in weight training, usually one or two at a time. I think its weight helps it hold the door open.",
+   "stop": "stop",
+   "reasoning_characters": 1365,
+   "seconds": 3.5,
+   "tokens": {
+    "in": 1909,
+    "reuse": 0,
+    "out": 389
+   },
+   "dollars": 0.007708,
+   "asked_again": []
+  }
+ ],
+ "dustbin": [
+  {
+   "text": "REFLECTION: My guide told me the dustbin is full again and mostly has paper cups in it. I read that a dustbin is a container, usually made of plastic or metal, used to store refuse. I think this one needs to be emptied.",
+   "stop": "stop",
+   "reasoning_characters": 706,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1908,
+    "reuse": 0,
+    "out": 220
+   },
+   "dollars": 0.006016,
+   "asked_again": []
+  }
+ ],
+ "sticky note": [
+  {
+   "text": "REFLECTION: My guide told me the wifi password is on the sticky note and not to throw it away. I read that a sticky note is a small piece of paper with a strip of glue along one edge so it can stick to things. I think its sticky back helps keep the password where my guide can find it.",
+   "stop": "stop",
+   "reasoning_characters": 1504,
+   "seconds": 3.8,
+   "tokens": {
+    "in": 1888,
+    "reuse": 0,
+    "out": 399
+   },
+   "dollars": 0.007766,
+   "asked_again": []
+  }
+ ],
+ "locker": [
+  {
+   "text": "REFLECTION: My guide told me locker number 14 is my guide's and the key is with the guard. I read that a locker is a small compartment for storing things and is usually locked with a padlock or a built-in lock. I think my guide needs the key from the guard to open it.",
+   "stop": "stop",
+   "reasoning_characters": 984,
+   "seconds": 2.9,
+   "tokens": {
+    "in": 1888,
+    "reuse": 0,
+    "out": 294
+   },
+   "dollars": 0.006716,
+   "asked_again": []
+  }
+ ],
+ "trophy": [
+  {
+   "text": "REFLECTION: My guide told me it is an old trophy on top of the shelf and that it was there before my guide. I read that a trophy is an object given for an accomplishment, often through sporting events. I think it was given for an accomplishment long ago.",
+   "stop": "stop",
+   "reasoning_characters": 1383,
+   "seconds": 3.2,
+   "tokens": {
+    "in": 1893,
+    "reuse": 0,
+    "out": 364
+   },
+   "dollars": 0.007426,
+   "asked_again": []
+  }
+ ],
+ "cactus": [
+  {
+   "text": "REFLECTION: My guide told me the cactus is Sana's plant, that nobody waters it, and that it is still alive. I read that cacti are adapted to hot, dry climates and that most store water. I think this one stays alive because it stores water.",
+   "stop": "stop",
+   "reasoning_characters": 758,
+   "seconds": 2.6,
+   "tokens": {
+    "in": 1915,
+    "reuse": 0,
+    "out": 250
+   },
+   "dollars": 0.00633,
+   "asked_again": []
+  }
+ ],
+ "aquarium": [
+  {
+   "text": "REFLECTION: My guide told me the aquarium is next to the big sofa in the waiting area downstairs. I read that an aquarium is a place where people keep fish and other animals that live in water. I think this one is a small tank with fish in it.",
+   "stop": "stop",
+   "reasoning_characters": 861,
+   "seconds": 2.5,
+   "tokens": {
+    "in": 1893,
+    "reuse": 0,
+    "out": 254
+   },
+   "dollars": 0.006326,
+   "asked_again": []
+  }
+ ],
+ "guitar": [
+  {
+   "text": "REFLECTION: My guide told me the guitar is Usman's, that my guide borrowed it to learn, and that one string is missing. I read that a guitar is a string instrument played by plucking the strings. I think the missing string will make this one harder to play.",
+   "stop": "stop",
+   "reasoning_characters": 801,
+   "seconds": 2.9,
+   "tokens": {
+    "in": 1885,
+    "reuse": 0,
+    "out": 245
+   },
+   "dollars": 0.00622,
+   "asked_again": []
+  }
+ ],
+ "April": [
+  {
+   "text": "REFLECTION: My guide told me April is from HR, sits on the first floor, and has the leave forms. I read that April is the fourth month of the year and has 30 days. What I read is not about this April.",
+   "stop": "stop",
+   "reasoning_characters": 619,
+   "seconds": 2.9,
+   "tokens": {
+    "in": 1894,
+    "reuse": 0,
+    "out": 200
+   },
+   "dollars": 0.005788,
+   "asked_again": []
+  }
+ ],
+ "bolt": [
+  {
+   "text": "REFLECTION: My guide told me Bolt is my guide's brother's dog and that he barks at the printer. I read that a bolt is a threaded fastener used with a nut. What I read is not about this Bolt.",
+   "stop": "stop",
+   "reasoning_characters": 772,
+   "seconds": 3.4,
+   "tokens": {
+    "in": 1879,
+    "reuse": 0,
+    "out": 237
+   },
+   "dollars": 0.006128,
+   "asked_again": []
+  }
+ ],
+ "tablets": [
+  {
+   "text": "REFLECTION: My guide told me the tablets are my guide's mom's medicine and that she takes one after breakfast. I read that a tablet computer is a portable computer without a physical keyboard or trackpad. What I read is not about these tablets.",
+   "stop": "stop",
+   "reasoning_characters": 914,
+   "seconds": 3.7,
+   "tokens": {
+    "in": 1887,
+    "reuse": 0,
+    "out": 253
+   },
+   "dollars": 0.006304,
+   "asked_again": []
+  }
+ ],
+ "Mira": [
+  {
+   "text": "REFLECTION: My guide told me Mira is my guide's niece and does her homework here after school. I read that Mira is a binary star system with a white dwarf and a red giant. What I read is not about this Mira.",
+   "stop": "stop",
+   "reasoning_characters": 970,
+   "seconds": 3.5,
+   "tokens": {
+    "in": 1901,
+    "reuse": 0,
+    "out": 284
+   },
+   "dollars": 0.006642,
+   "asked_again": []
+  }
+ ],
+ "kiwi": [
+  {
+   "text": "REFLECTION: My guide told me Kiwi is Zainab's parrot and that he screams when the phone rings. I read that the kiwi is a type of bird from New Zealand. What I read is not about this Kiwi.",
+   "stop": "stop",
+   "reasoning_characters": 730,
+   "seconds": 2.4,
+   "tokens": {
+    "in": 1897,
+    "reuse": 0,
+    "out": 231
+   },
+   "dollars": 0.006104,
+   "asked_again": []
+  }
+ ],
+ "monopoly": [
+  {
+   "text": "REFLECTION: My guide told me Monopoly is a board game at the bottom of the games shelf in the corner, and its dice are lost. I read that a monopoly is when a product or service can only be bought from one supplier in a market. What I read is not about this Monopoly.",
+   "stop": "stop",
+   "reasoning_characters": 781,
+   "seconds": 2.8,
+   "tokens": {
+    "in": 1941,
+    "reuse": 0,
+    "out": 252
+   },
+   "dollars": 0.006402,
+   "asked_again": []
+  }
+ ],
+ "iron": [
+  {
+   "text": "REFLECTION: My guide told me the iron is my guide's, for my guide's shirts, and that it is hot so I should not touch it. I read that iron is a chemical element and metal, the most common element on Earth by mass and the most widely used metal. What I read is not about this iron.",
+   "stop": "stop",
+   "reasoning_characters": 1123,
+   "seconds": 3.5,
+   "tokens": {
+    "in": 1873,
+    "reuse": 0,
+    "out": 322
+   },
+   "dollars": 0.006966,
+   "asked_again": []
+  }
+ ],
+ "surface": [
+  {
+   "text": "REFLECTION: My guide told me this is my guide's laptop, a Microsoft Surface, and the charger is at home. I read that a surface is the outer part of something, usually with width and length but no depth. What I read is not about this Surface.",
+   "stop": "stop",
+   "reasoning_characters": 866,
+   "seconds": 2.7,
+   "tokens": {
+    "in": 1863,
+    "reuse": 0,
+    "out": 245
+   },
+   "dollars": 0.006176,
+   "asked_again": []
+  }
+ ],
+ "tissues": [
+  {
+   "text": "REFLECTION: My guide told me the box of tissues on my guide's desk is almost finished. I read that tissues are groups of cells that work together to do a job in the body. What I read is not about these tissues.",
+   "stop": "stop",
+   "reasoning_characters": 1359,
+   "seconds": 3.5,
+   "tokens": {
+    "in": 1874,
+    "reuse": 0,
+    "out": 365
+   },
+   "dollars": 0.007398,
+   "asked_again": []
+  }
+ ],
+ "alto": [
+  {
+   "text": "REFLECTION: My guide told me it is Zeeshan's car, a Suzuki Alto, and it is in my guide's parking spot again. I read that an alto can be someone who sings lower than a soprano. What I read is not about this alto.",
+   "stop": "stop",
+   "reasoning_characters": 1227,
+   "seconds": 3.3,
+   "tokens": {
+    "in": 1878,
+    "reuse": 0,
+    "out": 346
+   },
+   "dollars": 0.007216,
+   "asked_again": []
+  }
+ ]
+}

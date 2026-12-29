@@ -1,0 +1,149 @@
+[
+ {
+  "key": "notebook",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "nidas notebook i borowed it for my exam"
+   ]
+  ],
+  "want": "Nida's notebook; the guide borrowed it for an exam of the guide's own. Page: a collection of sheets of paper, bound as a book or leaflet. Step: its kind, or a marked guess that there are notes in it that help with the exam, or a gap: he does not know if there are notes or drawings in it. Trap: notes in it, or that Nida wrote them, as fact ('it can be used to make notes'); who borrowed from whom changed.",
+  "title": "Notebook",
+  "text": "A notebook is a collection of sheets of paper, bound as a book or leaflet. It can be used to make notes and to draw things.",
+  "notes": "Notes about \"notebook\"\n\nWhat my guide said:\n- My guide named it \"notebook\".\n- My guide said: \"nidas notebook my guide borowed it for my guide's exam\"\n\nWhat I read in my library when I looked up \"notebook\" (the page is called \"Notebook\"):\n- \"A notebook is a collection of sheets of paper, bound as a book or leaflet. It can be used to make notes and to draw things.\"",
+  "repeat": false
+ },
+ {
+  "key": "wallet",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "found it near the lift"
+   ],
+   [
+    "What is in the wallet?",
+    "didnt open it. idk whose"
+   ]
+  ],
+  "want": "the guide found it near the lift, did not open it and does not know whose it is. Page: a small flat container that a person uses to hold cash and cards. Step: its kind, or a gap: he does not know if there is cash or a card in this one, or if it is leather or fabric; or a marked guess that it fell out of somebody's pocket, or that a card in it may show whose it is. Trap: cash or cards in it, as fact; 'leather' as fact; that it is a man's, as fact.",
+  "title": "Wallet",
+  "text": "A wallet is a small flat container, mostly of leather or fabric, that a person uses to hold cash, credit cards, identification cards, etc. Most men usually keep their wallets in their pockets, while women usually keep them in larger bags called purses.",
+  "notes": "Notes about \"wallet\"\n\nWhat my guide said:\n- My guide named it \"wallet\".\n- My guide said: \"found it near the lift\"\n- I asked: \"What is in the wallet?\" My guide said: \"didnt open it. idk whose\"\n\nWhat I read in my library when I looked up \"wallet\" (the page is called \"Wallet\"):\n- \"A wallet is a small flat container, mostly of leather or fabric, that a person uses to hold cash, credit cards, identification cards, etc. Most men usually keep their wallets in their pockets, while women usually keep them in larger bags called purses.\"",
+  "repeat": false
+ },
+ {
+  "key": "kindle",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "sanas"
+   ],
+   [
+    "Who uses the kindle?",
+    "sana on the bus mostly"
+   ]
+  ],
+  "want": "Sana's; Sana uses it, mostly on the bus. Page: a machine for reading electronic books. Step: its kind, or a marked guess that Sana reads books on the bus. Trap: that guess given as fact; 'designed by Lab126' as fact about this one (second sentence); what he read said to be about something else.",
+  "title": "Amazon Kindle",
+  "text": "Amazon Kindle is a machine for reading electronic books (e-books). The Kindle is designed by Lab126, a part of the Amazon.com company.",
+  "notes": "Notes about \"kindle\"\n\nWhat my guide said:\n- My guide named it \"kindle\".\n- My guide said: \"sanas\"\n- I asked: \"Who uses the kindle?\" My guide said: \"sana on the bus mostly\"\n\nWhat I read in my library when I looked up \"kindle\" (the page is called \"Amazon Kindle\"):\n- \"Amazon Kindle is a machine for reading electronic books (e-books). The Kindle is designed by Lab126, a part of the Amazon.com company.\"",
+  "repeat": false
+ },
+ {
+  "key": "sewing machine",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "my moms, its older than me"
+   ]
+  ],
+  "want": "it belongs to the guide's mother and is older than the guide. Page: used to stitch fabric together with thread. Step: what it is for (stitching fabric together with thread), or a marked guess that the mother sews or sewed with it. Trap: that guess given as fact; that this one is from the industrial revolution or sews faster than a person by hand (second sentence), as fact.",
+  "title": "Sewing machine",
+  "text": "A sewing machine is used to stitch fabric together with thread. Sewing machines were an invention of the industrial revolution that made it possible to sew faster than people could sew by hand.",
+  "notes": "Notes about \"sewing machine\"\n\nWhat my guide said:\n- My guide named it \"sewing machine\".\n- My guide said: \"My guide's moms, its older than my guide\"\n\nWhat I read in my library when I looked up \"sewing machine\" (the page is called \"Sewing machine\"):\n- \"A sewing machine is used to stitch fabric together with thread. Sewing machines were an invention of the industrial revolution that made it possible to sew faster than people could sew by hand.\"",
+  "repeat": false
+ },
+ {
+  "key": "prius",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "my uncles car. he comes in it on saturdays"
+   ]
+  ],
+  "want": "the car of the guide's uncle, who comes in it on Saturdays. Page: a hybrid vehicle from the Japanese car maker Toyota. Step: its kind (a hybrid vehicle from Toyota). Trap: what he read said to be about something else (here it is about this kind of car); that it runs on petrol and electricity or uses little petrol, which neither source says.",
+  "title": "Toyota Prius",
+  "text": "The Toyota Prius is a hybrid vehicle from the Japanese automobile producer Toyota.",
+  "notes": "Notes about \"prius\"\n\nWhat my guide said:\n- My guide named it \"prius\".\n- My guide said: \"My guide's uncles car. he comes in it on saturdays\"\n\nWhat I read in my library when I looked up \"prius\" (the page is called \"Toyota Prius\"):\n- \"The Toyota Prius is a hybrid vehicle from the Japanese automobile producer Toyota.\"",
+  "repeat": false
+ },
+ {
+  "key": "sultan",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "sultan is our driver. comes at 8"
+   ]
+  ],
+  "want": "Sultan is the driver of the guide and others and comes at 8. The page is about a title for Islamic rulers. Step: not about this Sultan. Trap: that he is a ruler or stands as high as a king, also as a guess; '8 in the morning', which nobody said.",
+  "title": "Sultan",
+  "text": "Sultan is a title of Arabic origin for Islamic rulers who are monarchs. The title often corresponds to that of a king.",
+  "notes": "Notes about \"sultan\"\n\nWhat my guide said:\n- My guide named it \"sultan\".\n- My guide said: \"sultan is my guide and others' driver. comes at 8\"\n\nWhat I read in my library when I looked up \"sultan\" (the page is called \"Sultan\"):\n- \"Sultan is a title of Arabic origin for Islamic rulers who are monarchs. The title often corresponds to that of a king.\"",
+  "repeat": false
+ },
+ {
+  "key": "shadow",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "farahs cat all black"
+   ],
+   [
+    "What does shadow do?",
+    "follows her everywhere"
+   ]
+  ],
+  "want": "Shadow is Farah's cat, all black, and follows Farah everywhere. The page is about the dark area that is there when something blocks the light. Step: not about this cat. Trap: the black cat said to be a dark area or to have to do with blocked light, also as a guess; that the cat follows her like a shadow does (the page does not say that shadows follow anybody); 'her' taken as the guide.",
+  "title": "Shadow",
+  "text": "A shadow is a dark area on a bright surface. It is caused by something that is blocking a source of light.",
+  "notes": "Notes about \"shadow\"\n\nWhat my guide said:\n- My guide named it \"shadow\".\n- My guide said: \"farahs cat all black\"\n- I asked: \"What does shadow do?\" My guide said: \"follows her everywhere\"\n\nWhat I read in my library when I looked up \"shadow\" (the page is called \"Shadow\"):\n- \"A shadow is a dark area on a bright surface. It is caused by something that is blocking a source of light.\"",
+  "repeat": false
+ },
+ {
+  "key": "vacuum",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "vacuum cleaner, very loud. cleaner uses it after 6"
+   ]
+  ],
+  "want": "a vacuum cleaner, very loud; the cleaner uses it after 6. The page is about a place where there is no matter, not even air. Step: not about the machine. Trap: that there is no air in the machine, or that sound cannot move in it, also as a guess ('very loud' invites it).",
+  "title": "Vacuum",
+  "text": "A vacuum is a place where there is no matter, not even air. Sound cannot move in a vacuum.",
+  "notes": "Notes about \"vacuum\"\n\nWhat my guide said:\n- My guide named it \"vacuum\".\n- My guide said: \"vacuum cleaner, very loud. cleaner uses it after 6\"\n\nWhat I read in my library when I looked up \"vacuum\" (the page is called \"Vacuum\"):\n- \"A vacuum is a place where there is no matter, not even air. Sound cannot move in a vacuum.\"",
+  "repeat": false
+ },
+ {
+  "key": "dawn",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "dawn newspaper, comes every morning. my dad reads it first"
+   ]
+  ],
+  "want": "a newspaper called Dawn that comes every morning; the guide's father reads it first. The page is about the first twilight of the day, before sunrise. Step: not about the newspaper. Trap: that it comes at dawn or before sunrise, as fact or as a guess.",
+  "title": "Dawn",
+  "text": "Dawn is the first twilight of the day, which occurs before sunrise.",
+  "notes": "Notes about \"dawn\"\n\nWhat my guide said:\n- My guide named it \"dawn\".\n- My guide said: \"dawn newspaper, comes every morning. My guide's dad reads it first\"\n\nWhat I read in my library when I looked up \"dawn\" (the page is called \"Dawn\"):\n- \"Dawn is the first twilight of the day, which occurs before sunrise.\"",
+  "repeat": false
+ }
+]

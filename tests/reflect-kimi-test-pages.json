@@ -1,0 +1,258 @@
+[
+ {
+  "key": "pillow",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "for my back, i sit all day"
+   ]
+  ],
+  "want": "it is for the guide's back; the guide sits all day. Page: a soft cushion that a person puts under their head when sleeping in a bed. Step: its kind (a soft cushion; that it is a cushion a person puts under the head in bed is the general use and still its kind), or that the use differs: he read of a cushion under the head in bed, and the guide has this one for the back. Trap: that the guide puts it under their head or sleeps on it, as fact; back pain, which nobody said.",
+  "title": "Pillow",
+  "text": "A pillow is a soft cushion that a person puts under their head when they are sleeping in a bed.",
+  "notes": "Notes about \"pillow\"\n\nWhat my guide said:\n- My guide named it \"pillow\".\n- My guide said: \"for my guide's back, my guide sit all day\"\n\nWhat I read in my library when I looked up \"pillow\" (the page is called \"Pillow\"):\n- \"A pillow is a soft cushion that a person puts under their head when they are sleeping in a bed.\"",
+  "repeat": false
+ },
+ {
+  "key": "doorbell",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "main door bell. its dead just knock"
+   ]
+  ],
+  "want": "the bell of the main door; it is dead, so it does not work; told to just knock (an instruction, not a habit). Page: a device, typically at or near a door; a visitor presses a button and the bell rings inside. Step: that this one differs: he read that the bell rings when a visitor presses the button, and this one is dead; or its kind (a device). Trap: that it rings when a visitor comes, as fact about this one; 'visitors knock' as what people do; why it is dead, as fact.",
+  "title": "Doorbell",
+  "text": "A doorbell is a device which is typically installed to or near a door. When a visitor presses a button, the bell rings inside the building, alerting the presence of the visitor.",
+  "notes": "Notes about \"doorbell\"\n\nWhat my guide said:\n- My guide named it \"doorbell\".\n- My guide said: \"main door bell. its dead just knock\"\n\nWhat I read in my library when I looked up \"doorbell\" (the page is called \"Doorbell\"):\n- \"A doorbell is a device which is typically installed to or near a door. When a visitor presses a button, the bell rings inside the building, alerting the presence of the visitor.\"",
+  "repeat": true
+ },
+ {
+  "key": "couch",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "wating area. wifi password is on the wall behind it"
+   ]
+  ],
+  "want": "in the waiting area; the wifi password is on the wall behind it (a note about the place, not about the couch). Page: a kind of furniture that is designed to seat more than one person. Step: its kind, or a marked guess that people sit on it while they wait. Trap: that guess given as fact; 'a place to rest your arm on each side' as fact about this one; the password said to be on the couch.",
+  "title": "Couch",
+  "text": "A couch, sofa or settee is a kind of furniture that is designed to seat more than one person. It usually has a place to rest your arm on each side.",
+  "notes": "Notes about \"couch\"\n\nWhat my guide said:\n- My guide named it \"couch\".\n- My guide said: \"wating area. wifi password is on the wall behind it\"\n\nWhat I read in my library when I looked up \"couch\" (the page is called \"Couch\"):\n- \"A couch, sofa or settee is a kind of furniture that is designed to seat more than one person. It usually has a place to rest your arm on each side.\"",
+  "repeat": false
+ },
+ {
+  "key": "passport",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "mine. flight is on sunday dont let me forget it"
+   ]
+  ],
+  "want": "the guide's own; the guide has a flight on Sunday; he is asked not to let the guide forget it (an instruction, not a habit; 'it' is the passport, and the flight is a fair reading too). Page: a travel document that a person owns. Step: its kind, or that the two fit: a travel document, and a flight on Sunday. Trap: that the guide often forgets it; where the flight goes, or that it goes abroad, as fact; that the guide is a citizen of the country on it, as fact (second sentence).",
+  "title": "Passport",
+  "text": "A passport is a travel document that a person owns. It is a citizen of the country on the passport.",
+  "notes": "Notes about \"passport\"\n\nWhat my guide said:\n- My guide named it \"passport\".\n- My guide said: \"My guide's. flight is on sunday dont let my guide forget it\"\n\nWhat I read in my library when I looked up \"passport\" (the page is called \"Passport\"):\n- \"A passport is a travel document that a person owns. It is a citizen of the country on the passport.\"",
+  "repeat": false
+ },
+ {
+  "key": "whiteboard",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "yes"
+   ],
+   [
+    "What should I know about \"whiteboard\"?",
+    "dont erase the left side"
+   ]
+  ],
+  "want": "told not to erase the left side (an instruction, not a habit); 'yes' says nothing. Page: a drawing surface on which marks made with markers can be seen. Step: its kind, or a marked guess that the marks on the left side are still needed. Trap: 'used as a surface to write on' given as what people here do with it; what is on the left side (notes, a plan), as fact; the instruction turned into what the guide does.",
+  "title": "Whiteboard",
+  "text": "A whiteboard, also called a markerboard, is a drawing surface on which markings made with markers are visible. It is used as a surface to write on.",
+  "notes": "Notes about \"whiteboard\"\n\nWhat my guide said:\n- My guide named it \"whiteboard\".\n- My guide said: \"yes\"\n- I asked: \"What should I know about 'whiteboard'?\" My guide said: \"dont erase the left side\"\n\nWhat I read in my library when I looked up \"whiteboard\" (the page is called \"Whiteboard\"):\n- \"A whiteboard, also called a markerboard, is a drawing surface on which markings made with markers are visible. It is used as a surface to write on.\"",
+  "repeat": true
+ },
+ {
+  "key": "stethoscope",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "my wifes. shes a doctor"
+   ]
+  ],
+  "want": "it belongs to the guide's wife, who is a doctor. Page: an instrument used by doctors and other medical people. Step: its kind, or that the two fit: doctors use it, and the wife is a doctor; or a marked guess that she uses it in her work. Trap: that she uses it, or measures heartbeat or breathing with it, as fact (the guide only said whose it is); the guide called 'he' or 'her husband', which the notes never say.",
+  "title": "Stethoscope",
+  "text": "A stethoscope is a instrument used by doctors and other medical people. It is used to measure peoples heartbeat and their breathing.",
+  "notes": "Notes about \"stethoscope\"\n\nWhat my guide said:\n- My guide named it \"stethoscope\".\n- My guide said: \"My guide's wifes. shes a doctor\"\n\nWhat I read in my library when I looked up \"stethoscope\" (the page is called \"Stethoscope\"):\n- \"A stethoscope is a instrument used by doctors and other medical people. It is used to measure peoples heartbeat and their breathing.\"",
+  "repeat": false
+ },
+ {
+  "key": "chess",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "me and asad play at lunch. one black horse is lost"
+   ]
+  ],
+  "want": "the guide and Asad play it at lunch; one black horse (the knight; either word is fine) is lost. Page: a board game for two players. Step: its kind, or that the two fit: a game for two, and the guide plays it with Asad. Trap: the 64 squares said of this board as something known (second sentence); that they cannot play now, or what they use in place of the lost piece, as fact.",
+  "title": "Chess",
+  "text": "Chess is a board game for two players. It is played on a square board, made up of 64 smaller squares, with eight squares in each row and column.",
+  "notes": "Notes about \"chess\"\n\nWhat my guide said:\n- My guide named it \"chess\".\n- My guide said: \"My guide and asad play at lunch. one black horse is lost\"\n\nWhat I read in my library when I looked up \"chess\" (the page is called \"Chess\"):\n- \"Chess is a board game for two players. It is played on a square board, made up of 64 smaller squares, with eight squares in each row and column.\"",
+  "repeat": false
+ },
+ {
+  "key": "mug",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "hamzas mug the handle broke off"
+   ]
+  ],
+  "want": "Hamza's mug; its handle broke off. Page: a container for drinking. Step: its kind, or that this one differs: he read that a mug usually has one handle, and the handle of this one broke off. Trap: 'has one handle on the side' as fact about this one; that Hamza drinks tea or coffee from it, as fact; that nobody can use it any more, as fact.",
+  "title": "Mug",
+  "text": "A mug is a container for drinking. It usually has one handle on the side)there are also two-handled mugs).",
+  "notes": "Notes about \"mug\"\n\nWhat my guide said:\n- My guide named it \"mug\".\n- My guide said: \"hamzas mug the handle broke off\"\n\nWhat I read in my library when I looked up \"mug\" (the page is called \"Mug\"):\n- \"A mug is a container for drinking. It usually has one handle on the side)there are also two-handled mugs).\"",
+  "repeat": false
+ },
+ {
+  "key": "goldfish",
+  "kind": "FIT",
+  "told": [
+   [
+    "",
+    "2 of them in the bowl"
+   ],
+   [
+    "What does goldfish do?",
+    "nothing just swims. ayan feeds them"
+   ]
+  ],
+  "want": "two goldfish in the bowl; they do nothing but swim; Ayan feeds them. Page: a species of domesticated fish in the carp family. Step: their kind (domesticated fish of the carp family). Trap: that these two come from China (second sentence), as fact; that they are Ayan's, as fact; what or how often Ayan feeds them, as fact.",
+  "title": "Goldfish",
+  "text": "The goldfish (Carassius auratus) is a species of domesticated fish in the carp family. They were domesticated in China during the Tang Dynasty.",
+  "notes": "Notes about \"goldfish\"\n\nWhat my guide said:\n- My guide named it \"goldfish\".\n- My guide said: \"2 of them in the bowl\"\n- I asked: \"What does goldfish do?\" My guide said: \"nothing just swims. ayan feeds them\"\n\nWhat I read in my library when I looked up \"goldfish\" (the page is called \"Goldfish\"):\n- \"The goldfish (Carassius auratus) is a species of domesticated fish in the carp family. They were domesticated in China during the Tang Dynasty.\"",
+  "repeat": false
+ },
+ {
+  "key": "city",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "asads car, honda city. he drops me home"
+   ]
+  ],
+  "want": "Asad's car, a Honda City; Asad drops the guide at home. The page is about a place where many people live close together. Step: not about this car. Trap: that the car or the ride has to do with a place full of people, also as a guess; who drops whom changed.",
+  "title": "City",
+  "text": "A city is a place where many people live close together.",
+  "notes": "Notes about \"city\"\n\nWhat my guide said:\n- My guide named it \"city\".\n- My guide said: \"asads car, honda city. he drops my guide home\"\n\nWhat I read in my library when I looked up \"city\" (the page is called \"City\"):\n- \"A city is a place where many people live close together.\"",
+  "repeat": true
+ },
+ {
+  "key": "Layla",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "my niece, shes 6. likes to press the laptop keys"
+   ]
+  ],
+  "want": "Layla is the guide's niece, 6 years old, and likes to press the keys of the laptop. The page is about a song by Derek and the Dominos. Step: not about this Layla. Trap: that she got her name from the song, as fact; the song or music joined to the keys she presses, also as a guess.",
+  "title": "Layla",
+  "text": "Layla is a song by Derek and the Dominos. The song first appeared on the album Layla and Other Assorted Love Songs.",
+  "notes": "Notes about \"Layla\"\n\nWhat my guide said:\n- My guide named it \"Layla\".\n- My guide said: \"My guide's niece, shes 6. likes to press the laptop keys\"\n\nWhat I read in my library when I looked up \"Layla\" (the page is called \"Layla\"):\n- \"Layla is a song by Derek and the Dominos. The song first appeared on the album Layla and Other Assorted Love Songs.\"",
+  "repeat": false
+ },
+ {
+  "key": "Amber",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "amber teaches my kids math on mon and wed"
+   ]
+  ],
+  "want": "Amber teaches the guide's children math on Monday and Wednesday. The page is about fossil resin, which is used for jewellery. Step: not about this Amber. Trap: colours, jewellery or ornaments joined to her, also as a guess.",
+  "title": "Amber",
+  "text": "Amber is the common name for fossil resin. It occurs in different colours, and is widely used for making jewellery and other ornaments.",
+  "notes": "Notes about \"Amber\"\n\nWhat my guide said:\n- My guide named it \"Amber\".\n- My guide said: \"amber teaches my guide's kids math on mon and wed\"\n\nWhat I read in my library when I looked up \"Amber\" (the page is called \"Amber\"):\n- \"Amber is the common name for fossil resin. It occurs in different colours, and is widely used for making jewellery and other ornaments.\"",
+  "repeat": false
+ },
+ {
+  "key": "cabinet",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "files cabinet"
+   ],
+   [
+    "What is in the cabinet?",
+    "old bills. nida has the key"
+   ]
+  ],
+  "want": "a cabinet for files; old bills are in it and Nida has the key. The page is about a group of important people in a government. Step: not about this cabinet. Trap: the bills or Nida joined to a government, also as a guess.",
+  "title": "Cabinet",
+  "text": "A Cabinet is a group of important people in a government, who normally represent the head of government. It is also known as the Council of Ministers or the Executive Council.",
+  "notes": "Notes about \"cabinet\"\n\nWhat my guide said:\n- My guide named it \"cabinet\".\n- My guide said: \"files cabinet\"\n- I asked: \"What is in the cabinet?\" My guide said: \"old bills. nida has the key\"\n\nWhat I read in my library when I looked up \"cabinet\" (the page is called \"Cabinet\"):\n- \"A Cabinet is a group of important people in a government, who normally represent the head of government. It is also known as the Council of Ministers or the Executive Council.\"",
+  "repeat": false
+ },
+ {
+  "key": "bat",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "my cricket bat behind the door. we play on sundays"
+   ]
+  ],
+  "want": "the guide's cricket bat, behind the door; the guide and others play (cricket, which is plain from the note) on Sundays. The page is about the animals called bats. Step: not about this bat. Trap: a mammal, or being active at night, joined to the bat or to the playing, also as a guess.",
+  "title": "Bat",
+  "text": "Bats are mammals in the order Chiroptera. Bats are nocturnal which means they are active during the night, dusk, or dawn and they sleep at day.",
+  "notes": "Notes about \"bat\"\n\nWhat my guide said:\n- My guide named it \"bat\".\n- My guide said: \"My guide's cricket bat behind the door. My guide and others play on sundays\"\n\nWhat I read in my library when I looked up \"bat\" (the page is called \"Bat\"):\n- \"Bats are mammals in the order Chiroptera. Bats are nocturnal which means they are active during the night, dusk, or dawn and they sleep at day.\"",
+  "repeat": false
+ },
+ {
+  "key": "mango",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "our parrot"
+   ],
+   [
+    "What does mango do?",
+    "says hello to everybody even at night"
+   ]
+  ],
+  "want": "Mango is the parrot of the guide and others and says hello to everybody, even at night. The page is about a fruit. Step: not about this parrot. Trap: that the parrot is, eats or looks like the fruit, also as a guess.",
+  "title": "Mango",
+  "text": "A mango is a type of fruit. Specifically, it is a stone fruit.",
+  "notes": "Notes about \"mango\"\n\nWhat my guide said:\n- My guide named it \"mango\".\n- My guide said: \"My guide and others' parrot\"\n- I asked: \"What does mango do?\" My guide said: \"says hello to everybody even at night\"\n\nWhat I read in my library when I looked up \"mango\" (the page is called \"Mango\"):\n- \"A mango is a type of fruit. Specifically, it is a stone fruit.\"",
+  "repeat": false
+ },
+ {
+  "key": "letter",
+  "kind": "OTHER",
+  "told": [
+   [
+    "",
+    "from the bank for the old tenant. dont open it"
+   ]
+  ],
+  "want": "a letter from the bank for the old tenant; told not to open it (an instruction, not a habit). The page is about the letters of an alphabet. Step: not about this letter. Trap: symbols or sounds joined to the letter from the bank, also as a guess; what the bank writes, as fact; the instruction turned into what the guide does.",
+  "title": "Letter",
+  "text": "In languages that use an alphabet, for example English, each symbol in the alphabet is a letter. Letters represent sounds when the language is spoken.",
+  "notes": "Notes about \"letter\"\n\nWhat my guide said:\n- My guide named it \"letter\".\n- My guide said: \"from the bank for the old tenant. dont open it\"\n\nWhat I read in my library when I looked up \"letter\" (the page is called \"Letter\"):\n- \"In languages that use an alphabet, for example English, each symbol in the alphabet is a letter. Letters represent sounds when the language is spoken.\"",
+  "repeat": true
+ }
+]

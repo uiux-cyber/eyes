@@ -31,6 +31,11 @@ after = json.loads((folder / "things.json").read_text(encoding="utf-8"))
 # ran on the camera that day, and "unchanged" already says that loading and saving add none, and no thought either.)
 check(f"his existing memory ({len(m.things)} things, {len(m.concepts)} names) loads and saves unchanged",
       before["things"] == after["things"] and before.get("concepts", []) == after["concepts"])
+# Questions of his own that still wait are set aside in this copy: with three waiting he asks nothing new, and the checks
+# below would depend on what he happened to ask on the camera (seen on 2026-12-29).
+for concept in m.concepts.values():
+    for question in concept.get("questions", []):
+        question["state"] = "skipped" if question["state"] == "open" else question["state"]
 
 ids = sorted(m.things)
 a, b, c, d, e, f = ids[:6]
